@@ -1,0 +1,3 @@
+[submodule "KiCad/nosuz-lib"]
+	path = KiCad/nosuz-lib
+	url = https://github.com/nosuz/kicad-symbols-footprints.git

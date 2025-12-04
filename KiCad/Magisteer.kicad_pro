@@ -414,7 +414,15 @@
     ],
     [
       "432d335e-3bdf-4059-804d-950665f5daae",
-      "Frontend"
+      "Frontend_A"
+    ],
+    [
+      "42573d4b-897a-4b39-b390-5aec3e7d5219",
+      "Frontend_B"
+    ],
+    [
+      "4914cbe3-b415-44c9-b99b-34fdf088ab92",
+      "Power_input"
     ]
   ],
   "text_variables": {}
