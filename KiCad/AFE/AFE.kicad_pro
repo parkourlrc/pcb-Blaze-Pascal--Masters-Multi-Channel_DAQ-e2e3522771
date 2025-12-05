@@ -249,7 +249,7 @@
     "pinned_symbol_libs": []
   },
   "meta": {
-    "filename": "Magisteer.kicad_pro",
+    "filename": "AFE.kicad_pro",
     "version": 3
   },
   "net_settings": {
@@ -419,10 +419,6 @@
     [
       "42573d4b-897a-4b39-b390-5aec3e7d5219",
       "Frontend_B"
-    ],
-    [
-      "4914cbe3-b415-44c9-b99b-34fdf088ab92",
-      "Power_input"
     ]
   ],
   "text_variables": {}

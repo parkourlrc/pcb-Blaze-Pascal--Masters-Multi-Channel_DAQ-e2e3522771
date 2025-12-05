@@ -2510,6 +2510,196 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Connector:Screw_Terminal_01x02"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "J"
+				(at 0 2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Screw_Terminal_01x02"
+				(at 0 -5.08 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Generic screw terminal, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "screw terminal"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "TerminalBlock*:*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "Screw_Terminal_01x02_1_1"
+				(rectangle
+					(start -1.27 1.27)
+					(end 1.27 -3.81)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.5334 0.3302) (xy 0.3302 -0.508)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.5334 -2.2098) (xy 0.3302 -3.048)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.3556 0.508) (xy 0.508 -0.3302)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.3556 -2.032) (xy 0.508 -2.8702)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 0 0)
+					(radius 0.635)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 0 -2.54)
+					(radius 0.635)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -2.54 0)
+					(length 3.81)
+					(name "Pin_2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Device:C"
 			(pin_numbers
 				(hide yes)
@@ -3061,19 +3251,19 @@
 		(uuid de57b846-07c0-4e69-b401-6940ce3da449)
 	)
 	(junction
-		(at 173.99 118.11)
+		(at 179.07 121.92)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "03500a58-9f6d-4507-8a59-856c28aed396")
 	)
 	(junction
-		(at 173.99 110.49)
+		(at 179.07 114.3)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "3b4bbbaf-62fa-422d-a281-01b0f9c6a497")
 	)
 	(junction
-		(at 173.99 113.03)
+		(at 179.07 116.84)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "62c7f2b3-d869-4064-b50b-6c6503f054e5")
@@ -3091,19 +3281,19 @@
 		(uuid "b0c0c097-24f3-48e6-adb6-384906c3db69")
 	)
 	(junction
-		(at 173.99 105.41)
+		(at 179.07 109.22)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "c1d588be-fc69-41a5-9058-057827222ef0")
 	)
 	(junction
-		(at 173.99 107.95)
+		(at 179.07 111.76)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "c7a78ece-2b1e-4e5a-ae71-477a463bba56")
 	)
 	(junction
-		(at 173.99 120.65)
+		(at 179.07 124.46)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "d140f7a2-983f-460a-a792-0ce7b34624b3")
@@ -3115,13 +3305,13 @@
 		(uuid "e8e3fe28-85ef-4d1b-9b40-5278227ff51d")
 	)
 	(junction
-		(at 177.8 55.88)
+		(at 182.88 59.69)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f4fbc2bd-63fa-4a3c-87f9-fc61a3c0ce73")
 	)
 	(junction
-		(at 173.99 115.57)
+		(at 179.07 119.38)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f7ead7d0-7e7f-4a48-9fdb-58ef1d44c832")
@@ -3140,7 +3330,7 @@
 	)
 	(wire
 		(pts
-			(xy 171.45 69.85) (xy 179.07 69.85)
+			(xy 176.53 73.66) (xy 184.15 73.66)
 		)
 		(stroke
 			(width 0)
@@ -3170,7 +3360,7 @@
 	)
 	(wire
 		(pts
-			(xy 177.8 54.61) (xy 177.8 55.88)
+			(xy 182.88 58.42) (xy 182.88 59.69)
 		)
 		(stroke
 			(width 0)
@@ -3180,7 +3370,7 @@
 	)
 	(wire
 		(pts
-			(xy 179.07 77.47) (xy 171.45 77.47)
+			(xy 184.15 81.28) (xy 176.53 81.28)
 		)
 		(stroke
 			(width 0)
@@ -3210,7 +3400,7 @@
 	)
 	(wire
 		(pts
-			(xy 173.99 102.87) (xy 173.99 105.41)
+			(xy 179.07 106.68) (xy 179.07 109.22)
 		)
 		(stroke
 			(width 0)
@@ -3220,7 +3410,7 @@
 	)
 	(wire
 		(pts
-			(xy 179.07 54.61) (xy 177.8 54.61)
+			(xy 184.15 58.42) (xy 182.88 58.42)
 		)
 		(stroke
 			(width 0)
@@ -3230,7 +3420,7 @@
 	)
 	(wire
 		(pts
-			(xy 179.07 115.57) (xy 173.99 115.57)
+			(xy 184.15 119.38) (xy 179.07 119.38)
 		)
 		(stroke
 			(width 0)
@@ -3240,7 +3430,7 @@
 	)
 	(wire
 		(pts
-			(xy 173.99 120.65) (xy 179.07 120.65)
+			(xy 179.07 124.46) (xy 184.15 124.46)
 		)
 		(stroke
 			(width 0)
@@ -3250,7 +3440,7 @@
 	)
 	(wire
 		(pts
-			(xy 173.99 110.49) (xy 173.99 113.03)
+			(xy 179.07 114.3) (xy 179.07 116.84)
 		)
 		(stroke
 			(width 0)
@@ -3260,7 +3450,7 @@
 	)
 	(wire
 		(pts
-			(xy 179.07 107.95) (xy 173.99 107.95)
+			(xy 184.15 111.76) (xy 179.07 111.76)
 		)
 		(stroke
 			(width 0)
@@ -3280,7 +3470,7 @@
 	)
 	(wire
 		(pts
-			(xy 173.99 107.95) (xy 173.99 110.49)
+			(xy 179.07 111.76) (xy 179.07 114.3)
 		)
 		(stroke
 			(width 0)
@@ -3290,7 +3480,7 @@
 	)
 	(wire
 		(pts
-			(xy 179.07 102.87) (xy 173.99 102.87)
+			(xy 184.15 106.68) (xy 179.07 106.68)
 		)
 		(stroke
 			(width 0)
@@ -3300,7 +3490,7 @@
 	)
 	(wire
 		(pts
-			(xy 154.94 90.17) (xy 158.75 90.17)
+			(xy 143.51 88.9) (xy 147.32 88.9)
 		)
 		(stroke
 			(width 0)
@@ -3320,7 +3510,7 @@
 	)
 	(wire
 		(pts
-			(xy 154.94 49.53) (xy 158.75 49.53)
+			(xy 143.51 48.26) (xy 147.32 48.26)
 		)
 		(stroke
 			(width 0)
@@ -3330,7 +3520,7 @@
 	)
 	(wire
 		(pts
-			(xy 219.71 31.75) (xy 223.52 31.75)
+			(xy 224.79 35.56) (xy 228.6 35.56)
 		)
 		(stroke
 			(width 0)
@@ -3340,7 +3530,7 @@
 	)
 	(wire
 		(pts
-			(xy 179.07 113.03) (xy 173.99 113.03)
+			(xy 184.15 116.84) (xy 179.07 116.84)
 		)
 		(stroke
 			(width 0)
@@ -3350,7 +3540,7 @@
 	)
 	(wire
 		(pts
-			(xy 173.99 118.11) (xy 173.99 120.65)
+			(xy 179.07 121.92) (xy 179.07 124.46)
 		)
 		(stroke
 			(width 0)
@@ -3360,7 +3550,7 @@
 	)
 	(wire
 		(pts
-			(xy 171.45 62.23) (xy 179.07 62.23)
+			(xy 176.53 66.04) (xy 184.15 66.04)
 		)
 		(stroke
 			(width 0)
@@ -3370,7 +3560,7 @@
 	)
 	(wire
 		(pts
-			(xy 171.45 74.93) (xy 179.07 74.93)
+			(xy 176.53 78.74) (xy 184.15 78.74)
 		)
 		(stroke
 			(width 0)
@@ -3380,7 +3570,7 @@
 	)
 	(wire
 		(pts
-			(xy 177.8 57.15) (xy 179.07 57.15)
+			(xy 182.88 60.96) (xy 184.15 60.96)
 		)
 		(stroke
 			(width 0)
@@ -3410,7 +3600,7 @@
 	)
 	(wire
 		(pts
-			(xy 179.07 105.41) (xy 173.99 105.41)
+			(xy 184.15 109.22) (xy 179.07 109.22)
 		)
 		(stroke
 			(width 0)
@@ -3440,7 +3630,7 @@
 	)
 	(wire
 		(pts
-			(xy 173.99 105.41) (xy 173.99 107.95)
+			(xy 179.07 109.22) (xy 179.07 111.76)
 		)
 		(stroke
 			(width 0)
@@ -3450,7 +3640,7 @@
 	)
 	(wire
 		(pts
-			(xy 173.99 113.03) (xy 173.99 115.57)
+			(xy 179.07 116.84) (xy 179.07 119.38)
 		)
 		(stroke
 			(width 0)
@@ -3460,7 +3650,7 @@
 	)
 	(wire
 		(pts
-			(xy 154.94 87.63) (xy 158.75 87.63)
+			(xy 143.51 86.36) (xy 147.32 86.36)
 		)
 		(stroke
 			(width 0)
@@ -3470,7 +3660,7 @@
 	)
 	(wire
 		(pts
-			(xy 179.07 110.49) (xy 173.99 110.49)
+			(xy 184.15 114.3) (xy 179.07 114.3)
 		)
 		(stroke
 			(width 0)
@@ -3480,7 +3670,7 @@
 	)
 	(wire
 		(pts
-			(xy 173.99 124.46) (xy 173.99 120.65)
+			(xy 179.07 128.27) (xy 179.07 124.46)
 		)
 		(stroke
 			(width 0)
@@ -3500,7 +3690,7 @@
 	)
 	(wire
 		(pts
-			(xy 171.45 55.88) (xy 177.8 55.88)
+			(xy 176.53 59.69) (xy 182.88 59.69)
 		)
 		(stroke
 			(width 0)
@@ -3510,7 +3700,7 @@
 	)
 	(wire
 		(pts
-			(xy 127 62.23) (xy 129.54 62.23)
+			(xy 115.57 60.96) (xy 118.11 60.96)
 		)
 		(stroke
 			(width 0)
@@ -3520,7 +3710,7 @@
 	)
 	(wire
 		(pts
-			(xy 154.94 46.99) (xy 158.75 46.99)
+			(xy 143.51 45.72) (xy 147.32 45.72)
 		)
 		(stroke
 			(width 0)
@@ -3530,7 +3720,7 @@
 	)
 	(wire
 		(pts
-			(xy 173.99 115.57) (xy 173.99 118.11)
+			(xy 179.07 119.38) (xy 179.07 121.92)
 		)
 		(stroke
 			(width 0)
@@ -3550,7 +3740,7 @@
 	)
 	(wire
 		(pts
-			(xy 171.45 59.69) (xy 179.07 59.69)
+			(xy 176.53 63.5) (xy 184.15 63.5)
 		)
 		(stroke
 			(width 0)
@@ -3560,7 +3750,7 @@
 	)
 	(wire
 		(pts
-			(xy 171.45 72.39) (xy 179.07 72.39)
+			(xy 176.53 76.2) (xy 184.15 76.2)
 		)
 		(stroke
 			(width 0)
@@ -3570,7 +3760,7 @@
 	)
 	(wire
 		(pts
-			(xy 177.8 55.88) (xy 177.8 57.15)
+			(xy 182.88 59.69) (xy 182.88 60.96)
 		)
 		(stroke
 			(width 0)
@@ -3580,7 +3770,7 @@
 	)
 	(wire
 		(pts
-			(xy 127 102.87) (xy 129.54 102.87)
+			(xy 115.57 101.6) (xy 118.11 101.6)
 		)
 		(stroke
 			(width 0)
@@ -3590,7 +3780,7 @@
 	)
 	(wire
 		(pts
-			(xy 179.07 118.11) (xy 173.99 118.11)
+			(xy 184.15 121.92) (xy 179.07 121.92)
 		)
 		(stroke
 			(width 0)
@@ -3639,7 +3829,7 @@
 		(uuid "0264b37b-94e3-4e5c-950a-4ab47b22b215")
 	)
 	(label "V_{ref}"
-		(at 223.52 31.75 0)
+		(at 228.6 35.56 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3649,7 +3839,7 @@
 		(uuid "0ef55e31-5f44-4f43-ad11-e033d2f08852")
 	)
 	(label "OFST_A"
-		(at 127 62.23 180)
+		(at 115.57 60.96 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3659,7 +3849,7 @@
 		(uuid "1113b993-2157-4cad-807f-03846e9fa896")
 	)
 	(label "ENC_A"
-		(at 171.45 59.69 180)
+		(at 176.53 63.5 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3689,7 +3879,7 @@
 		(uuid "4031c94e-b444-4108-b7ff-af7f8fc479a5")
 	)
 	(label "IN_{A}"
-		(at 171.45 72.39 180)
+		(at 176.53 76.2 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3699,7 +3889,7 @@
 		(uuid "5889a2e0-36d5-442a-9151-3ccdb2798ec2")
 	)
 	(label "OFST_B"
-		(at 127 102.87 180)
+		(at 115.57 101.6 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3709,7 +3899,7 @@
 		(uuid "67763179-285b-4fd3-8c35-4bc91aaa6a1c")
 	)
 	(label "~{IN_{B}}"
-		(at 171.45 74.93 180)
+		(at 176.53 78.74 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3719,7 +3909,7 @@
 		(uuid "850021ff-663b-4357-b57e-66749d5875ea")
 	)
 	(label "IN_{B}"
-		(at 171.45 77.47 180)
+		(at 176.53 81.28 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3729,7 +3919,7 @@
 		(uuid "9d9814b3-4818-4e61-9464-1f544cc3a52f")
 	)
 	(label "IN_{A}"
-		(at 158.75 46.99 0)
+		(at 147.32 45.72 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3739,7 +3929,7 @@
 		(uuid "a4591572-655e-4e23-a12d-020215286386")
 	)
 	(label "V_{ref}"
-		(at 171.45 55.88 180)
+		(at 176.53 59.69 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3749,7 +3939,7 @@
 		(uuid "b38d3096-e126-4723-bded-863ce3c5734c")
 	)
 	(label "ENC_B"
-		(at 171.45 62.23 180)
+		(at 176.53 66.04 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3769,7 +3959,7 @@
 		(uuid "cf944a1f-49b8-4694-bd12-f37d0cfd838b")
 	)
 	(label "~{IN_{B}}"
-		(at 158.75 90.17 0)
+		(at 147.32 88.9 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3779,7 +3969,7 @@
 		(uuid "dbddbadc-d093-4840-810f-3df8b6aace79")
 	)
 	(label "IN_{B}"
-		(at 158.75 87.63 0)
+		(at 147.32 86.36 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3789,7 +3979,7 @@
 		(uuid "e3511335-7c1f-40b7-ab4b-c5e47960e721")
 	)
 	(label "~{IN_{A}}"
-		(at 158.75 49.53 0)
+		(at 147.32 48.26 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3799,7 +3989,7 @@
 		(uuid "eed2eb9f-be0b-48dc-bd0e-ca1539a87412")
 	)
 	(label "~{IN_{A}}"
-		(at 171.45 69.85 180)
+		(at 176.53 73.66 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4398,7 +4588,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 173.99 124.46 0)
+		(at 179.07 128.27 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -4407,7 +4597,7 @@
 		(fields_autoplaced yes)
 		(uuid "828560e5-5070-45b5-b91f-4076d70d539e")
 		(property "Reference" "#PWR01"
-			(at 173.99 130.81 0)
+			(at 179.07 134.62 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4416,7 +4606,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 173.99 129.54 0)
+			(at 179.07 133.35 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4424,7 +4614,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 173.99 124.46 0)
+			(at 179.07 128.27 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4433,7 +4623,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 173.99 124.46 0)
+			(at 179.07 128.27 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4442,7 +4632,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 173.99 124.46 0)
+			(at 179.07 128.27 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4734,6 +4924,74 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:Screw_Terminal_01x02")
+		(at 33.02 35.56 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d6b63778-6eb6-46e7-80cc-e2a53efa66d2")
+		(property "Reference" "J3"
+			(at 33.02 26.67 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Screw_Terminal_01x02"
+			(at 33.02 29.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 33.02 35.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 33.02 35.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Generic screw terminal, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 33.02 35.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "fdafa56c-a6b8-4636-b2e3-19ce2e24a487")
+		)
+		(pin "1"
+			(uuid "7ff4faf4-f78b-43a9-8598-9a102afaa2ce")
+		)
+		(instances
+			(project ""
+				(path "/76fdaa1e-e8a7-4952-b5ca-a1b44f8fd64e"
+					(reference "J3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+3.3V")
 		(at 147.32 161.29 0)
 		(unit 1)
@@ -4801,7 +5059,7 @@
 	)
 	(symbol
 		(lib_id "AD9288BSTZ-40:AD9288BSTZ-40")
-		(at 199.39 72.39 0)
+		(at 204.47 76.2 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -4810,7 +5068,7 @@
 		(fields_autoplaced yes)
 		(uuid "dbc511cf-6029-4088-8b8b-0ea22fe3509e")
 		(property "Reference" "U1"
-			(at 199.39 21.59 0)
+			(at 204.47 25.4 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4818,7 +5076,7 @@
 			)
 		)
 		(property "Value" "AD9288BSTZ-40"
-			(at 199.39 24.13 0)
+			(at 204.47 27.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4826,7 +5084,7 @@
 			)
 		)
 		(property "Footprint" "AD9288BSTZ-40:QFP50P900X900X160-48N"
-			(at 199.39 72.39 0)
+			(at 204.47 76.2 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4836,7 +5094,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 199.39 72.39 0)
+			(at 204.47 76.2 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4845,7 +5103,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 199.39 72.39 0)
+			(at 204.47 76.2 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4854,7 +5112,7 @@
 			)
 		)
 		(property "MF" "Analog Devices"
-			(at 199.39 72.39 0)
+			(at 204.47 76.2 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4864,7 +5122,7 @@
 			)
 		)
 		(property "Description_1" "8-Bit, 40/80/100 MSPS Dual A/D Converter"
-			(at 199.39 72.39 0)
+			(at 204.47 76.2 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4874,7 +5132,7 @@
 			)
 		)
 		(property "PACKAGE" "QFP-48"
-			(at 199.39 72.39 0)
+			(at 204.47 76.2 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4884,7 +5142,7 @@
 			)
 		)
 		(property "MPN" "AD9288BSTZ-40"
-			(at 199.39 72.39 0)
+			(at 204.47 76.2 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4894,7 +5152,7 @@
 			)
 		)
 		(property "Price" "None"
-			(at 199.39 72.39 0)
+			(at 204.47 76.2 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4904,7 +5162,7 @@
 			)
 		)
 		(property "Package" "LQFP -48 Analog Devices"
-			(at 199.39 72.39 0)
+			(at 204.47 76.2 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4914,7 +5172,7 @@
 			)
 		)
 		(property "OC_FARNELL" "1571581"
-			(at 199.39 72.39 0)
+			(at 204.47 76.2 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4924,7 +5182,7 @@
 			)
 		)
 		(property "SnapEDA_Link" "https://www.snapeda.com/parts/AD9288BSTZ-40/Analog+Devices/view-part/?ref=snap"
-			(at 199.39 72.39 0)
+			(at 204.47 76.2 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4934,7 +5192,7 @@
 			)
 		)
 		(property "MP" "AD9288BSTZ-40"
-			(at 199.39 72.39 0)
+			(at 204.47 76.2 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4944,7 +5202,7 @@
 			)
 		)
 		(property "SUPPLIER" "ANALOG DEVICES"
-			(at 199.39 72.39 0)
+			(at 204.47 76.2 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4954,7 +5212,7 @@
 			)
 		)
 		(property "OC_NEWARK" "82H3062"
-			(at 199.39 72.39 0)
+			(at 204.47 76.2 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4964,7 +5222,7 @@
 			)
 		)
 		(property "Availability" "In Stock"
-			(at 199.39 72.39 0)
+			(at 204.47 76.2 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4974,7 +5232,7 @@
 			)
 		)
 		(property "Check_prices" "https://www.snapeda.com/parts/AD9288BSTZ-40/Analog+Devices/view-part/?ref=eda"
-			(at 199.39 72.39 0)
+			(at 204.47 76.2 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5138,7 +5396,7 @@
 	)
 	(symbol
 		(lib_id "0my_project:Tang_Nano_9K")
-		(at 233.68 49.53 0)
+		(at 320.04 19.05 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -5147,7 +5405,7 @@
 		(fields_autoplaced yes)
 		(uuid "fbf78b22-3e34-4acf-9528-d57da0f1d697")
 		(property "Reference" "U10"
-			(at 254 41.91 0)
+			(at 340.36 11.43 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5155,7 +5413,7 @@
 			)
 		)
 		(property "Value" "Tang_Nano_9K"
-			(at 254 44.45 0)
+			(at 340.36 13.97 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5163,7 +5421,7 @@
 			)
 		)
 		(property "Footprint" "0my_project:DIP-48_TangNano9K"
-			(at 238.76 48.26 0)
+			(at 325.12 17.78 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5173,7 +5431,7 @@
 			)
 		)
 		(property "Datasheet" "https://wiki.sipeed.com/hardware/en/tang/Tang-Nano-9K/Nano-9K.html"
-			(at 238.76 53.34 0)
+			(at 325.12 22.86 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5183,7 +5441,7 @@
 			)
 		)
 		(property "Description" "Tang Nano 9K FPGA"
-			(at 233.68 49.53 0)
+			(at 320.04 19.05 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5192,7 +5450,7 @@
 			)
 		)
 		(property "Akizuki" "117448"
-			(at 233.68 49.53 0)
+			(at 320.04 19.05 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5354,7 +5612,7 @@
 		)
 	)
 	(sheet
-		(at 129.54 78.74)
+		(at 118.11 77.47)
 		(size 25.4 33.02)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -5370,7 +5628,7 @@
 		)
 		(uuid "42573d4b-897a-4b39-b390-5aec3e7d5219")
 		(property "Sheetname" "Frontend_B"
-			(at 129.54 78.0284 0)
+			(at 118.11 76.7584 0)
 			(show_name yes)
 			(effects
 				(font
@@ -5380,7 +5638,7 @@
 			)
 		)
 		(property "Sheetfile" "frontend.kicad_sch"
-			(at 129.54 112.3446 0)
+			(at 118.11 111.0746 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5389,7 +5647,7 @@
 			)
 		)
 		(pin " DATA" input
-			(at 129.54 87.63 180)
+			(at 118.11 86.36 180)
 			(uuid "843688ad-1ccf-4004-bf43-0d5b989a409b")
 			(effects
 				(font
@@ -5399,7 +5657,7 @@
 			)
 		)
 		(pin "V_OFFSET" input
-			(at 129.54 102.87 180)
+			(at 118.11 101.6 180)
 			(uuid "c4a324d8-8787-460b-bdf8-1d45e82c6c39")
 			(effects
 				(font
@@ -5409,7 +5667,7 @@
 			)
 		)
 		(pin "CLK" input
-			(at 129.54 90.17 180)
+			(at 118.11 88.9 180)
 			(uuid "3aa5d8fb-a175-4a19-a74d-f942f535d3b7")
 			(effects
 				(font
@@ -5419,7 +5677,7 @@
 			)
 		)
 		(pin "OPLO" output
-			(at 154.94 90.17 0)
+			(at 143.51 88.9 0)
 			(uuid "fbffc3a6-a722-4f3a-bb5e-6cf0cb97a747")
 			(effects
 				(font
@@ -5429,7 +5687,7 @@
 			)
 		)
 		(pin "OPHI" output
-			(at 154.94 87.63 0)
+			(at 143.51 86.36 0)
 			(uuid "dcf899a4-62dd-4b17-a9fe-12e2a46cd978")
 			(effects
 				(font
@@ -5439,7 +5697,7 @@
 			)
 		)
 		(pin "LATCH" input
-			(at 129.54 92.71 180)
+			(at 118.11 91.44 180)
 			(uuid "6856e034-53bc-4181-9a8b-c81b48e5a42d")
 			(effects
 				(font
@@ -5457,7 +5715,7 @@
 		)
 	)
 	(sheet
-		(at 129.54 38.1)
+		(at 118.11 36.83)
 		(size 25.4 33.02)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -5473,7 +5731,7 @@
 		)
 		(uuid "432d335e-3bdf-4059-804d-950665f5daae")
 		(property "Sheetname" "Frontend_A"
-			(at 129.54 37.3884 0)
+			(at 118.11 36.1184 0)
 			(show_name yes)
 			(effects
 				(font
@@ -5483,7 +5741,7 @@
 			)
 		)
 		(property "Sheetfile" "frontend.kicad_sch"
-			(at 129.54 71.7046 0)
+			(at 118.11 70.4346 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5492,7 +5750,7 @@
 			)
 		)
 		(pin " DATA" input
-			(at 129.54 46.99 180)
+			(at 118.11 45.72 180)
 			(uuid "31744397-86cc-4679-b7e2-f1416f776345")
 			(effects
 				(font
@@ -5502,7 +5760,7 @@
 			)
 		)
 		(pin "V_OFFSET" input
-			(at 129.54 62.23 180)
+			(at 118.11 60.96 180)
 			(uuid "cb8d2aca-f978-46b8-883c-22b338b54b49")
 			(effects
 				(font
@@ -5512,7 +5770,7 @@
 			)
 		)
 		(pin "CLK" input
-			(at 129.54 49.53 180)
+			(at 118.11 48.26 180)
 			(uuid "d324d67d-0614-4f96-8055-bbd72d5379e6")
 			(effects
 				(font
@@ -5522,7 +5780,7 @@
 			)
 		)
 		(pin "OPLO" output
-			(at 154.94 49.53 0)
+			(at 143.51 48.26 0)
 			(uuid "7a20e64c-bd61-4cff-880a-2e72c2569fdc")
 			(effects
 				(font
@@ -5532,7 +5790,7 @@
 			)
 		)
 		(pin "OPHI" output
-			(at 154.94 46.99 0)
+			(at 143.51 45.72 0)
 			(uuid "e92e2151-b7b7-4891-aa5b-aac72a8e9138")
 			(effects
 				(font
@@ -5542,7 +5800,7 @@
 			)
 		)
 		(pin "LATCH" input
-			(at 129.54 52.07 180)
+			(at 118.11 50.8 180)
 			(uuid "73351e63-9639-4655-b1e2-fdbf5f82a2c0")
 			(effects
 				(font
@@ -5555,48 +5813,6 @@
 			(project "Magisteer"
 				(path "/76fdaa1e-e8a7-4952-b5ca-a1b44f8fd64e"
 					(page "2")
-				)
-			)
-		)
-	)
-	(sheet
-		(at 21.59 29.21)
-		(size 29.21 30.48)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(fill
-			(color 0 0 0 0.0000)
-		)
-		(uuid "4914cbe3-b415-44c9-b99b-34fdf088ab92")
-		(property "Sheetname" "Power_input"
-			(at 21.59 28.4984 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Sheetfile" "power_input.kicad_sch"
-			(at 21.59 60.2746 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(instances
-			(project "Magisteer"
-				(path "/76fdaa1e-e8a7-4952-b5ca-a1b44f8fd64e"
-					(page "4")
 				)
 			)
 		)
