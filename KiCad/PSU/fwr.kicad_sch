@@ -5,6 +5,167 @@
 	(uuid "3252a0b4-6b1b-40de-a625-5552b9b5de70")
 	(paper "A4")
 	(lib_symbols
+		(symbol "Device:C_Polarized"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.254)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "C"
+				(at 0.635 2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "C_Polarized"
+				(at 0.635 -2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 0.9652 -3.81 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Polarized capacitor"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "cap capacitor"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "CP_*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "C_Polarized_0_1"
+				(rectangle
+					(start -2.286 0.508)
+					(end 2.286 1.016)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.778 2.286) (xy -0.762 2.286)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 2.794) (xy -1.27 1.778)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 2.286 -0.508)
+					(end -2.286 -1.016)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+			)
+			(symbol "C_Polarized_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 2.794)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 2.794)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Diode:SS14"
 			(pin_numbers
 				(hide yes)
@@ -273,23 +434,19 @@
 		(at 143.51 83.82)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "6ebd36b1-f9b4-4c61-8e90-0fa7208c0cd2")
+		(uuid "663d0e30-27c8-4c51-8d0e-387576fda3be")
+	)
+	(junction
+		(at 176.53 82.55)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b7af176c-a498-4e9a-86bb-89b6c3eb05a2")
 	)
 	(junction
 		(at 137.16 95.25)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "e97d0618-f8cb-4fff-984b-fd2930e12029")
-	)
-	(wire
-		(pts
-			(xy 143.51 83.82) (xy 149.86 83.82)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2b690305-9d24-4181-9d27-2c332e86dcbc")
 	)
 	(wire
 		(pts
@@ -313,6 +470,16 @@
 	)
 	(wire
 		(pts
+			(xy 193.04 82.55) (xy 176.53 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "60fdded6-a8dd-4ad8-82c5-b108429f7791")
+	)
+	(wire
+		(pts
 			(xy 137.16 106.68) (xy 143.51 106.68)
 		)
 		(stroke
@@ -330,6 +497,16 @@
 			(type default)
 		)
 		(uuid "6f7afd1c-63bc-4609-bbd2-9e33160bd244")
+	)
+	(wire
+		(pts
+			(xy 176.53 92.71) (xy 176.53 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7070e2bb-991b-4c2e-bd32-ed212d97e036")
 	)
 	(wire
 		(pts
@@ -373,16 +550,6 @@
 	)
 	(wire
 		(pts
-			(xy 143.51 82.55) (xy 143.51 83.82)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8aae8bf0-22d1-4fc8-a447-5a169c19f249")
-	)
-	(wire
-		(pts
 			(xy 137.16 92.71) (xy 137.16 95.25)
 		)
 		(stroke
@@ -400,6 +567,16 @@
 			(type default)
 		)
 		(uuid "a20c24bd-a630-4f0a-a69a-db2424090fec")
+	)
+	(wire
+		(pts
+			(xy 143.51 83.82) (xy 149.86 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b27fe5a4-bad6-4e25-b9db-9c7457718669")
 	)
 	(wire
 		(pts
@@ -433,6 +610,16 @@
 	)
 	(wire
 		(pts
+			(xy 176.53 82.55) (xy 143.51 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d83aba09-2318-4729-9e1d-7bdf523245e3")
+	)
+	(wire
+		(pts
 			(xy 137.16 95.25) (xy 137.16 97.79)
 		)
 		(stroke
@@ -440,6 +627,26 @@
 			(type default)
 		)
 		(uuid "e1328c30-fae5-4860-bc2d-a51e64a8a398")
+	)
+	(wire
+		(pts
+			(xy 176.53 82.55) (xy 176.53 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e982ac4a-db96-400b-80a9-b8bd849054ce")
+	)
+	(wire
+		(pts
+			(xy 143.51 82.55) (xy 143.51 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eacc9ccf-2958-478c-9020-2e29542221f3")
 	)
 	(hierarchical_label "IN_A"
 		(shape input)
@@ -465,7 +672,7 @@
 	)
 	(hierarchical_label "OUT"
 		(shape output)
-		(at 143.51 82.55 90)
+		(at 193.04 82.55 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -484,7 +691,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "57c6e330-cabf-428e-8b93-ad43a81264cb")
-		(property "Reference" "D4"
+		(property "Reference" "D7"
 			(at 152.4 87.3124 90)
 			(effects
 				(font
@@ -538,11 +745,81 @@
 		(instances
 			(project "PSU"
 				(path "/2c26f441-4bdf-41a1-8e29-ed1a2fcaaea3/8ae28038-cd07-4777-847f-f7f2b2c79dfa"
-					(reference "D9")
+					(reference "D11")
 					(unit 1)
 				)
 				(path "/2c26f441-4bdf-41a1-8e29-ed1a2fcaaea3/9996c718-077a-47ac-88c0-2af73f56569a"
-					(reference "D4")
+					(reference "D7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 176.53 107.95 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "583513a4-bc13-408f-b775-d54bc9ae5419")
+		(property "Reference" "#PWR014"
+			(at 176.53 114.3 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 176.53 113.03 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 176.53 107.95 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 176.53 107.95 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 176.53 107.95 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "3f6be10d-40b0-41c7-86af-de805dc45ceb")
+		)
+		(instances
+			(project "PSU"
+				(path "/2c26f441-4bdf-41a1-8e29-ed1a2fcaaea3/8ae28038-cd07-4777-847f-f7f2b2c79dfa"
+					(reference "#PWR016")
+					(unit 1)
+				)
+				(path "/2c26f441-4bdf-41a1-8e29-ed1a2fcaaea3/9996c718-077a-47ac-88c0-2af73f56569a"
+					(reference "#PWR014")
 					(unit 1)
 				)
 			)
@@ -558,7 +835,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5d302410-c615-4288-98e3-a123dc2122b0")
-		(property "Reference" "#PWR08"
+		(property "Reference" "#PWR013"
 			(at 143.51 114.3 0)
 			(effects
 				(font
@@ -608,11 +885,11 @@
 		(instances
 			(project "PSU"
 				(path "/2c26f441-4bdf-41a1-8e29-ed1a2fcaaea3/8ae28038-cd07-4777-847f-f7f2b2c79dfa"
-					(reference "#PWR017")
+					(reference "#PWR015")
 					(unit 1)
 				)
 				(path "/2c26f441-4bdf-41a1-8e29-ed1a2fcaaea3/9996c718-077a-47ac-88c0-2af73f56569a"
-					(reference "#PWR08")
+					(reference "#PWR013")
 					(unit 1)
 				)
 			)
@@ -628,7 +905,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b9e722f3-c013-4200-915a-c8179bd817d3")
-		(property "Reference" "D5"
+		(property "Reference" "D6"
 			(at 139.7 100.0124 90)
 			(effects
 				(font
@@ -682,11 +959,11 @@
 		(instances
 			(project "PSU"
 				(path "/2c26f441-4bdf-41a1-8e29-ed1a2fcaaea3/8ae28038-cd07-4777-847f-f7f2b2c79dfa"
-					(reference "D8")
+					(reference "D10")
 					(unit 1)
 				)
 				(path "/2c26f441-4bdf-41a1-8e29-ed1a2fcaaea3/9996c718-077a-47ac-88c0-2af73f56569a"
-					(reference "D5")
+					(reference "D6")
 					(unit 1)
 				)
 			)
@@ -702,7 +979,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e85c63ce-7e9f-4713-847d-58794f0ea3f0")
-		(property "Reference" "D3"
+		(property "Reference" "D5"
 			(at 139.7 87.3124 90)
 			(effects
 				(font
@@ -756,11 +1033,85 @@
 		(instances
 			(project "PSU"
 				(path "/2c26f441-4bdf-41a1-8e29-ed1a2fcaaea3/8ae28038-cd07-4777-847f-f7f2b2c79dfa"
-					(reference "D7")
+					(reference "D9")
 					(unit 1)
 				)
 				(path "/2c26f441-4bdf-41a1-8e29-ed1a2fcaaea3/9996c718-077a-47ac-88c0-2af73f56569a"
-					(reference "D3")
+					(reference "D5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Polarized")
+		(at 176.53 88.9 0)
+		(mirror y)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "ebd26584-cb94-4eb9-9b52-041ddb99c3d4")
+		(property "Reference" "C7"
+			(at 172.72 86.7409 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "4.7m"
+			(at 172.72 89.2809 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 175.5648 92.71 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 176.53 88.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Polarized capacitor"
+			(at 176.53 88.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "3b953d69-507b-45bb-b389-496d4cdb2551")
+		)
+		(pin "1"
+			(uuid "522a2f75-21e0-47d4-b259-e7763ee778fa")
+		)
+		(instances
+			(project "PSU"
+				(path "/2c26f441-4bdf-41a1-8e29-ed1a2fcaaea3/8ae28038-cd07-4777-847f-f7f2b2c79dfa"
+					(reference "C8")
+					(unit 1)
+				)
+				(path "/2c26f441-4bdf-41a1-8e29-ed1a2fcaaea3/9996c718-077a-47ac-88c0-2af73f56569a"
+					(reference "C7")
 					(unit 1)
 				)
 			)
@@ -776,7 +1127,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f251e362-3bae-4c07-b190-0764acadd80a")
-		(property "Reference" "D6"
+		(property "Reference" "D8"
 			(at 152.4 100.0124 90)
 			(effects
 				(font
@@ -830,11 +1181,11 @@
 		(instances
 			(project "PSU"
 				(path "/2c26f441-4bdf-41a1-8e29-ed1a2fcaaea3/8ae28038-cd07-4777-847f-f7f2b2c79dfa"
-					(reference "D10")
+					(reference "D12")
 					(unit 1)
 				)
 				(path "/2c26f441-4bdf-41a1-8e29-ed1a2fcaaea3/9996c718-077a-47ac-88c0-2af73f56569a"
-					(reference "D6")
+					(reference "D8")
 					(unit 1)
 				)
 			)

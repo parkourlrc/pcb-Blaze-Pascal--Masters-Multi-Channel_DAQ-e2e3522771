@@ -1047,6 +1047,16 @@
 			(embedded_fonts no)
 		)
 	)
+	(text "http://hobby-elektronika.eu/audio/pdf/transformatory.pdf"
+		(exclude_from_sim no)
+		(at 84.582 109.474 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "ad152e98-042e-47ae-92f4-8fd91e8aa47a")
+	)
 	(junction
 		(at 81.28 78.74)
 		(diameter 0)
@@ -1061,7 +1071,7 @@
 	)
 	(wire
 		(pts
-			(xy 205.74 86.36) (xy 205.74 88.9)
+			(xy 179.07 86.36) (xy 179.07 88.9)
 		)
 		(stroke
 			(width 0)
@@ -1071,7 +1081,7 @@
 	)
 	(wire
 		(pts
-			(xy 162.56 99.06) (xy 209.55 99.06)
+			(xy 162.56 99.06) (xy 182.88 99.06)
 		)
 		(stroke
 			(width 0)
@@ -1081,7 +1091,7 @@
 	)
 	(wire
 		(pts
-			(xy 162.56 83.82) (xy 209.55 83.82)
+			(xy 162.56 83.82) (xy 182.88 83.82)
 		)
 		(stroke
 			(width 0)
@@ -1311,7 +1321,7 @@
 	)
 	(wire
 		(pts
-			(xy 209.55 86.36) (xy 205.74 86.36)
+			(xy 182.88 86.36) (xy 179.07 86.36)
 		)
 		(stroke
 			(width 0)
@@ -1341,7 +1351,7 @@
 	)
 	(wire
 		(pts
-			(xy 205.74 101.6) (xy 205.74 104.14)
+			(xy 179.07 101.6) (xy 179.07 104.14)
 		)
 		(stroke
 			(width 0)
@@ -1351,7 +1361,7 @@
 	)
 	(wire
 		(pts
-			(xy 209.55 101.6) (xy 205.74 101.6)
+			(xy 182.88 101.6) (xy 179.07 101.6)
 		)
 		(stroke
 			(width 0)
@@ -1361,7 +1371,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Screw_Terminal_01x02")
-		(at 214.63 83.82 0)
+		(at 187.96 83.82 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -1369,8 +1379,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0a7f3807-df0b-4ead-a7f2-4759c840ce42")
-		(property "Reference" "J3"
-			(at 217.17 83.8199 0)
+		(property "Reference" "J2"
+			(at 190.5 83.8199 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1379,7 +1389,7 @@
 			)
 		)
 		(property "Value" "9V/0.35A"
-			(at 217.17 86.3599 0)
+			(at 190.5 86.3599 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1388,7 +1398,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 214.63 83.82 0)
+			(at 187.96 83.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1397,7 +1407,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 214.63 83.82 0)
+			(at 187.96 83.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1406,7 +1416,7 @@
 			)
 		)
 		(property "Description" "Generic screw terminal, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 214.63 83.82 0)
+			(at 187.96 83.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1423,7 +1433,7 @@
 		(instances
 			(project "PSU"
 				(path "/2c26f441-4bdf-41a1-8e29-ed1a2fcaaea3"
-					(reference "J3")
+					(reference "J2")
 					(unit 1)
 				)
 			)
@@ -1439,7 +1449,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "137359f9-3611-44dd-bfc7-1c2d7963a28b")
-		(property "Reference" "J2"
+		(property "Reference" "J1"
 			(at 55.88 72.39 0)
 			(effects
 				(font
@@ -1491,7 +1501,7 @@
 		(instances
 			(project ""
 				(path "/2c26f441-4bdf-41a1-8e29-ed1a2fcaaea3"
-					(reference "J2")
+					(reference "J1")
 					(unit 1)
 				)
 			)
@@ -1532,7 +1542,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "http://hobby-elektronika.eu/audio/pdf/transformatory.pdf"
 			(at 99.06 74.93 0)
 			(effects
 				(font
@@ -1585,7 +1595,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Screw_Terminal_01x02")
-		(at 214.63 99.06 0)
+		(at 187.96 99.06 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -1593,8 +1603,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "153646f0-45c9-416c-9c87-07ca2b1fa766")
-		(property "Reference" "J1"
-			(at 217.17 99.0599 0)
+		(property "Reference" "J3"
+			(at 190.5 99.0599 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1603,7 +1613,7 @@
 			)
 		)
 		(property "Value" "9V/0.35A"
-			(at 217.17 101.5999 0)
+			(at 190.5 101.5999 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1612,7 +1622,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 214.63 99.06 0)
+			(at 187.96 99.06 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1621,7 +1631,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 214.63 99.06 0)
+			(at 187.96 99.06 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1630,7 +1640,7 @@
 			)
 		)
 		(property "Description" "Generic screw terminal, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 214.63 99.06 0)
+			(at 187.96 99.06 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1639,15 +1649,15 @@
 			)
 		)
 		(pin "2"
-			(uuid "e4900268-5886-478d-8d80-fb687ce2c221")
+			(uuid "e4900268-5886-478d-8d80-fb687ce2c222")
 		)
 		(pin "1"
-			(uuid "82789682-af0a-4dcf-8e65-b81d1de1795d")
+			(uuid "82789682-af0a-4dcf-8e65-b81d1de1795e")
 		)
 		(instances
 			(project "PSU"
 				(path "/2c26f441-4bdf-41a1-8e29-ed1a2fcaaea3"
-					(reference "J1")
+					(reference "J3")
 					(unit 1)
 				)
 			)
@@ -1655,7 +1665,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 205.74 104.14 0)
+		(at 179.07 104.14 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -1663,8 +1673,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7399db37-27ef-47ef-ad30-170623fee328")
-		(property "Reference" "#PWR016"
-			(at 205.74 110.49 0)
+		(property "Reference" "#PWR02"
+			(at 179.07 110.49 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1673,7 +1683,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 205.74 109.22 0)
+			(at 179.07 109.22 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1681,7 +1691,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 205.74 104.14 0)
+			(at 179.07 104.14 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1690,7 +1700,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 205.74 104.14 0)
+			(at 179.07 104.14 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1699,7 +1709,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 205.74 104.14 0)
+			(at 179.07 104.14 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1713,7 +1723,7 @@
 		(instances
 			(project "PSU"
 				(path "/2c26f441-4bdf-41a1-8e29-ed1a2fcaaea3"
-					(reference "#PWR016")
+					(reference "#PWR02")
 					(unit 1)
 				)
 			)
@@ -1721,7 +1731,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 205.74 88.9 0)
+		(at 179.07 88.9 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -1729,8 +1739,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a4867e43-1af9-452b-8c80-589f8e0bd38a")
-		(property "Reference" "#PWR015"
-			(at 205.74 95.25 0)
+		(property "Reference" "#PWR01"
+			(at 179.07 95.25 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1739,7 +1749,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 205.74 93.98 0)
+			(at 179.07 93.98 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1747,7 +1757,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 205.74 88.9 0)
+			(at 179.07 88.9 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1756,7 +1766,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 205.74 88.9 0)
+			(at 179.07 88.9 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1765,7 +1775,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 205.74 88.9 0)
+			(at 179.07 88.9 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1779,7 +1789,7 @@
 		(instances
 			(project ""
 				(path "/2c26f441-4bdf-41a1-8e29-ed1a2fcaaea3"
-					(reference "#PWR015")
+					(reference "#PWR01")
 					(unit 1)
 				)
 			)
@@ -1854,7 +1864,7 @@
 		)
 	)
 	(sheet
-		(at 172.72 116.84)
+		(at 149.86 110.49)
 		(size 12.7 10.16)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -1868,9 +1878,9 @@
 		(fill
 			(color 0 0 0 0.0000)
 		)
-		(uuid "3ae53f8f-28ff-49f7-a7e5-5f4906ff6e9f")
+		(uuid "588f5835-cb1f-4f0f-a6d8-14078db037a9")
 		(property "Sheetname" "Current Limit"
-			(at 172.72 116.1284 0)
+			(at 149.86 109.7784 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1879,7 +1889,7 @@
 			)
 		)
 		(property "Sheetfile" "i_lim.kicad_sch"
-			(at 172.72 127.5846 0)
+			(at 149.86 121.2346 0)
 			(effects
 				(font
 					(size 1.27 1.27)
