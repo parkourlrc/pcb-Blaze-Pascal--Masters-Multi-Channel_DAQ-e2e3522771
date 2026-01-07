@@ -1,5 +1,5 @@
 (fp_lib_table
   (version 7)
-  (lib (name "Symbole Niestandardowe")(type "KiCad")(uri "${KIPRJMOD}/Symbole Niestandardowe")(options "")(descr ""))
-  (lib (name "0my_project")(type "KiCad")(uri "${KIPRJMOD}/nosuz-lib/0my_project.pretty")(options "")(descr ""))
+  (lib (name "Footprints")(type "KiCad")(uri "${KIPRJMOD}/Custom Elements/Footprints")(options "")(descr ""))
+  (lib (name "nosuz-lib")(type "KiCad")(uri "${KIPRJMOD}/Custom Elements/Footprints/nosuz-lib.pretty")(options "")(descr ""))
 )
