@@ -442,7 +442,7 @@
       "no_connect_dangling": "warning",
       "pin_not_connected": "error",
       "pin_not_driven": "error",
-      "pin_to_pin": "warning",
+      "pin_to_pin": "error",
       "power_pin_not_driven": "error",
       "same_local_global_label": "warning",
       "similar_label_and_power": "warning",
@@ -557,10 +557,22 @@
       "/Frontend_A/IN-": [
         "100Ω_Diff"
       ],
+      "/Frontend_A/OUT+": [
+        "100Ω_Diff"
+      ],
+      "/Frontend_A/OUT-": [
+        "100Ω_Diff"
+      ],
       "/Frontend_B/IN+": [
         "100Ω_Diff"
       ],
       "/Frontend_B/IN-": [
+        "100Ω_Diff"
+      ],
+      "/Frontend_B/OUT+": [
+        "100Ω_Diff"
+      ],
+      "/Frontend_B/OUT-": [
         "100Ω_Diff"
       ],
       "Net-(C208-Pad1)": [
@@ -733,7 +745,7 @@
     },
     "net_format_name": "",
     "page_layout_descr_file": "",
-    "plot_directory": "",
+    "plot_directory": "./",
     "space_save_all_events": true,
     "spice_current_sheet_as_root": false,
     "spice_external_command": "spice \"%I\"",
@@ -750,14 +762,6 @@
       "Root"
     ],
     [
-      "432d335e-3bdf-4059-804d-950665f5daae",
-      "Frontend_A"
-    ],
-    [
-      "42573d4b-897a-4b39-b390-5aec3e7d5219",
-      "Frontend_B"
-    ],
-    [
       "311c8dc1-b274-4dc7-a3e9-ada04de3d057",
       "Power"
     ],
@@ -766,12 +770,24 @@
       "Offset"
     ],
     [
-      "ac03586f-1bb8-4df5-9555-7a094f5f70cd",
-      "ADC"
+      "432d335e-3bdf-4059-804d-950665f5daae",
+      "Frontend_A"
+    ],
+    [
+      "42573d4b-897a-4b39-b390-5aec3e7d5219",
+      "Frontend_B"
     ],
     [
       "eb2ff350-37c7-46f8-994a-978f19396d88",
       "Clock"
+    ],
+    [
+      "ac03586f-1bb8-4df5-9555-7a094f5f70cd",
+      "ADC"
+    ],
+    [
+      "fa339586-acaf-4846-b506-bdd89e4ea1ac",
+      "Connectors"
     ]
   ],
   "text_variables": {}
