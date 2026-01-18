@@ -1,0 +1,4 @@
+1. Frontend-on-a-chip
+2. Jeden relay
+3. Filtr AA przed ADC: C-L-C-L-Rt
+4. Rezystory szeregowe terminujące na wyjściu FOC

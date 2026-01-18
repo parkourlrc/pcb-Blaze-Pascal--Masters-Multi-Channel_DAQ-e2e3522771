@@ -24,7 +24,7 @@
 		)
 		(uuid 619141ce-27a9-40c0-b0ed-0aae33f2eee0)
 	)
-	(text "Notes"
+	(text "Changes from last version:"
 		(exclude_from_sim no)
 		(at 160.02 20.32 0)
 		(effects
@@ -48,7 +48,7 @@
 		)
 		(uuid "34f64b09-a5ae-453d-819b-1c3723f37bc3")
 	)
-	(text "\n	>\n\n	>\n\n	>\n\n	>\n\n	>\n\n"
+	(text "\n	>(Cosmetic) Changed front-end schematic layout to hierarchical\n\n	>Added buffer stage to front-end\n\n	>Changed differential amp AD8138 -> AD8132\n\n	>Added input protection diodes\n\n	>Changed PSU layout for symmetric power\n\n	>\n\n"
 		(exclude_from_sim no)
 		(at 160.02 20.32 0)
 		(effects
@@ -74,7 +74,7 @@
 	)
 	(text "\n	> V1.0 - to be established"
 		(exclude_from_sim no)
-		(at 160.02 118.11 0)
+		(at 15.24 152.4 0)
 		(effects
 			(font
 				(size 1.905 1.905)
@@ -98,7 +98,7 @@
 	)
 	(text "Revision history"
 		(exclude_from_sim no)
-		(at 160.02 118.11 0)
+		(at 15.24 152.4 0)
 		(effects
 			(font
 				(size 3.81 3.81)
@@ -151,16 +151,6 @@
 			(type solid)
 		)
 		(uuid "0b8ae7c7-4cb8-472c-bc88-b7f1f3e5837b")
-	)
-	(polyline
-		(pts
-			(xy 15.24 158.75) (xy 137.16 158.75)
-		)
-		(stroke
-			(width 0)
-			(type solid)
-		)
-		(uuid "1f3870a8-6884-4957-b08f-616f6b8626d2")
 	)
 	(polyline
 		(pts
@@ -254,7 +244,7 @@
 	)
 	(polyline
 		(pts
-			(xy 160.02 118.11) (xy 281.94 118.11)
+			(xy 15.24 152.4) (xy 137.16 152.4)
 		)
 		(stroke
 			(width 0)

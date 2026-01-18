@@ -107,6 +107,7 @@
         "solder_mask_bridge": "error",
         "starved_thermal": "error",
         "text_height": "warning",
+        "text_on_edge_cuts": "error",
         "text_thickness": "warning",
         "through_hole_pad_without_hole": "error",
         "too_many_vias": "error",
@@ -452,6 +453,7 @@
       "single_global_label": "ignore",
       "unannotated": "error",
       "unconnected_wire_endpoint": "warning",
+      "undefined_netclass": "error",
       "unit_value_mismatch": "error",
       "unresolved_variable": "error",
       "wire_dangling": "error"
@@ -492,8 +494,8 @@
         "microvia_diameter": 0.3,
         "microvia_drill": 0.3,
         "name": "100Ω_Diff",
-        "pcb_color": "rgba(0, 0, 0, 0.000)",
-        "priority": 1,
+        "pcb_color": "rgb(221, 133, 0)",
+        "priority": 2,
         "schematic_color": "rgb(221, 133, 0)",
         "track_width": 0.1217,
         "via_diameter": 0.2,
@@ -506,8 +508,8 @@
         "microvia_diameter": 0.3,
         "microvia_drill": 0.3,
         "name": "50Ω_S",
-        "pcb_color": "rgba(0, 0, 0, 0.000)",
-        "priority": 2,
+        "pcb_color": "rgb(194, 194, 0)",
+        "priority": 3,
         "schematic_color": "rgb(194, 194, 0)",
         "track_width": 0.156464,
         "via_diameter": 0.2,
@@ -519,9 +521,23 @@
         "diff_pair_width": 0.2,
         "microvia_diameter": 0.3,
         "microvia_drill": 0.1,
-        "name": "Power",
-        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "name": "Gnd",
+        "pcb_color": "rgb(72, 72, 72)",
         "priority": 0,
+        "schematic_color": "rgb(72, 72, 72)",
+        "track_width": 0.2,
+        "via_diameter": 0.6,
+        "via_drill": 0.3
+      },
+      {
+        "clearance": 0.3,
+        "diff_pair_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "Power",
+        "pcb_color": "rgb(194, 0, 0)",
+        "priority": 1,
         "schematic_color": "rgb(194, 0, 0)",
         "track_width": 0.2,
         "via_diameter": 0.6,
@@ -536,7 +552,16 @@
       "+3.3V": [
         "Power"
       ],
+      "+3.3VA": [
+        "Power"
+      ],
       "+3.3V_{A}": [
+        "Power"
+      ],
+      "+5VA": [
+        "Power"
+      ],
+      "-5VA": [
         "Power"
       ],
       "/ADC/IN_{A}": [
@@ -551,6 +576,12 @@
       "/ADC/~{IN_{B}}": [
         "100Ω_Diff"
       ],
+      "/Frontend_A/Differential Amplifier/DIFF_OUT+": [
+        "100Ω_Diff"
+      ],
+      "/Frontend_A/Differential Amplifier/DIFF_OUT-": [
+        "100Ω_Diff"
+      ],
       "/Frontend_A/IN+": [
         "100Ω_Diff"
       ],
@@ -561,6 +592,18 @@
         "100Ω_Diff"
       ],
       "/Frontend_A/OUT-": [
+        "100Ω_Diff"
+      ],
+      "/Frontend_A/Variable Gain Amplifier/OUT+": [
+        "100Ω_Diff"
+      ],
+      "/Frontend_A/Variable Gain Amplifier/OUT-": [
+        "100Ω_Diff"
+      ],
+      "/Frontend_B/Differential Amplifier/DIFF_OUT+": [
+        "100Ω_Diff"
+      ],
+      "/Frontend_B/Differential Amplifier/DIFF_OUT-": [
         "100Ω_Diff"
       ],
       "/Frontend_B/IN+": [
@@ -575,10 +618,49 @@
       "/Frontend_B/OUT-": [
         "100Ω_Diff"
       ],
+      "/Frontend_B/Variable Gain Amplifier/OUT+": [
+        "100Ω_Diff"
+      ],
+      "/Frontend_B/Variable Gain Amplifier/OUT-": [
+        "100Ω_Diff"
+      ],
+      "GND": [
+        "Gnd"
+      ],
+      "Net-(C1704-Pad1)": [
+        "100Ω_Diff"
+      ],
+      "Net-(C1704-Pad2)": [
+        "100Ω_Diff"
+      ],
+      "Net-(C1705-Pad1)": [
+        "100Ω_Diff"
+      ],
+      "Net-(C1705-Pad2)": [
+        "100Ω_Diff"
+      ],
+      "Net-(C1801-Pad1)": [
+        "100Ω_Diff"
+      ],
+      "Net-(C1801-Pad2)": [
+        "100Ω_Diff"
+      ],
+      "Net-(C1802-Pad1)": [
+        "100Ω_Diff"
+      ],
+      "Net-(C1802-Pad2)": [
+        "100Ω_Diff"
+      ],
       "Net-(C208-Pad1)": [
         "100Ω_Diff"
       ],
+      "Net-(C208-Pad1)_1": [
+        "100Ω_Diff"
+      ],
       "Net-(C208-Pad2)": [
+        "100Ω_Diff"
+      ],
+      "Net-(C208-Pad2)_1": [
         "100Ω_Diff"
       ],
       "Net-(C308-Pad1)": [
@@ -587,10 +669,22 @@
       "Net-(C308-Pad2)": [
         "100Ω_Diff"
       ],
+      "Net-(J202-Pin_2)": [
+        "Power"
+      ],
+      "Net-(J203-Pin_2)": [
+        "Power"
+      ],
       "Net-(L201-Pad1)": [
         "100Ω_Diff"
       ],
+      "Net-(L201-Pad1)_1": [
+        "100Ω_Diff"
+      ],
       "Net-(L202-Pad1)": [
+        "100Ω_Diff"
+      ],
+      "Net-(L202-Pad1)_1": [
         "100Ω_Diff"
       ],
       "Net-(L301-Pad1)": [
@@ -788,6 +882,46 @@
     [
       "fa339586-acaf-4846-b506-bdd89e4ea1ac",
       "Connectors"
+    ],
+    [
+      "f9260b09-6760-4a12-af11-5548f7950743",
+      "ACDC_Coupling"
+    ],
+    [
+      "2aae8d21-fe34-4f57-bd15-d972d6923c0c",
+      "Attrnuator"
+    ],
+    [
+      "0e2b0481-8ff8-4439-8b3b-faec27751bf7",
+      "Buffer"
+    ],
+    [
+      "712764f9-4e77-4625-b21f-6c057ce77e43",
+      "Differential Amplifier"
+    ],
+    [
+      "f4c72f8e-cf11-41dc-bb74-212e6251b04c",
+      "Variable Gain Amplifier"
+    ],
+    [
+      "f9260b09-6760-4a12-af11-5548f7950743",
+      "ACDC_Coupling"
+    ],
+    [
+      "2aae8d21-fe34-4f57-bd15-d972d6923c0c",
+      "Attrnuator"
+    ],
+    [
+      "0e2b0481-8ff8-4439-8b3b-faec27751bf7",
+      "Buffer"
+    ],
+    [
+      "712764f9-4e77-4625-b21f-6c057ce77e43",
+      "Differential Amplifier"
+    ],
+    [
+      "f4c72f8e-cf11-41dc-bb74-212e6251b04c",
+      "Variable Gain Amplifier"
     ]
   ],
   "text_variables": {}

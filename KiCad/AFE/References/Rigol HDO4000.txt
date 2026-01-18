@@ -1,0 +1,2 @@
+1. Frontend-on-a-chip
+2. Filtr AA przed ADC: PI C-L-C, R terminujący
