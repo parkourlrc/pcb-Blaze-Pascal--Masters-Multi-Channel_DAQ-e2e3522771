@@ -187,7 +187,8 @@
         }
       ],
       "track_widths": [
-        0.0
+        0.0,
+        0.1
       ],
       "tuning_pattern_settings": {
         "diff_pair_defaults": {
@@ -488,15 +489,29 @@
         "wire_width": 6
       },
       {
+        "clearance": 0.3,
+        "diff_pair_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "-Power",
+        "pcb_color": "rgb(0, 0, 255)",
+        "priority": 2,
+        "schematic_color": "rgb(0, 0, 255)",
+        "track_width": 0.2,
+        "via_diameter": 0.6,
+        "via_drill": 0.3
+      },
+      {
         "clearance": 0.2032,
         "diff_pair_gap": 0.2,
         "diff_pair_width": 0.1,
         "microvia_diameter": 0.3,
         "microvia_drill": 0.3,
-        "name": "100Ω_Diff",
-        "pcb_color": "rgb(221, 133, 0)",
-        "priority": 2,
-        "schematic_color": "rgb(221, 133, 0)",
+        "name": "100Ω",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 3,
+        "schematic_color": "rgb(0, 132, 0)",
         "track_width": 0.1217,
         "via_diameter": 0.2,
         "via_drill": 0.6
@@ -507,11 +522,25 @@
         "diff_pair_width": 0.1,
         "microvia_diameter": 0.3,
         "microvia_drill": 0.3,
-        "name": "50Ω_S",
-        "pcb_color": "rgb(194, 194, 0)",
-        "priority": 3,
-        "schematic_color": "rgb(194, 194, 0)",
-        "track_width": 0.156464,
+        "name": "50Ω",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 5,
+        "schematic_color": "rgb(0, 132, 0)",
+        "track_width": 0.1565,
+        "via_diameter": 0.2,
+        "via_drill": 0.6
+      },
+      {
+        "clearance": 0.2032,
+        "diff_pair_gap": 0.2,
+        "diff_pair_width": 0.1,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.3,
+        "name": "75Ω",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 4,
+        "schematic_color": "rgb(0, 132, 0)",
+        "track_width": 0.2286,
         "via_diameter": 0.2,
         "via_drill": 0.6
       },
@@ -523,7 +552,7 @@
         "microvia_drill": 0.1,
         "name": "Gnd",
         "pcb_color": "rgb(72, 72, 72)",
-        "priority": 0,
+        "priority": 1,
         "schematic_color": "rgb(72, 72, 72)",
         "track_width": 0.2,
         "via_diameter": 0.6,
@@ -536,9 +565,9 @@
         "microvia_diameter": 0.3,
         "microvia_drill": 0.1,
         "name": "Power",
-        "pcb_color": "rgb(194, 0, 0)",
-        "priority": 1,
-        "schematic_color": "rgb(194, 0, 0)",
+        "pcb_color": "rgb(255, 0, 0)",
+        "priority": 0,
+        "schematic_color": "rgb(255, 0, 0)",
         "track_width": 0.2,
         "via_diameter": 0.6,
         "via_drill": 0.3
@@ -555,6 +584,9 @@
       "+3.3VA": [
         "Power"
       ],
+      "+3.3VD": [
+        "Power"
+      ],
       "+3.3V_{A}": [
         "Power"
       ],
@@ -562,7 +594,7 @@
         "Power"
       ],
       "-5VA": [
-        "Power"
+        "-Power"
       ],
       "/ADC/IN_{A}": [
         "100Ω_Diff"
@@ -576,11 +608,32 @@
       "/ADC/~{IN_{B}}": [
         "100Ω_Diff"
       ],
+      "/Frontend_A/ACDC_Coupling/ACDC_OUT": [
+        "50Ω"
+      ],
+      "/Frontend_A/ACDC_Coupling/SIG_IN": [
+        "50Ω"
+      ],
+      "/Frontend_A/Attrnuator/AMP_OUT": [
+        "50Ω"
+      ],
+      "/Frontend_A/Attrnuator/x1": [
+        "50Ω"
+      ],
+      "/Frontend_A/Attrnuator/x10_IN": [
+        "50Ω"
+      ],
+      "/Frontend_A/Attrnuator/x10_OUT": [
+        "50Ω"
+      ],
+      "/Frontend_A/Buffer/AMP_OUT": [
+        "50Ω"
+      ],
       "/Frontend_A/Differential Amplifier/DIFF_OUT+": [
-        "100Ω_Diff"
+        "100Ω"
       ],
       "/Frontend_A/Differential Amplifier/DIFF_OUT-": [
-        "100Ω_Diff"
+        "100Ω"
       ],
       "/Frontend_A/IN+": [
         "100Ω_Diff"
@@ -594,17 +647,50 @@
       "/Frontend_A/OUT-": [
         "100Ω_Diff"
       ],
+      "/Frontend_A/Variable Gain Amplifier/OP+": [
+        "75Ω"
+      ],
+      "/Frontend_A/Variable Gain Amplifier/OP-": [
+        "75Ω"
+      ],
       "/Frontend_A/Variable Gain Amplifier/OUT+": [
         "100Ω_Diff"
       ],
       "/Frontend_A/Variable Gain Amplifier/OUT-": [
         "100Ω_Diff"
       ],
+      "/Frontend_A/Variable Gain Amplifier/VGA_OUT+": [
+        "75Ω"
+      ],
+      "/Frontend_A/Variable Gain Amplifier/VGA_OUT-": [
+        "75Ω"
+      ],
+      "/Frontend_B/ACDC_Coupling/ACDC_OUT": [
+        "50Ω"
+      ],
+      "/Frontend_B/ACDC_Coupling/SIG_IN": [
+        "50Ω"
+      ],
+      "/Frontend_B/Attrnuator/AMP_OUT": [
+        "50Ω"
+      ],
+      "/Frontend_B/Attrnuator/x1": [
+        "50Ω"
+      ],
+      "/Frontend_B/Attrnuator/x10_IN": [
+        "50Ω"
+      ],
+      "/Frontend_B/Attrnuator/x10_OUT": [
+        "50Ω"
+      ],
+      "/Frontend_B/Buffer/AMP_OUT": [
+        "50Ω"
+      ],
       "/Frontend_B/Differential Amplifier/DIFF_OUT+": [
-        "100Ω_Diff"
+        "100Ω"
       ],
       "/Frontend_B/Differential Amplifier/DIFF_OUT-": [
-        "100Ω_Diff"
+        "100Ω"
       ],
       "/Frontend_B/IN+": [
         "100Ω_Diff"
@@ -618,37 +704,31 @@
       "/Frontend_B/OUT-": [
         "100Ω_Diff"
       ],
+      "/Frontend_B/Variable Gain Amplifier/OP+": [
+        "75Ω"
+      ],
+      "/Frontend_B/Variable Gain Amplifier/OP-": [
+        "75Ω"
+      ],
       "/Frontend_B/Variable Gain Amplifier/OUT+": [
         "100Ω_Diff"
       ],
       "/Frontend_B/Variable Gain Amplifier/OUT-": [
         "100Ω_Diff"
       ],
+      "/Frontend_B/Variable Gain Amplifier/VGA_OUT+": [
+        "75Ω"
+      ],
+      "/Frontend_B/Variable Gain Amplifier/VGA_OUT-": [
+        "75Ω"
+      ],
       "GND": [
         "Gnd"
       ],
-      "Net-(C1704-Pad1)": [
+      "Net-(C116-Pad1)": [
         "100Ω_Diff"
       ],
-      "Net-(C1704-Pad2)": [
-        "100Ω_Diff"
-      ],
-      "Net-(C1705-Pad1)": [
-        "100Ω_Diff"
-      ],
-      "Net-(C1705-Pad2)": [
-        "100Ω_Diff"
-      ],
-      "Net-(C1801-Pad1)": [
-        "100Ω_Diff"
-      ],
-      "Net-(C1801-Pad2)": [
-        "100Ω_Diff"
-      ],
-      "Net-(C1802-Pad1)": [
-        "100Ω_Diff"
-      ],
-      "Net-(C1802-Pad2)": [
+      "Net-(C116-Pad2)": [
         "100Ω_Diff"
       ],
       "Net-(C208-Pad1)": [
@@ -663,16 +743,28 @@
       "Net-(C208-Pad2)_1": [
         "100Ω_Diff"
       ],
+      "Net-(C216-Pad1)": [
+        "100Ω_Diff"
+      ],
+      "Net-(C216-Pad2)": [
+        "100Ω_Diff"
+      ],
       "Net-(C308-Pad1)": [
         "100Ω_Diff"
       ],
       "Net-(C308-Pad2)": [
         "100Ω_Diff"
       ],
+      "Net-(J2-Pin_2)": [
+        "Power"
+      ],
+      "Net-(J201-Pin_2)": [
+        "Power"
+      ],
       "Net-(J202-Pin_2)": [
         "Power"
       ],
-      "Net-(J203-Pin_2)": [
+      "Net-(J3-Pin_2)": [
         "Power"
       ],
       "Net-(L201-Pad1)": [
@@ -693,11 +785,17 @@
       "Net-(L302-Pad1)": [
         "100Ω_Diff"
       ],
+      "Net-(R122-Pad2)": [
+        "50Ω"
+      ],
       "Net-(R214-Pad2)": [
         "100Ω_Diff"
       ],
       "Net-(R215-Pad1)": [
         "100Ω_Diff"
+      ],
+      "Net-(R222-Pad2)": [
+        "50Ω"
       ],
       "Net-(R314-Pad2)": [
         "100Ω_Diff"
@@ -801,14 +899,110 @@
           "label": "Datasheet",
           "name": "Datasheet",
           "show": true
+        },
+        {
+          "group_by": false,
+          "label": "Check_prices",
+          "name": "Check_prices",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Description_1",
+          "name": "Description_1",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "MF",
+          "name": "MF",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "MP",
+          "name": "MP",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "MPN",
+          "name": "MPN",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "OC_FARNELL",
+          "name": "OC_FARNELL",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "OC_NEWARK",
+          "name": "OC_NEWARK",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "PACKAGE",
+          "name": "PACKAGE",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Package",
+          "name": "Package",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Price",
+          "name": "Price",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "SUPPLIER",
+          "name": "SUPPLIER",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "SnapEDA_Link",
+          "name": "SnapEDA_Link",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Availability",
+          "name": "Availability",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Opis",
+          "name": "Description",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "#",
+          "name": "${ITEM_NUMBER}",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Akizuki",
+          "name": "Akizuki",
+          "show": false
         }
       ],
       "filter_string": "",
       "group_symbols": true,
       "include_excluded_from_bom": true,
-      "name": "Default Editing",
+      "name": "",
       "sort_asc": true,
-      "sort_field": "Oznaczenie"
+      "sort_field": "Reference"
     },
     "connection_grid_size": 50.0,
     "drawing": {
@@ -860,16 +1054,12 @@
       "Power"
     ],
     [
+      "fa339586-acaf-4846-b506-bdd89e4ea1ac",
+      "Connectors"
+    ],
+    [
       "7c00e535-8519-4974-9c7e-3a457b281860",
       "Offset"
-    ],
-    [
-      "432d335e-3bdf-4059-804d-950665f5daae",
-      "Frontend_A"
-    ],
-    [
-      "42573d4b-897a-4b39-b390-5aec3e7d5219",
-      "Frontend_B"
     ],
     [
       "eb2ff350-37c7-46f8-994a-978f19396d88",
@@ -880,8 +1070,8 @@
       "ADC"
     ],
     [
-      "fa339586-acaf-4846-b506-bdd89e4ea1ac",
-      "Connectors"
+      "432d335e-3bdf-4059-804d-950665f5daae",
+      "Frontend_A"
     ],
     [
       "f9260b09-6760-4a12-af11-5548f7950743",
@@ -902,6 +1092,10 @@
     [
       "f4c72f8e-cf11-41dc-bb74-212e6251b04c",
       "Variable Gain Amplifier"
+    ],
+    [
+      "42573d4b-897a-4b39-b390-5aec3e7d5219",
+      "Frontend_B"
     ],
     [
       "f9260b09-6760-4a12-af11-5548f7950743",

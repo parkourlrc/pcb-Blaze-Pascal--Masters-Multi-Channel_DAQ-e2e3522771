@@ -1,0 +1,29 @@
+Version 4
+SymbolType BLOCK
+RECTANGLE Normal -64 -72 64 72
+WINDOW 0 0 -72 Bottom 2
+WINDOW 3 0 72 Top 2
+SYMATTR Prefix X
+SYMATTR Value ADA4817
+SYMATTR ModelFile C:\Users\blaze\Documents\GitHub\Magisteer\LTSpice\SPICE models\ada4817.cir
+PIN -64 -32 LEFT 8
+PINATTR PinName In+
+PINATTR SpiceOrder 1
+PIN -64 0 LEFT 8
+PINATTR PinName In-
+PINATTR SpiceOrder 2
+PIN -64 32 LEFT 8
+PINATTR PinName V+
+PINATTR SpiceOrder 3
+PIN 64 -48 RIGHT 8
+PINATTR PinName V-
+PINATTR SpiceOrder 4
+PIN 64 -16 RIGHT 8
+PINATTR PinName Out
+PINATTR SpiceOrder 5
+PIN 64 16 RIGHT 8
+PINATTR PinName Fb
+PINATTR SpiceOrder 6
+PIN 64 48 RIGHT 8
+PINATTR PinName Pd
+PINATTR SpiceOrder 7

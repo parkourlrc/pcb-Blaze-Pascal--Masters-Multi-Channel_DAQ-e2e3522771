@@ -1064,7 +1064,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1e911e61-dde9-4dc2-9b9f-c9cf4875da13")
-		(property "Reference" "#PWR0710"
+		(property "Reference" "#PWR054"
 			(at 97.79 41.91 0)
 			(effects
 				(font
@@ -1114,7 +1114,7 @@
 		(instances
 			(project "AFE"
 				(path "/76fdaa1e-e8a7-4952-b5ca-a1b44f8fd64e/eb2ff350-37c7-46f8-994a-978f19396d88"
-					(reference "#PWR0710")
+					(reference "#PWR054")
 					(unit 1)
 				)
 			)
@@ -1130,7 +1130,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "236f6cb4-0de9-48c1-a3bf-fb6f77798a01")
-		(property "Reference" "C703"
+		(property "Reference" "C18"
 			(at 101.6 30.4799 0)
 			(effects
 				(font
@@ -1184,7 +1184,7 @@
 		(instances
 			(project "AFE"
 				(path "/76fdaa1e-e8a7-4952-b5ca-a1b44f8fd64e/eb2ff350-37c7-46f8-994a-978f19396d88"
-					(reference "C703")
+					(reference "C18")
 					(unit 1)
 				)
 			)
@@ -1200,7 +1200,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2bb7a241-5f8d-4f06-9169-3862898337fc")
-		(property "Reference" "#PWR0706"
+		(property "Reference" "#PWR022"
 			(at 55.88 35.56 0)
 			(effects
 				(font
@@ -1250,7 +1250,7 @@
 		(instances
 			(project "AFE"
 				(path "/76fdaa1e-e8a7-4952-b5ca-a1b44f8fd64e/eb2ff350-37c7-46f8-994a-978f19396d88"
-					(reference "#PWR0706")
+					(reference "#PWR022")
 					(unit 1)
 				)
 			)
@@ -1266,7 +1266,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2edc56b1-703b-445a-9adf-01fc6e76032b")
-		(property "Reference" "C702"
+		(property "Reference" "C5"
 			(at 44.45 31.7499 0)
 			(effects
 				(font
@@ -1320,7 +1320,7 @@
 		(instances
 			(project "AFE"
 				(path "/76fdaa1e-e8a7-4952-b5ca-a1b44f8fd64e/eb2ff350-37c7-46f8-994a-978f19396d88"
-					(reference "C702")
+					(reference "C5")
 					(unit 1)
 				)
 			)
@@ -1336,7 +1336,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "45dd9649-a90b-4ee3-a850-b40779e55c3a")
-		(property "Reference" "#PWR0708"
+		(property "Reference" "#PWR035"
 			(at 67.31 60.96 0)
 			(effects
 				(font
@@ -1386,7 +1386,7 @@
 		(instances
 			(project "AFE"
 				(path "/76fdaa1e-e8a7-4952-b5ca-a1b44f8fd64e/eb2ff350-37c7-46f8-994a-978f19396d88"
-					(reference "#PWR0708")
+					(reference "#PWR035")
 					(unit 1)
 				)
 			)
@@ -1402,7 +1402,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "49854e08-ea81-4635-a18f-71dcfcc0debd")
-		(property "Reference" "U701"
+		(property "Reference" "U5"
 			(at 69.4533 34.29 0)
 			(effects
 				(font
@@ -1420,7 +1420,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_SO:TSSOP-8_4.4x3mm_P0.65mm"
+		(property "Footprint" "PCM_Package_SO_AKL:TSSOP-8_4.4x3mm_P0.65mm"
 			(at 72.39 59.69 0)
 			(effects
 				(font
@@ -1476,7 +1476,7 @@
 		(instances
 			(project "AFE"
 				(path "/76fdaa1e-e8a7-4952-b5ca-a1b44f8fd64e/eb2ff350-37c7-46f8-994a-978f19396d88"
-					(reference "U701")
+					(reference "U5")
 					(unit 1)
 				)
 			)
@@ -1492,7 +1492,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "68e71bd0-2747-4a6d-ae13-ec46c67a8cf4")
-		(property "Reference" "#PWR0701"
+		(property "Reference" "#PWR08"
 			(at 22.86 45.72 0)
 			(effects
 				(font
@@ -1542,7 +1542,7 @@
 		(instances
 			(project "AFE"
 				(path "/76fdaa1e-e8a7-4952-b5ca-a1b44f8fd64e/eb2ff350-37c7-46f8-994a-978f19396d88"
-					(reference "#PWR0701")
+					(reference "#PWR08")
 					(unit 1)
 				)
 			)
@@ -1558,7 +1558,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7b2a39a1-ac34-4256-93df-e9c30348a9d2")
-		(property "Reference" "#PWR0702"
+		(property "Reference" "#PWR011"
 			(at 31.75 30.48 0)
 			(effects
 				(font
@@ -1608,7 +1608,7 @@
 		(instances
 			(project "AFE"
 				(path "/76fdaa1e-e8a7-4952-b5ca-a1b44f8fd64e/eb2ff350-37c7-46f8-994a-978f19396d88"
-					(reference "#PWR0702")
+					(reference "#PWR011")
 					(unit 1)
 				)
 			)
@@ -1624,7 +1624,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a389db40-2d45-4ba3-b9db-105e8c401141")
-		(property "Reference" "#PWR0703"
+		(property "Reference" "#PWR012"
 			(at 31.75 60.96 0)
 			(effects
 				(font
@@ -1674,7 +1674,7 @@
 		(instances
 			(project "AFE"
 				(path "/76fdaa1e-e8a7-4952-b5ca-a1b44f8fd64e/eb2ff350-37c7-46f8-994a-978f19396d88"
-					(reference "#PWR0703")
+					(reference "#PWR012")
 					(unit 1)
 				)
 			)
@@ -1690,7 +1690,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ad63b19b-5132-4801-ae74-b586bdf91e3e")
-		(property "Reference" "#PWR0705"
+		(property "Reference" "#PWR019"
 			(at 40.64 43.18 0)
 			(effects
 				(font
@@ -1740,7 +1740,7 @@
 		(instances
 			(project "AFE"
 				(path "/76fdaa1e-e8a7-4952-b5ca-a1b44f8fd64e/eb2ff350-37c7-46f8-994a-978f19396d88"
-					(reference "#PWR0705")
+					(reference "#PWR019")
 					(unit 1)
 				)
 			)
@@ -1755,7 +1755,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "b3df96f5-c93e-4e29-82d3-948b57994137")
-		(property "Reference" "Y701"
+		(property "Reference" "Y1"
 			(at 46.482 50.8 0)
 			(effects
 				(font
@@ -1771,7 +1771,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Oscillator:Oscillator_SMD_SeikoEpson_SG8002LB-4Pin_5.0x3.2mm_HandSoldering"
+		(property "Footprint" "Oscillator:Oscillator_SMD_SeikoEpson_SG8002LB-4Pin_5.0x3.2mm"
 			(at 49.53 55.88 0)
 			(effects
 				(font
@@ -1813,7 +1813,7 @@
 		(instances
 			(project "AFE"
 				(path "/76fdaa1e-e8a7-4952-b5ca-a1b44f8fd64e/eb2ff350-37c7-46f8-994a-978f19396d88"
-					(reference "Y701")
+					(reference "Y1")
 					(unit 1)
 				)
 			)
@@ -1829,7 +1829,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c5a8dd29-d0d9-4520-9baa-56d80d2fd11c")
-		(property "Reference" "#PWR0709"
+		(property "Reference" "#PWR053"
 			(at 97.79 31.75 0)
 			(effects
 				(font
@@ -1879,7 +1879,7 @@
 		(instances
 			(project "AFE"
 				(path "/76fdaa1e-e8a7-4952-b5ca-a1b44f8fd64e/eb2ff350-37c7-46f8-994a-978f19396d88"
-					(reference "#PWR0709")
+					(reference "#PWR053")
 					(unit 1)
 				)
 			)
@@ -1895,7 +1895,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d95a7f6d-7f92-46fb-a36d-452808cbbbea")
-		(property "Reference" "#PWR0707"
+		(property "Reference" "#PWR034"
 			(at 67.31 35.56 0)
 			(effects
 				(font
@@ -1945,7 +1945,7 @@
 		(instances
 			(project "AFE"
 				(path "/76fdaa1e-e8a7-4952-b5ca-a1b44f8fd64e/eb2ff350-37c7-46f8-994a-978f19396d88"
-					(reference "#PWR0707")
+					(reference "#PWR034")
 					(unit 1)
 				)
 			)
