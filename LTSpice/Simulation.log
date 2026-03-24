@@ -1,11 +1,19 @@
 LTspice 24.1.4 for Windows
 Circuit: C:\Users\blaze\Documents\GitHub\Magisteer\LTSpice\Simulation.net
-Start Time: Tue Mar 17 21:14:57 2026
+Start Time: Thu Mar 19 18:49:46 2026
 solver = Alternate
 Maximum thread count: 16
 tnom = 27
 temp = 27
 method = trap
+C:\Users\blaze\Documents\GitHub\Magisteer\LTSpice\Simulation.net(31): Limiting rise time to 1e-09.
+
+V5 TestSig 0 PULSE(0 2.4 0 0 0 10n 20n) AC 0.1
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+C:\Users\blaze\Documents\GitHub\Magisteer\LTSpice\Simulation.net(31): Limiting fall time to 1e-09.
+
+V5 TestSig 0 PULSE(0 2.4 0 0 0 10n 20n) AC 0.1
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 Direct Newton iteration failed to find .op point.  (Use ".option noopiter" to skip.)
 Starting Gmin stepping
 Gmin = 10
@@ -33,9 +41,87 @@ vernier = 0.000771604
 vernier = 0.000578703
 vernier = 0.000434027
 Gmin = 0
-Gmin stepping succeeded in finding the operating point.
+Gmin stepping failed
 
-Total elapsed time: 1.653 seconds.
+Starting source stepping with srcstepmethod=0
+Source Step = 3.0303%
+Source Step = 33.3333%
+Source Step = 63.6364%
+Source Step = 66.5246%
+vernier = 0.00390625
+Source Step = 66.5039%
+Source Step = 66.5335%
+Source Step = 66.5631%
+Source Step = 66.5927%
+Source Step = 66.6223%
+vernier = 0.00146484
+Source Step = 66.6578%
+Source Step = 66.7022%
+Source Step = 66.7466%
+Source Step = 66.791%
+Source Step = 66.8353%
+vernier = 0.00219727
+Source Step = 66.8864%
+Source Step = 66.953%
+Source Step = 67.0196%
+Source Step = 67.0861%
+Source Step = 67.1527%
+vernier = 0.0032959
+Source Step = 67.226%
+Source Step = 67.3258%
+Source Step = 67.4257%
+Source Step = 67.5256%
+Source Step = 67.6255%
+vernier = 0.00494385
+Source Step = 67.7303%
+Source Step = 67.8802%
+Source Step = 68.03%
+Source Step = 68.1798%
+Source Step = 68.3296%
+Source Step = 68.4794%
+vernier = 0.00741577
+Source Step = 68.7041%
+Source Step = 68.9289%
+Source Step = 69.1536%
+Source Step = 69.3783%
+Source Step = 69.603%
+vernier = 0.0111237
+Source Step = 69.9289%
+Source Step = 70.2659%
+Source Step = 70.603%
+Source Step = 70.9401%
+Source Step = 71.2772%
+vernier = 0.0166855
+Source Step = 71.7491%
+Source Step = 72.2547%
+Source Step = 72.7603%
+Source Step = 73.266%
+Source Step = 73.7716%
+vernier = 0.0250282
+Source Step = 74.4542%
+Source Step = 75.2126%
+Source Step = 75.971%
+Source Step = 76.7295%
+Source Step = 77.4879%
+vernier = 0.0375423
+Source Step = 78.4738%
+Source Step = 79.6115%
+Source Step = 80.7491%
+Source Step = 81.8868%
+Source Step = 83.0244%
+vernier = 0.0563135
+Source Step = 84.4465%
+Source Step = 86.153%
+Source Step = 87.8594%
+Source Step = 89.5659%
+Source Step = 91.2724%
+vernier = 0.0844703
+Source Step = 93.3201%
+Source Step = 95.8798%
+Source Step = 98.4395%
+Source stepping succeeded in finding the operating point.
+
+Total elapsed time: 3.230 seconds.
 
 Files loaded:
 C:\Users\blaze\Documents\GitHub\Magisteer\LTSpice\Simulation.net

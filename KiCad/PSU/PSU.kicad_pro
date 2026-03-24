@@ -101,6 +101,7 @@
         "solder_mask_bridge": "error",
         "starved_thermal": "error",
         "text_height": "error",
+        "text_on_edge_cuts": "error",
         "text_thickness": "error",
         "through_hole_pad_without_hole": "error",
         "too_many_vias": "error",
@@ -439,6 +440,7 @@
       "single_global_label": "ignore",
       "unannotated": "error",
       "unconnected_wire_endpoint": "warning",
+      "undefined_netclass": "error",
       "unit_value_mismatch": "error",
       "unresolved_variable": "error",
       "wire_dangling": "error"
@@ -471,13 +473,92 @@
         "via_diameter": 0.6,
         "via_drill": 0.3,
         "wire_width": 6
+      },
+      {
+        "clearance": 0.2,
+        "diff_pair_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "-Power",
+        "pcb_color": "rgb(0, 0, 255)",
+        "priority": 2,
+        "schematic_color": "rgb(0, 0, 255)",
+        "track_width": 0.2,
+        "via_diameter": 0.6,
+        "via_drill": 0.3
+      },
+      {
+        "clearance": 0.2,
+        "diff_pair_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "Gnd",
+        "pcb_color": "rgb(132, 132, 132)",
+        "priority": 1,
+        "schematic_color": "rgb(132, 132, 132)",
+        "track_width": 0.2,
+        "via_diameter": 0.6,
+        "via_drill": 0.3
+      },
+      {
+        "clearance": 0.2,
+        "diff_pair_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "Power",
+        "pcb_color": "rgb(255, 0, 0)",
+        "priority": 0,
+        "schematic_color": "rgb(255, 0, 0)",
+        "track_width": 0.2,
+        "via_diameter": 0.6,
+        "via_drill": 0.3
       }
     ],
     "meta": {
       "version": 4
     },
     "net_colors": null,
-    "netclass_assignments": null,
+    "netclass_assignments": {
+      "+5VA": [
+        "Power"
+      ],
+      "-5VA": [
+        "-Power"
+      ],
+      "-VCCQ": [
+        "-Power"
+      ],
+      "GND": [
+        "Gnd"
+      ],
+      "Net-(D1-K)": [
+        "Power"
+      ],
+      "Net-(D2-K)": [
+        "-Power"
+      ],
+      "Net-(D3-K)": [
+        "Power"
+      ],
+      "Net-(D4-A)": [
+        "-Power"
+      ],
+      "Net-(U1-DC)": [
+        "Power"
+      ],
+      "Net-(U2-DC)": [
+        "-Power"
+      ],
+      "VCC": [
+        "Power"
+      ],
+      "VCCQ": [
+        "Power"
+      ]
+    },
     "netclass_patterns": []
   },
   "pcbnew": {
@@ -611,26 +692,6 @@
     [
       "2c26f441-4bdf-41a1-8e29-ed1a2fcaaea3",
       "Root"
-    ],
-    [
-      "9f26e8fa-7808-4cd1-bad8-136f3fe77ce7",
-      "Linear Regulator"
-    ],
-    [
-      "8d9734aa-f93e-486a-a190-c70aa7c444dd",
-      "Linear Regulator1"
-    ],
-    [
-      "9996c718-077a-47ac-88c0-2af73f56569a",
-      "Rectifier"
-    ],
-    [
-      "8ae28038-cd07-4777-847f-f7f2b2c79dfa",
-      "Rectifier1"
-    ],
-    [
-      "588f5835-cb1f-4f0f-a6d8-14078db037a9",
-      "Current Limit"
     ]
   ],
   "text_variables": {}

@@ -1616,6 +1616,17 @@
 		)
 		(uuid "ca285e00-c1f5-47d1-874d-951554b56402")
 	)
+	(text "compensate for the buffer having 2x gain\n"
+		(exclude_from_sim no)
+		(at 154.686 58.42 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "d7683764-6f05-4970-b71c-4179ebaf833e")
+	)
 	(junction
 		(at 191.77 111.76)
 		(diameter 0)

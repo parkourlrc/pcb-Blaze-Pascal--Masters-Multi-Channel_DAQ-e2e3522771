@@ -1,6 +1,6 @@
 LTspice 24.1.4 for Windows
 Circuit: C:\Users\blaze\Documents\GitHub\Magisteer\LTSpice\VGA+AAF.net
-Start Time: Mon Mar 16 08:27:06 2026
+Start Time: Thu Mar 19 18:39:23 2026
 solver = Alternate
 Maximum thread count: 16
 tnom = 27
@@ -32,9 +32,10 @@ Gmin = 3.12175e-13
 Gmin = 0
 Gmin stepping succeeded in finding the operating point.
 
-Total elapsed time: 0.387 seconds.
+Total elapsed time: 0.764 seconds.
 
 Files loaded:
 C:\Users\blaze\Documents\GitHub\Magisteer\LTSpice\VGA+AAF.net
 C:\Users\blaze\Documents\GitHub\Magisteer\LTSpice\SPICE models\ad8330.cir
+C:\Users\blaze\AppData\Local\LTspice\lib\sub\LTC.lib
 

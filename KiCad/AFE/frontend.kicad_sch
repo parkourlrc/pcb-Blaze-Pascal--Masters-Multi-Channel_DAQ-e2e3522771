@@ -11,279 +11,7 @@
 		(company "Błażej Chodorowski")
 		(comment 4 "Analog front-end section")
 	)
-	(lib_symbols
-		(symbol "Connector:Conn_Coaxial"
-			(pin_names
-				(offset 1.016)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(property "Reference" "J"
-				(at 0.254 3.048 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "Conn_Coaxial"
-				(at 2.921 0 90)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Datasheet" "~"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Description" "coaxial connector (BNC, SMA, SMB, SMC, Cinch/RCA, LEMO, ...)"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "ki_keywords" "BNC SMA SMB SMC LEMO coaxial connector CINCH RCA MCX MMCX U.FL UMRF"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "ki_fp_filters" "*BNC* *SMA* *SMB* *SMC* *Cinch* *LEMO* *UMRF* *MCX* *U.FL*"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(symbol "Conn_Coaxial_0_1"
-				(polyline
-					(pts
-						(xy -2.54 0) (xy -0.508 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start 1.778 0)
-					(mid 0.222 -1.8079)
-					(end -1.778 -0.508)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start -1.778 0.508)
-					(mid 0.2221 1.8084)
-					(end 1.778 0)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 0 0)
-					(radius 0.508)
-					(stroke
-						(width 0.2032)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 -2.54) (xy 0 -1.778)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "Conn_Coaxial_1_1"
-				(pin passive line
-					(at -5.08 0 0)
-					(length 2.54)
-					(name "In"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -5.08 90)
-					(length 2.54)
-					(name "Ext"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "power:GND"
-			(power)
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(property "Reference" "#PWR"
-				(at 0 -6.35 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Value" "GND"
-				(at 0 -3.81 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "ki_keywords" "global power"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(symbol "GND_0_1"
-				(polyline
-					(pts
-						(xy 0 0) (xy 0 -1.27) (xy 1.27 -1.27) (xy 0 -2.54) (xy -1.27 -1.27) (xy 0 -1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "GND_1_1"
-				(pin power_in line
-					(at 0 0 270)
-					(length 0)
-					(name "~"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-	)
+	(lib_symbols)
 	(text "ADA4817 is a FastFET Op Amp with 500GΩ input resistance.\nIt has -3dB bw of 1050 MHz and sr of 870 V/us with 1.3 pF\ninput capacitance.\nAD8132 was chosen for its excelent bandwidth and slew rate.\nAs an ADC driver it allows for single ended to differential \nconversion.\nAD8330 selection to be described\n"
 		(exclude_from_sim no)
 		(at 177.292 140.97 0)
@@ -311,17 +39,27 @@
 	)
 	(wire
 		(pts
-			(xy 132.08 78.74) (xy 135.89 78.74)
+			(xy 100.33 100.33) (xy 107.95 100.33)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "233e4480-013b-4cb0-bd73-995345f6b26e")
+		(uuid "22efc1e8-80df-47be-99a5-cc6a5d07a21f")
 	)
 	(wire
 		(pts
-			(xy 185.42 91.44) (xy 182.88 91.44)
+			(xy 156.21 96.52) (xy 156.21 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2d0357af-7b83-442e-80b5-26c2cf3fe468")
+	)
+	(wire
+		(pts
+			(xy 151.13 100.33) (xy 157.48 100.33)
 		)
 		(stroke
 			(width 0)
@@ -331,67 +69,17 @@
 	)
 	(wire
 		(pts
-			(xy 83.82 91.44) (xy 83.82 85.09)
+			(xy 100.33 97.79) (xy 107.95 97.79)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "40c04936-4b01-45dd-ba38-994786c9f62e")
+		(uuid "4d97fde6-c569-4350-9465-c9b43e722157")
 	)
 	(wire
 		(pts
-			(xy 157.48 78.74) (xy 161.29 78.74)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "492a6c41-0579-4b35-921e-1a25d22daf98")
-	)
-	(wire
-		(pts
-			(xy 182.88 77.47) (xy 186.69 77.47)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5167c54a-8752-4139-865b-33c4c01d2f53")
-	)
-	(wire
-		(pts
-			(xy 107.95 91.44) (xy 109.22 91.44)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5d929fb5-206a-4a29-8042-ef2ae0170ff6")
-	)
-	(wire
-		(pts
-			(xy 83.82 85.09) (xy 85.09 85.09)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "635403c5-ec74-4e56-b093-39142f06cb13")
-	)
-	(wire
-		(pts
-			(xy 186.69 85.09) (xy 185.42 85.09)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "700d9be9-0108-4e0c-8e6b-7a061d674c39")
-	)
-	(wire
-		(pts
-			(xy 208.28 77.47) (xy 212.09 77.47)
+			(xy 179.07 93.98) (xy 182.88 93.98)
 		)
 		(stroke
 			(width 0)
@@ -401,67 +89,27 @@
 	)
 	(wire
 		(pts
-			(xy 182.88 80.01) (xy 186.69 80.01)
+			(xy 156.21 97.79) (xy 151.13 97.79)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "88f9ce27-a38e-4ed3-90f4-53fc31d57ab1")
+		(uuid "b4742a2c-f5e5-4684-bb97-46637586ea34")
 	)
 	(wire
 		(pts
-			(xy 109.22 91.44) (xy 109.22 85.09)
+			(xy 156.21 96.52) (xy 157.48 96.52)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "9b2fa183-a698-42d2-b96d-829b4cee4294")
+		(uuid "b5441d1a-56bc-4f1c-bdc8-c6e0368a3c9f")
 	)
 	(wire
 		(pts
-			(xy 133.35 91.44) (xy 134.62 91.44)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9b75106c-2767-4c32-93e0-f43c8322f322")
-	)
-	(wire
-		(pts
-			(xy 185.42 85.09) (xy 185.42 91.44)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a32dfd8d-8102-45f8-a67a-cc50b9a9670b")
-	)
-	(wire
-		(pts
-			(xy 106.68 78.74) (xy 110.49 78.74)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a90e3c24-be12-4b35-8661-4e42b6965a78")
-	)
-	(wire
-		(pts
-			(xy 134.62 85.09) (xy 135.89 85.09)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c22aa37b-99f9-498e-97c9-d5336f337bd5")
-	)
-	(wire
-		(pts
-			(xy 208.28 80.01) (xy 212.09 80.01)
+			(xy 179.07 96.52) (xy 182.88 96.52)
 		)
 		(stroke
 			(width 0)
@@ -471,68 +119,17 @@
 	)
 	(wire
 		(pts
-			(xy 60.96 85.09) (xy 60.96 83.82)
+			(xy 129.54 93.98) (xy 157.48 93.98)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "ddbe4a84-a9e9-4695-bbec-caba7a8c0a1d")
-	)
-	(wire
-		(pts
-			(xy 82.55 91.44) (xy 83.82 91.44)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "de061fdb-061b-494d-abcf-26dc5d93d5e4")
-	)
-	(wire
-		(pts
-			(xy 109.22 85.09) (xy 110.49 85.09)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e86deb85-accd-4757-85a7-8c67fbd6829d")
-	)
-	(wire
-		(pts
-			(xy 66.04 78.74) (xy 85.09 78.74)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ecd2c623-77dd-471d-a248-6df9a1a2a9f5")
-	)
-	(wire
-		(pts
-			(xy 134.62 91.44) (xy 134.62 85.09)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fd1fcf81-ffce-4ace-9716-b58c45ffc405")
-	)
-	(hierarchical_label "x1{slash}x10"
-		(shape input)
-		(at 107.95 91.44 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "187483ed-1e0d-4dda-a5c8-5eeab3bc8ed2")
+		(uuid "dcfffc0f-0738-44a5-a539-fac194b37c4b")
 	)
 	(hierarchical_label "V_GAIN"
 		(shape input)
-		(at 182.88 91.44 180)
+		(at 151.13 100.33 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -543,7 +140,7 @@
 	)
 	(hierarchical_label "V_OFST"
 		(shape input)
-		(at 133.35 91.44 180)
+		(at 151.13 97.79 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -552,9 +149,31 @@
 		)
 		(uuid "50166972-d7e5-40f6-99bc-b564a6228a44")
 	)
+	(hierarchical_label "AC{slash}DC"
+		(shape input)
+		(at 100.33 97.79 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "8831b4a7-fbf0-48e3-ab0f-7e71ad1b7df4")
+	)
+	(hierarchical_label "x1{slash}x10"
+		(shape input)
+		(at 100.33 100.33 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "d3851f2a-643b-4d08-8e5b-b053882776d1")
+	)
 	(hierarchical_label "OPHI"
 		(shape output)
-		(at 212.09 77.47 0)
+		(at 182.88 93.98 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -565,7 +184,7 @@
 	)
 	(hierarchical_label "OPLO"
 		(shape output)
-		(at 212.09 80.01 0)
+		(at 182.88 96.52 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -574,183 +193,9 @@
 		)
 		(uuid "e53e8c7e-8e5d-4518-96ba-77027acde894")
 	)
-	(netclass_flag ""
-		(length 2.54)
-		(shape round)
-		(at 68.58 78.74 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "64fc6f5a-90bb-4539-b9ff-2d0b31135591")
-		(property "Netclass" "50Ω"
-			(at 69.2785 76.2 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Component Class" ""
-			(at -45.72 8.89 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 60.96 85.09 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "0c29f34b-ec13-4918-ab9e-7186a931cce4")
-		(property "Reference" "#PWR0102"
-			(at 60.96 91.44 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 60.96 90.17 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 60.96 85.09 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 60.96 85.09 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 60.96 85.09 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "6828534f-8aa5-459a-b647-054a5965c200")
-		)
-		(instances
-			(project "Magisteer"
-				(path "/76fdaa1e-e8a7-4952-b5ca-a1b44f8fd64e/42573d4b-897a-4b39-b390-5aec3e7d5219"
-					(reference "#PWR0202")
-					(unit 1)
-				)
-				(path "/76fdaa1e-e8a7-4952-b5ca-a1b44f8fd64e/432d335e-3bdf-4059-804d-950665f5daae"
-					(reference "#PWR0102")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:Conn_Coaxial")
-		(at 60.96 78.74 0)
-		(mirror y)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "8ea55a4d-a4c9-4b9d-b4f8-09e5b552e05d")
-		(property "Reference" "J101"
-			(at 61.2774 72.39 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "Conn_Coaxial"
-			(at 61.2774 74.93 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Connector_Coaxial:BNC_TEConnectivity_1478204_Vertical"
-			(at 60.96 78.74 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 60.96 78.74 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "coaxial connector (BNC, SMA, SMB, SMC, Cinch/RCA, LEMO, ...)"
-			(at 60.96 78.74 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "b7e9b539-8baa-40b1-9174-12f8a9b4757c")
-		)
-		(pin "2"
-			(uuid "2fecf4be-c3b8-432d-bc42-0b1a54f83f5c")
-		)
-		(instances
-			(project "Magisteer"
-				(path "/76fdaa1e-e8a7-4952-b5ca-a1b44f8fd64e/42573d4b-897a-4b39-b390-5aec3e7d5219"
-					(reference "J201")
-					(unit 1)
-				)
-				(path "/76fdaa1e-e8a7-4952-b5ca-a1b44f8fd64e/432d335e-3bdf-4059-804d-950665f5daae"
-					(reference "J101")
-					(unit 1)
-				)
-			)
-		)
-	)
 	(sheet
-		(at 135.89 68.58)
-		(size 21.59 19.05)
+		(at 107.95 85.09)
+		(size 21.59 17.78)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -764,9 +209,9 @@
 		(fill
 			(color 255 255 194 1.0000)
 		)
-		(uuid "0e2b0481-8ff8-4439-8b3b-faec27751bf7")
-		(property "Sheetname" "Buffer"
-			(at 135.89 67.8684 0)
+		(uuid "eba20a2a-6894-44ce-9fb4-2ebca9bacf60")
+		(property "Sheetname" "Input_buffer"
+			(at 107.95 84.3784 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -774,8 +219,8 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "buffer.kicad_sch"
-			(at 135.89 88.2146 0)
+		(property "Sheetfile" "input_buffer.kicad_sch"
+			(at 107.95 103.4546 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -784,9 +229,9 @@
 				(hide yes)
 			)
 		)
-		(pin "AMP_IN" input
-			(at 135.89 78.74 180)
-			(uuid "8ef10086-e14c-4c71-a057-fe5462778ac4")
+		(pin "AC{slash}DC" input
+			(at 107.95 97.79 180)
+			(uuid "7f5497e8-ca1e-42a5-874b-97ee000d7b69")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -794,86 +239,9 @@
 				(justify left)
 			)
 		)
-		(pin "AMP_OUT" output
-			(at 157.48 78.74 0)
-			(uuid "520cc8f1-a9c2-4538-a534-474238c43366")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "V_OFST" input
-			(at 135.89 85.09 180)
-			(uuid "edeace2c-715f-442d-994d-71e0cad4cef1")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(instances
-			(project "AFE"
-				(path "/76fdaa1e-e8a7-4952-b5ca-a1b44f8fd64e/432d335e-3bdf-4059-804d-950665f5daae"
-					(page "1")
-				)
-				(path "/76fdaa1e-e8a7-4952-b5ca-a1b44f8fd64e/42573d4b-897a-4b39-b390-5aec3e7d5219"
-					(page "2")
-				)
-			)
-		)
-	)
-	(sheet
-		(at 110.49 68.58)
-		(size 21.59 20.32)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(stroke
-			(width 0.1524)
-			(type solid)
-			(color 0 0 255 1)
-		)
-		(fill
-			(color 255 255 194 1.0000)
-		)
-		(uuid "2aae8d21-fe34-4f57-bd15-d972d6923c0c")
-		(property "Sheetname" "Attrnuator"
-			(at 110.49 67.8684 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Sheetfile" "attenuator.kicad_sch"
-			(at 110.49 89.4846 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-				(hide yes)
-			)
-		)
-		(pin "ACDC_IN" input
-			(at 110.49 78.74 180)
-			(uuid "02103761-a549-4478-a2c2-2b071a41d0d4")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "AMP_OUT" output
-			(at 132.08 78.74 0)
-			(uuid "720cee1a-2f6a-4844-b1d7-0fc663a33f28")
+		(pin "BUF_OUT" output
+			(at 129.54 93.98 0)
+			(uuid "406236a5-9781-40be-a09e-165c62f22969")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -882,8 +250,8 @@
 			)
 		)
 		(pin "x1{slash}x10" input
-			(at 110.49 85.09 180)
-			(uuid "acd6f6e2-2464-49a7-b13a-6c4496e9dc70")
+			(at 107.95 100.33 180)
+			(uuid "b9671b43-5d9f-480d-8574-425e20834fd8")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -894,94 +262,14 @@
 		(instances
 			(project "AFE"
 				(path "/76fdaa1e-e8a7-4952-b5ca-a1b44f8fd64e/432d335e-3bdf-4059-804d-950665f5daae"
-					(page "1")
-				)
-				(path "/76fdaa1e-e8a7-4952-b5ca-a1b44f8fd64e/42573d4b-897a-4b39-b390-5aec3e7d5219"
-					(page "2")
+					(page "19")
 				)
 			)
 		)
 	)
 	(sheet
-		(at 161.29 68.58)
-		(size 21.59 19.05)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(stroke
-			(width 0.1524)
-			(type solid)
-			(color 0 0 255 1)
-		)
-		(fill
-			(color 255 255 194 1.0000)
-		)
-		(uuid "712764f9-4e77-4625-b21f-6c057ce77e43")
-		(property "Sheetname" "Differential Amplifier"
-			(at 161.29 67.8684 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Sheetfile" "diff_amp.kicad_sch"
-			(at 161.29 88.2146 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-				(hide yes)
-			)
-		)
-		(pin "DIFF_IN" input
-			(at 161.29 78.74 180)
-			(uuid "27363752-1072-4df5-a413-334ad35b8495")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "DIFF_OUT+" output
-			(at 182.88 77.47 0)
-			(uuid "cf644f13-27d9-47ec-a549-7cab7def8a3c")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "DIFF_OUT-" output
-			(at 182.88 80.01 0)
-			(uuid "3313095c-9577-40dd-b3c7-7149721f84bc")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(instances
-			(project "AFE"
-				(path "/76fdaa1e-e8a7-4952-b5ca-a1b44f8fd64e/432d335e-3bdf-4059-804d-950665f5daae"
-					(page "1")
-				)
-				(path "/76fdaa1e-e8a7-4952-b5ca-a1b44f8fd64e/42573d4b-897a-4b39-b390-5aec3e7d5219"
-					(page "2")
-				)
-			)
-		)
-	)
-	(sheet
-		(at 186.69 68.58)
-		(size 21.59 19.05)
+		(at 157.48 85.09)
+		(size 21.59 17.78)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -997,7 +285,7 @@
 		)
 		(uuid "f4c72f8e-cf11-41dc-bb74-212e6251b04c")
 		(property "Sheetname" "Variable Gain Amplifier"
-			(at 186.69 67.8684 0)
+			(at 157.48 84.3784 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1006,7 +294,7 @@
 			)
 		)
 		(property "Sheetfile" "vga.kicad_sch"
-			(at 186.69 88.2146 0)
+			(at 157.48 103.4546 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1015,9 +303,29 @@
 				(hide yes)
 			)
 		)
+		(pin "DIFF_IN+" input
+			(at 157.48 93.98 180)
+			(uuid "782f5cc3-c0ee-477d-8b51-8f671e117654")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "DIFF_IN-" input
+			(at 157.48 96.52 180)
+			(uuid "9899aadf-8756-4a2a-843b-a1d1ff92e600")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
 		(pin "OPHI" output
-			(at 208.28 77.47 0)
-			(uuid "a8a337f9-2740-44ce-acc1-033c6f9813f4")
+			(at 179.07 93.98 0)
+			(uuid "abd65312-895f-4934-a150-ce5787176668")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1026,8 +334,8 @@
 			)
 		)
 		(pin "OPLO" output
-			(at 208.28 80.01 0)
-			(uuid "ef4701df-4842-4f27-97b7-0ff2376778c6")
+			(at 179.07 96.52 0)
+			(uuid "a2504681-d20b-4224-b2e4-2c380cb41557")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1035,106 +343,9 @@
 				(justify right)
 			)
 		)
-		(pin "VGA_IN+" input
-			(at 186.69 77.47 180)
-			(uuid "13e73965-d2a7-4c31-825a-a827e286ad11")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "VGA_IN-" input
-			(at 186.69 80.01 180)
-			(uuid "c71fb9a6-ab09-4374-87d5-59a72145ec3b")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "V_GAIN" input
-			(at 186.69 85.09 180)
-			(uuid "6e1e5f5d-c798-407b-812e-5a0c8ada686f")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(instances
-			(project "AFE"
-				(path "/76fdaa1e-e8a7-4952-b5ca-a1b44f8fd64e/432d335e-3bdf-4059-804d-950665f5daae"
-					(page "1")
-				)
-				(path "/76fdaa1e-e8a7-4952-b5ca-a1b44f8fd64e/42573d4b-897a-4b39-b390-5aec3e7d5219"
-					(page "2")
-				)
-			)
-		)
-	)
-	(sheet
-		(at 85.09 68.58)
-		(size 21.59 20.32)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(stroke
-			(width 0.1524)
-			(type solid)
-			(color 0 0 255 1)
-		)
-		(fill
-			(color 255 255 194 1.0000)
-		)
-		(uuid "f9260b09-6760-4a12-af11-5548f7950743")
-		(property "Sheetname" "ACDC_Coupling"
-			(at 85.09 67.8684 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Sheetfile" "acdc_coupling.kicad_sch"
-			(at 85.09 89.4846 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-				(hide yes)
-			)
-		)
-		(pin "ACDC_OUT" output
-			(at 106.68 78.74 0)
-			(uuid "2fad56e1-6afc-440d-9eb3-7d4c52e5e07e")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "SIG_IN" input
-			(at 85.09 78.74 180)
-			(uuid "05469103-5d68-44a8-9384-ba79eb899141")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "AC{slash}DC" input
-			(at 85.09 85.09 180)
-			(uuid "96de90fb-ebb9-4e31-a782-fe0ab98371fd")
+		(pin "V_DBS" input
+			(at 157.48 100.33 180)
+			(uuid "974173b9-4b48-46d5-8a93-7216794bc591")
 			(effects
 				(font
 					(size 1.27 1.27)
