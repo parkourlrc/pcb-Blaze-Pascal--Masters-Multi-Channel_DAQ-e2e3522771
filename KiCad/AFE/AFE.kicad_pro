@@ -38,8 +38,8 @@
         "other_text_upright": false,
         "pads": {
           "drill": 1.0,
-          "height": 1.7,
-          "width": 1.7
+          "height": 2.0,
+          "width": 1.6
         },
         "silk_line_width": 0.1,
         "silk_text_italic": false,
@@ -48,7 +48,7 @@
         "silk_text_thickness": 0.1,
         "silk_text_upright": false,
         "zones": {
-          "min_clearance": 0.0
+          "min_clearance": 0.3
         }
       },
       "diff_pair_dimensions": [
@@ -188,7 +188,9 @@
       ],
       "track_widths": [
         0.0,
-        0.1
+        0.1,
+        0.2,
+        0.6
       ],
       "tuning_pattern_settings": {
         "diff_pair_defaults": {
@@ -483,7 +485,7 @@
         "pcb_color": "rgba(0, 0, 0, 0.000)",
         "priority": 2147483647,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 0.15,
+        "track_width": 0.2,
         "via_diameter": 0.6,
         "via_drill": 0.3,
         "wire_width": 6
@@ -498,7 +500,7 @@
         "pcb_color": "rgb(0, 0, 255)",
         "priority": 2,
         "schematic_color": "rgb(0, 0, 255)",
-        "track_width": 0.2,
+        "track_width": 0.4,
         "via_diameter": 0.6,
         "via_drill": 0.3
       },
@@ -510,7 +512,7 @@
         "microvia_drill": 0.1,
         "name": "100Ω",
         "pcb_color": "rgb(204, 102, 0)",
-        "priority": 3,
+        "priority": 4,
         "schematic_color": "rgb(255, 153, 0)",
         "track_width": 0.1217,
         "via_diameter": 0.6,
@@ -524,7 +526,7 @@
         "microvia_drill": 0.1,
         "name": "50Ω",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
-        "priority": 5,
+        "priority": 6,
         "schematic_color": "rgb(255, 153, 0)",
         "track_width": 0.1565,
         "via_diameter": 0.6,
@@ -538,9 +540,23 @@
         "microvia_drill": 0.1,
         "name": "75Ω",
         "pcb_color": "rgb(204, 102, 0)",
-        "priority": 4,
+        "priority": 5,
         "schematic_color": "rgb(255, 153, 0)",
         "track_width": 0.2286,
+        "via_diameter": 0.6,
+        "via_drill": 0.3
+      },
+      {
+        "clearance": 0.15,
+        "diff_pair_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "Digital",
+        "pcb_color": "rgb(0, 242, 242)",
+        "priority": 3,
+        "schematic_color": "rgb(0, 194, 194)",
+        "track_width": 0.1565,
         "via_diameter": 0.6,
         "via_drill": 0.3
       },
@@ -554,7 +570,7 @@
         "pcb_color": "rgb(72, 72, 72)",
         "priority": 1,
         "schematic_color": "rgb(72, 72, 72)",
-        "track_width": 0.2,
+        "track_width": 0.4,
         "via_diameter": 0.6,
         "via_drill": 0.3
       },
@@ -568,7 +584,7 @@
         "pcb_color": "rgb(255, 0, 0)",
         "priority": 0,
         "schematic_color": "rgb(255, 0, 0)",
-        "track_width": 0.2,
+        "track_width": 0.4,
         "via_diameter": 0.6,
         "via_drill": 0.3
       }
@@ -590,6 +606,9 @@
       "+3.3V_{A}": [
         "Power"
       ],
+      "+5V": [
+        "Power"
+      ],
       "+5VA": [
         "Power"
       ],
@@ -597,40 +616,106 @@
         "-Power"
       ],
       "/ADC/ADCA+": [
-        "75Ω"
+        "100Ω"
       ],
       "/ADC/ADCA-": [
-        "75Ω"
+        "100Ω"
       ],
       "/ADC/ADCB+": [
-        "75Ω"
+        "100Ω"
       ],
       "/ADC/ADCB-": [
-        "75Ω"
+        "100Ω"
+      ],
+      "/ADC/DA'0": [
+        "Digital"
+      ],
+      "/ADC/DA'1": [
+        "Digital"
+      ],
+      "/ADC/DA'2": [
+        "Digital"
+      ],
+      "/ADC/DA'3": [
+        "Digital"
+      ],
+      "/ADC/DA'4": [
+        "Digital"
+      ],
+      "/ADC/DA'5": [
+        "Digital"
+      ],
+      "/ADC/DA'6": [
+        "Digital"
+      ],
+      "/ADC/DA'7": [
+        "Digital"
+      ],
+      "/ADC/DA'[0..7]": [
+        "Digital"
+      ],
+      "/ADC/DB'0": [
+        "Digital"
+      ],
+      "/ADC/DB'1": [
+        "Digital"
+      ],
+      "/ADC/DB'2": [
+        "Digital"
+      ],
+      "/ADC/DB'3": [
+        "Digital"
+      ],
+      "/ADC/DB'4": [
+        "Digital"
+      ],
+      "/ADC/DB'5": [
+        "Digital"
+      ],
+      "/ADC/DB'6": [
+        "Digital"
+      ],
+      "/ADC/DB'7": [
+        "Digital"
+      ],
+      "/ADC/DB'[0..7]": [
+        "Digital"
+      ],
+      "/ADC/ENC_A": [
+        "Digital"
+      ],
+      "/ADC/ENC_B": [
+        "Digital"
       ],
       "/ADC/IN_{A}": [
         "75Ω"
       ],
       "/ADC/IN_{A}+": [
-        "75Ω"
+        "100Ω"
       ],
       "/ADC/IN_{A}-": [
-        "75Ω"
+        "100Ω"
       ],
       "/ADC/IN_{B}": [
         "75Ω"
       ],
       "/ADC/IN_{B}+": [
-        "75Ω"
+        "100Ω"
       ],
       "/ADC/IN_{B}-": [
-        "75Ω"
+        "100Ω"
       ],
       "/ADC/~{IN_{A}}": [
         "75Ω"
       ],
       "/ADC/~{IN_{B}}": [
         "75Ω"
+      ],
+      "/Clock/ENC_FPGA_I": [
+        "Digital"
+      ],
+      "/Clock/ENC_FPGA_Q": [
+        "Digital"
       ],
       "/Frontend_A/ACDC_Coupling/ACDC_OUT": [
         "50Ω"
@@ -912,16 +997,28 @@
         "100Ω_Diff"
       ],
       "Net-(C21-Pad1)": [
-        "75Ω"
+        "100Ω"
       ],
       "Net-(C21-Pad2)": [
-        "75Ω"
+        "100Ω"
       ],
       "Net-(C216-Pad1)": [
         "100Ω_Diff"
       ],
       "Net-(C216-Pad2)": [
         "100Ω_Diff"
+      ],
+      "Net-(C22-Pad1)": [
+        "100Ω"
+      ],
+      "Net-(C22-Pad2)": [
+        "100Ω"
+      ],
+      "Net-(C23-Pad1)": [
+        "100Ω"
+      ],
+      "Net-(C23-Pad2)": [
+        "100Ω"
       ],
       "Net-(C308-Pad1)": [
         "100Ω_Diff"
@@ -938,8 +1035,14 @@
       "Net-(D101-C)_1": [
         "50Ω"
       ],
+      "Net-(D102-A)": [
+        "Power"
+      ],
       "Net-(D201-C)": [
         "50Ω"
+      ],
+      "Net-(D202-A)": [
+        "Power"
       ],
       "Net-(J101-In)": [
         "50Ω"
@@ -958,6 +1061,9 @@
       ],
       "Net-(J202-Pin_2)": [
         "Power"
+      ],
+      "Net-(J3-In)": [
+        "Digital"
       ],
       "Net-(J3-Pin_2)": [
         "Power"
@@ -1019,6 +1125,9 @@
       "Net-(U203-OPLO)": [
         "100Ω_Diff"
       ],
+      "Net-(U3-CLKIN)": [
+        "Digital"
+      ],
       "Net-(U303-OPHI)": [
         "100Ω_Diff"
       ],
@@ -1027,6 +1136,9 @@
       ],
       "Net-(U401-VI)": [
         "Power"
+      ],
+      "Net-(Y1-OUT)": [
+        "Digital"
       ]
     },
     "netclass_patterns": []
@@ -1078,6 +1190,18 @@
           "group_by": true,
           "label": "Value",
           "name": "Value",
+          "show": true
+        },
+        {
+          "group_by": false,
+          "label": "Voltage",
+          "name": "Voltage",
+          "show": true
+        },
+        {
+          "group_by": false,
+          "label": "Dielectric",
+          "name": "Dielectric",
           "show": true
         },
         {
@@ -1204,6 +1328,12 @@
           "group_by": false,
           "label": "Akizuki",
           "name": "Akizuki",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Purchase-URL",
+          "name": "Purchase-URL",
           "show": false
         }
       ],

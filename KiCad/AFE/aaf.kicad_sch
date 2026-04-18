@@ -940,8 +940,8 @@
 			)
 			(justify right bottom)
 		)
-		(uuid "a39255db-8d63-4a62-9d44-2e5df20c0328")
-		(property "Netclass" "75Ω"
+		(uuid "104b50f4-2e4d-4fba-9603-e1e0f0281e78")
+		(property "Netclass" "100Ω"
 			(at 137.16 93.218 90)
 			(effects
 				(font
@@ -970,8 +970,8 @@
 			)
 			(justify right bottom)
 		)
-		(uuid "b3bd5ce8-dd68-4559-97ee-2db92200b17e")
-		(property "Netclass" "75Ω"
+		(uuid "9348a964-58f1-44c2-82d0-d806b9b59348")
+		(property "Netclass" "100Ω"
 			(at 152.4 93.218 90)
 			(effects
 				(font
@@ -1000,8 +1000,8 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "ba2c7e6f-d199-4331-a1c0-08265d24e09c")
-		(property "Netclass" "75Ω"
+		(uuid "9f240ab2-21f0-4066-abe8-fe6bf3edd66e")
+		(property "Netclass" "100Ω"
 			(at 152.4 76.962 90)
 			(effects
 				(font
@@ -1031,7 +1031,7 @@
 			(justify left bottom)
 		)
 		(uuid "de96d125-90d5-41d0-bf86-ea809c88ff81")
-		(property "Netclass" "75Ω"
+		(property "Netclass" "100Ω"
 			(at 137.16 76.962 90)
 			(effects
 				(font
@@ -1059,7 +1059,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "33c60d75-e1c5-4eec-b2af-f2d0bdc9310f")
-		(property "Reference" "R22"
+		(property "Reference" "R23"
 			(at 126.746 92.964 90)
 			(effects
 				(font
@@ -1113,11 +1113,11 @@
 		(instances
 			(project "AFE"
 				(path "/76fdaa1e-e8a7-4952-b5ca-a1b44f8fd64e/ac03586f-1bb8-4df5-9555-7a094f5f70cd/a2370a92-7169-4578-8e74-7c538c3961aa"
-					(reference "R21")
+					(reference "R22")
 					(unit 1)
 				)
 				(path "/76fdaa1e-e8a7-4952-b5ca-a1b44f8fd64e/ac03586f-1bb8-4df5-9555-7a094f5f70cd/f2efb485-2946-4dc4-9c24-1ffebeca65d4"
-					(reference "R22")
+					(reference "R23")
 					(unit 1)
 				)
 			)
@@ -1133,7 +1133,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "42ad65e3-79b7-42f9-836e-f751841b6f7e")
-		(property "Reference" "L1"
+		(property "Reference" "L2"
 			(at 144.78 74.93 90)
 			(effects
 				(font
@@ -1185,11 +1185,11 @@
 		(instances
 			(project "AFE"
 				(path "/76fdaa1e-e8a7-4952-b5ca-a1b44f8fd64e/ac03586f-1bb8-4df5-9555-7a094f5f70cd/a2370a92-7169-4578-8e74-7c538c3961aa"
-					(reference "L2")
+					(reference "L1")
 					(unit 1)
 				)
 				(path "/76fdaa1e-e8a7-4952-b5ca-a1b44f8fd64e/ac03586f-1bb8-4df5-9555-7a094f5f70cd/f2efb485-2946-4dc4-9c24-1ffebeca65d4"
-					(reference "L1")
+					(reference "L2")
 					(unit 1)
 				)
 			)
@@ -1205,7 +1205,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "68361180-1634-46fc-bfbf-84d86e11c9bb")
-		(property "Reference" "L3"
+		(property "Reference" "L4"
 			(at 144.78 95.25 90)
 			(effects
 				(font
@@ -1257,11 +1257,11 @@
 		(instances
 			(project "AFE"
 				(path "/76fdaa1e-e8a7-4952-b5ca-a1b44f8fd64e/ac03586f-1bb8-4df5-9555-7a094f5f70cd/a2370a92-7169-4578-8e74-7c538c3961aa"
-					(reference "L4")
+					(reference "L3")
 					(unit 1)
 				)
 				(path "/76fdaa1e-e8a7-4952-b5ca-a1b44f8fd64e/ac03586f-1bb8-4df5-9555-7a094f5f70cd/f2efb485-2946-4dc4-9c24-1ffebeca65d4"
-					(reference "L3")
+					(reference "L4")
 					(unit 1)
 				)
 			)
@@ -1277,7 +1277,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "6f8a31e6-f717-4bc8-b949-c95ac99ba632")
-		(property "Reference" "C20"
+		(property "Reference" "C21"
 			(at 133.35 83.8199 0)
 			(effects
 				(font
@@ -1331,11 +1331,11 @@
 		(instances
 			(project "AFE"
 				(path "/76fdaa1e-e8a7-4952-b5ca-a1b44f8fd64e/ac03586f-1bb8-4df5-9555-7a094f5f70cd/a2370a92-7169-4578-8e74-7c538c3961aa"
-					(reference "C21")
+					(reference "C22")
 					(unit 1)
 				)
 				(path "/76fdaa1e-e8a7-4952-b5ca-a1b44f8fd64e/ac03586f-1bb8-4df5-9555-7a094f5f70cd/f2efb485-2946-4dc4-9c24-1ffebeca65d4"
-					(reference "C20")
+					(reference "C21")
 					(unit 1)
 				)
 			)
@@ -1351,7 +1351,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "7b5c1117-eab4-465c-9922-d7268d931496")
-		(property "Reference" "R20"
+		(property "Reference" "R21"
 			(at 126.746 77.216 90)
 			(effects
 				(font
@@ -1405,11 +1405,11 @@
 		(instances
 			(project "AFE"
 				(path "/76fdaa1e-e8a7-4952-b5ca-a1b44f8fd64e/ac03586f-1bb8-4df5-9555-7a094f5f70cd/a2370a92-7169-4578-8e74-7c538c3961aa"
-					(reference "R19")
+					(reference "R20")
 					(unit 1)
 				)
 				(path "/76fdaa1e-e8a7-4952-b5ca-a1b44f8fd64e/ac03586f-1bb8-4df5-9555-7a094f5f70cd/f2efb485-2946-4dc4-9c24-1ffebeca65d4"
-					(reference "R20")
+					(reference "R21")
 					(unit 1)
 				)
 			)
@@ -1425,7 +1425,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "d4c4dcd6-56a0-4363-b60e-1ed1149c1d90")
-		(property "Reference" "C25"
+		(property "Reference" "C23"
 			(at 148.59 83.8199 0)
 			(effects
 				(font
@@ -1483,7 +1483,7 @@
 					(unit 1)
 				)
 				(path "/76fdaa1e-e8a7-4952-b5ca-a1b44f8fd64e/ac03586f-1bb8-4df5-9555-7a094f5f70cd/f2efb485-2946-4dc4-9c24-1ffebeca65d4"
-					(reference "C25")
+					(reference "C23")
 					(unit 1)
 				)
 			)
@@ -1498,7 +1498,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "f8dde024-09b2-4326-8805-77015dcd1ce2")
-		(property "Reference" "R26"
+		(property "Reference" "R27"
 			(at 163.83 83.8199 0)
 			(effects
 				(font
@@ -1507,7 +1507,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1k"
+		(property "Value" "100R"
 			(at 163.83 86.3599 0)
 			(effects
 				(font
@@ -1552,11 +1552,11 @@
 		(instances
 			(project "AFE"
 				(path "/76fdaa1e-e8a7-4952-b5ca-a1b44f8fd64e/ac03586f-1bb8-4df5-9555-7a094f5f70cd/a2370a92-7169-4578-8e74-7c538c3961aa"
-					(reference "R25")
+					(reference "R26")
 					(unit 1)
 				)
 				(path "/76fdaa1e-e8a7-4952-b5ca-a1b44f8fd64e/ac03586f-1bb8-4df5-9555-7a094f5f70cd/f2efb485-2946-4dc4-9c24-1ffebeca65d4"
-					(reference "R26")
+					(reference "R27")
 					(unit 1)
 				)
 			)

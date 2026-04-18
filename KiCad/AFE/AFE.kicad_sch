@@ -48,7 +48,7 @@
 		)
 		(uuid "34f64b09-a5ae-453d-819b-1c3723f37bc3")
 	)
-	(text "\n	>Changed offset injection from buffer to diff amp to keep \n		input from having too much gain\n\n	>changed subsheet layout for frontends\n\n	>split frontends into separat channels to allow for ch-ch differences\n\n	>changed offset circuit, added a summing amplifier\n\n	>changed power section to a +/- 5V connector for external PSU\n	\n	>changed clock section to allow for FPGA to generate clock signal\n\n	>added testpoints\n\n	>brought back the FPGA board to the AFE board to maybe avoid some \n		sigal integrity issues"
+	(text "\n	>"
 		(exclude_from_sim no)
 		(at 160.02 20.32 0)
 		(effects
@@ -60,7 +60,7 @@
 		)
 		(uuid "5489be46-85a4-4494-b7e4-f6c3ce64d7f3")
 	)
-	(text "\n	> Impedance:	|> Type:		|> Reference:	|> Trace width:\n	- 100Ω			|- Differential	|- Microstrip	|- 0.1240 mm\n	- 75Ω			|- Differential	|- Microstrip	|- 0.2286 mm\n	- 50Ω			|- Single ended	|- Microstrip	|- 0.1565 mm\n	Diferential trace spacing: 0.2032 mm\n"
+	(text "\n	> Impedance:	|> Type:		|> Reference:	|> Trace width:\n	- 100Ω			|- Differential	|- Microstrip	|- 0.1240 mm\n	- 50Ω			|- Single ended	|- Microstrip	|- 0.1565 mm\n	Diferential trace spacing: 0.2032 mm\n"
 		(exclude_from_sim no)
 		(at 15.24 59.69 0)
 		(effects
@@ -827,26 +827,6 @@
 				(hide yes)
 			)
 		)
-		(pin "DA[0..9]" input
-			(at 121.92 105.41 180)
-			(uuid "5168f31c-7740-49c2-bcc8-4c5f6a4591ca")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "DB[0..9]" input
-			(at 121.92 101.6 180)
-			(uuid "93c62f47-293a-4401-86fa-6c884a3d200a")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
 		(pin "ENC_I" input
 			(at 121.92 120.65 180)
 			(uuid "dce8fb83-b5ce-4206-9f80-eb035cfd6ebe")
@@ -860,6 +840,26 @@
 		(pin "ENC_Q" output
 			(at 121.92 118.11 180)
 			(uuid "b8954b68-1403-4c84-8c62-13c0b86f7dbf")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "DA[0..7]" input
+			(at 121.92 105.41 180)
+			(uuid "7456dd6c-d2c2-413d-9d42-de48f2614350")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "DB[0..7]" input
+			(at 121.92 101.6 180)
+			(uuid "d6c93e80-0989-438f-8779-c72d05966c94")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -933,26 +933,6 @@
 				(justify right)
 			)
 		)
-		(pin "DA'[0..9]" output
-			(at 100.33 105.41 0)
-			(uuid "4404d471-f8e0-4b34-baa6-8cee7fccb689")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "DB'[0..9]" output
-			(at 100.33 101.6 0)
-			(uuid "2c2cd2af-487d-464b-b0e9-36f8308ecedc")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
 		(pin "ADCA+" input
 			(at 81.28 101.6 180)
 			(uuid "ca0eb416-b39d-4097-a20b-6300d8c4d3cb")
@@ -991,6 +971,26 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
+			)
+		)
+		(pin "DB'[0..7]" output
+			(at 100.33 101.6 0)
+			(uuid "8672ccb2-b96a-4f41-9c56-efd0b7322506")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "DA'[0..7]" output
+			(at 100.33 105.41 0)
+			(uuid "4a04e5e3-34c8-4fd8-9830-c8f91dbdb8d7")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 			)
 		)
 		(instances

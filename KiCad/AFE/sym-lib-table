@@ -4,4 +4,5 @@
   (lib (name "AD8370AREZ")(type "KiCad")(uri "${KIPRJMOD}/Custom Elements/Symbols/AD8370AREZ.kicad_sym")(options "")(descr ""))
   (lib (name "AD9288BSTZ-40")(type "KiCad")(uri "${KIPRJMOD}/Custom Elements/Symbols/AD9288BSTZ-40.kicad_sym")(options "")(descr ""))
   (lib (name "nosuz-lib")(type "KiCad")(uri "${KIPRJMOD}/Custom Elements/Symbols/nosuz-lib.kicad_sym")(options "")(descr ""))
+  (lib (name "MCP4551T-103E_MS")(type "KiCad")(uri "${KIPRJMOD}/Custom Elements/Symbols/MCP4551T-103E_MS.kicad_sym")(options "")(descr ""))
 )
