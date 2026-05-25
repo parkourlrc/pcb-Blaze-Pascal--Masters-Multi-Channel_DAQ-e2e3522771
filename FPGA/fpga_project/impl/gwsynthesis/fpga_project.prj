@@ -6,6 +6,8 @@
     <FileList>
         <File path="C:\Users\blaze\Documents\GitHub\Magisteer\FPGA\fpga_project\src\scope_pkg.vhd" type="vhdl"/>
         <File path="C:\Users\blaze\Documents\GitHub\Magisteer\FPGA\fpga_project\src\trigger.vhd" type="vhdl"/>
+        <File path="C:\Users\blaze\Documents\GitHub\Magisteer\FPGA\fpga_project\src\memory.vhd" type="vhdl"/>
+        <File path="C:\Users\blaze\Documents\GitHub\Magisteer\FPGA\fpga_project\src\scope_capture.vhd" type="vhdl"/>
     </FileList>
     <OptionList>
         <Option type="disable_insert_pad" value="0"/>

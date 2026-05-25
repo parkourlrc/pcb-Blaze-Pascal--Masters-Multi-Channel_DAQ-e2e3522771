@@ -3,12 +3,37 @@
  "Files" : [
   {
    "Library" : "work",
+   "Path" : "C:/Users/blaze/Documents/GitHub/Magisteer/FPGA/fpga_project/src/mcu_read_iface.vhd",
+   "Type" : "vhdl"
+  },
+  {
+   "Library" : "work",
+   "Path" : "C:/Users/blaze/Documents/GitHub/Magisteer/FPGA/fpga_project/src/memory.vhd",
+   "Type" : "vhdl"
+  },
+  {
+   "Library" : "work",
+   "Path" : "C:/Users/blaze/Documents/GitHub/Magisteer/FPGA/fpga_project/src/scope_capture.vhd",
+   "Type" : "vhdl"
+  },
+  {
+   "Library" : "work",
    "Path" : "C:/Users/blaze/Documents/GitHub/Magisteer/FPGA/fpga_project/src/scope_pkg.vhd",
    "Type" : "vhdl"
   },
   {
    "Library" : "work",
-   "Path" : "C:/Users/blaze/Documents/GitHub/Magisteer/FPGA/fpga_project/src/trigger.vhd",
+   "Path" : "C:/Users/blaze/Documents/GitHub/Magisteer/FPGA/fpga_project/src/spi_slave.vhd",
+   "Type" : "vhdl"
+  },
+  {
+   "Library" : "work",
+   "Path" : "C:/Users/blaze/Documents/GitHub/Magisteer/FPGA/fpga_project/src/top.vhd",
+   "Type" : "vhdl"
+  },
+  {
+   "Library" : "work",
+   "Path" : "C:/Users/blaze/Documents/GitHub/Magisteer/FPGA/fpga_project/src/tb_top.vhd",
    "Type" : "vhdl"
   }
  ],
