@@ -5508,7 +5508,7 @@
 				)
 			)
 		)
-		(property "Value" "LMV358"
+		(property "Value" "OPA2171"
 			(at 176.53 49.53 0)
 			(effects
 				(font
@@ -5730,7 +5730,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "LMV358"
+		(property "Value" "OPA2171"
 			(at 39.37 173.9899 0)
 			(effects
 				(font
@@ -5817,7 +5817,7 @@
 				)
 			)
 		)
-		(property "Value" "LMV358"
+		(property "Value" "OPA2171"
 			(at 102.87 151.13 0)
 			(effects
 				(font
@@ -6357,7 +6357,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "LMV358"
+		(property "Value" "OPA2171"
 			(at 69.85 173.9899 0)
 			(effects
 				(font
@@ -7268,7 +7268,7 @@
 				)
 			)
 		)
-		(property "Value" "LMV358"
+		(property "Value" "OPA2171"
 			(at 102.87 171.45 0)
 			(effects
 				(font
@@ -10359,7 +10359,7 @@
 				)
 			)
 		)
-		(property "Value" "LMV358"
+		(property "Value" "OPA2171"
 			(at 176.53 92.71 0)
 			(effects
 				(font

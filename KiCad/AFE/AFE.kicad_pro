@@ -48,7 +48,7 @@
         "silk_text_thickness": 0.1,
         "silk_text_upright": false,
         "zones": {
-          "min_clearance": 0.3
+          "min_clearance": 0.2
         }
       },
       "diff_pair_dimensions": [
@@ -614,6 +614,18 @@
       ],
       "-5VA": [
         "-Power"
+      ],
+      "/ADC/AAliasing Filter A/R+": [
+        "100Ω"
+      ],
+      "/ADC/AAliasing Filter A/R-": [
+        "100Ω"
+      ],
+      "/ADC/AAliasing Filter B/R+": [
+        "100Ω"
+      ],
+      "/ADC/AAliasing Filter B/R-": [
+        "100Ω"
       ],
       "/ADC/ADCA+": [
         "100Ω"

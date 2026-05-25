@@ -24,7 +24,7 @@
 		)
 		(uuid 619141ce-27a9-40c0-b0ed-0aae33f2eee0)
 	)
-	(text "Changes from last version:"
+	(text "Project Description:"
 		(exclude_from_sim no)
 		(at 160.02 20.32 0)
 		(effects
@@ -72,7 +72,7 @@
 		)
 		(uuid "5ec2b60b-5653-4d45-97f6-70644da5d3e6")
 	)
-	(text "\n	> V1.0 - to be established"
+	(text "\n	> V1.0 - Release version, Pcb ordered"
 		(exclude_from_sim no)
 		(at 15.24 157.48 0)
 		(effects
