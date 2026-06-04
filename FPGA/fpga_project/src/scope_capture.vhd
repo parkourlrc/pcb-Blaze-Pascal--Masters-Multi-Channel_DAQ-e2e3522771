@@ -1,13 +1,3 @@
--- State machine:
-    -- STOP:
-        -- No new samples are being written to memory, data aquisition is stopped.
-    -- ARMED:
-        -- The scope is armed and ready. Samples are collected and written to memory. The trigger logic looks for a trigger condition.
-    -- TRIGGED:
-        -- Trigger condition is detected, exact tigger position is recorded. Exactly half a buffer worth of samples is written to memory while new trigger signals are being ignored.
-    -- TRANSFER:
-        -- Change ping-pong buffer to bank B, push buffer A to the MCU.
-
 library IEEE;
 use IEEE.STD_LOGIC_1164.ALL;
 use IEEE.NUMERIC_STD.ALL;
@@ -26,6 +16,7 @@ entity DAQ_Engine is
         cfg_trig_level  : in  std_logic_vector(ADC_BITS-1 downto 0);
         cfg_trig_edge   : in  trig_edge_t;
         cfg_trig_pos    : in  buffer_ptr_t; -- e.g. 256 for center screen trigger
+        cfg_decimation  : in  std_logic_vector(23 downto 0); 
         cfg_run         : in  std_logic;    -- MCU tells FPGA to start
 
         -- RAM Interface (Connects to Dual-Port BRAM later)
@@ -54,6 +45,8 @@ architecture Behavioral of DAQ_Engine is
     signal wr_ptr       : buffer_ptr_t := 0;
     signal prefill_cnt  : integer range 0 to BUFFER_SIZE := 0;
     signal postfill_cnt : integer range 0 to BUFFER_SIZE := 0;
+    signal decim_cnt    : unsigned(23 downto 0) := (others => '0');
+    signal sample_en    : std_logic := '0';
 
 begin
 
@@ -74,74 +67,93 @@ begin
             else
                 trig_level_u    <= unsigned(cfg_trig_level);
                 current_data    <= unsigned(adc_data_A);
-                prev_data       <= current_data;
+                --prev_data       <= current_data;
 
-                -- 1. Default Assignments (Will be overridden by specific states)
-                ram_wr_en       <= '1';     -- Enable writing to RAM by default, STOP turns it off  
-                ram_wr_data     <= adc_data_A; -- Write fresh data
-                ram_wr_addr     <= wr_ptr;     -- Write to current pointer
-
-                -- Default: Increment pointer 
-                -- Buffer indexing for every sample, STOP doesn't index
-                if wr_ptr = BUFFER_SIZE - 1 then 
-                    wr_ptr <= 0; 
-                else 
-                    wr_ptr <= wr_ptr + 1; 
-                end if; 
-
-                case state is
-                    when STOP =>
-                        ram_wr_en <= '0';
-                        wr_ptr    <= wr_ptr; -- OVERRIDE: Freeze the pointer!
-                        if cfg_run = '1' then
-                            state       <= PREFILL;
-                            prefill_cnt <= 0;
-                            wr_ptr      <= 0;
-                        end if;
-
-                    when PREFILL =>
-                        -- Wait until we have enough pre-trigger data
-                        if prefill_cnt >= cfg_trig_pos then
-                            state <= ARMED;
-                        else
-                            prefill_cnt <= prefill_cnt + 1;
-                        end if;
-
-                    when ARMED =>
-
-                        -- Trigger detection
-                        if (cfg_trig_edge = RISING_EDGE_T  and (prev_data < trig_level_u) and (current_data >= trig_level_u)) or
-                           (cfg_trig_edge = FALLING_EDGE_T and (prev_data > trig_level_u) and (current_data <= trig_level_u)) then
-                           
-                            state         <= TRIGGED;
-                            postfill_cnt  <= 0;
-                        end if;
-                        
-                    when TRIGGED =>
-                        -- Stop capturing when post-trigger fills the rest of the buffer
-                        if postfill_cnt >= (BUFFER_SIZE - cfg_trig_pos - 1) then
-                            state <= TRANSFER;
-                            reg_stop_addr <= wr_ptr;  
-                        else
-                            postfill_cnt <= postfill_cnt + 1; 
-                        end if;
-                    
-                    when TRANSFER =>
-                        ram_wr_en <= '0';    -- OVERRIDE: Stop writing to memory!
-                        wr_ptr    <= wr_ptr; -- OVERRIDE: Freeze the pointer so stop_addr doesn't move!
-                        -- Wait here indefinitely until MCU pulls cfg_run to '0'.
-                        -- (The global override at the top of the process handles the transition back to STOP).
-
-                    when others =>
-                        state <= STOP;
-                end case;
-
-                -- 2. Global Override: If MCU aborts
-                -- If MCU aborts run at any point, force back to STOP
+                -- DECIMATION COUNTER LOGIC
                 if cfg_run = '0' then
+                    decim_cnt <= (others => '0'); -- Reset when idle
+                    sample_en <= '0';
+                    -- 2. Global Override: If MCU aborts
+                    -- If MCU aborts run at any point, force back to STOP
                     state <= STOP;
+
+                elsif decim_cnt >= unsigned(cfg_decimation) then
+                    decim_cnt <= (others => '0');
+                    sample_en <= '1'; -- Fire the pulse!
+                else
+                    decim_cnt <= decim_cnt + 1;
+                    sample_en <= '0'; -- Wait
                 end if;
-                
+
+                -- ONLY process data when sample_en is high!
+                if sample_en = '1' then
+                    prev_data       <= current_data;
+                    -- 1. Default Assignments (Will be overridden by specific states)
+                    ram_wr_en       <= '1';     -- Enable writing to RAM by default, STOP turns it off  
+                    ram_wr_data     <= adc_data_A; -- Write fresh data
+                    ram_wr_addr     <= wr_ptr;     -- Write to current pointer 
+
+                    -- Default pointer increment
+                    -- Buffer indexing for every sample, STOP doesn't index
+                    if wr_ptr = BUFFER_SIZE - 1 then 
+                        wr_ptr <= 0; 
+                    else 
+                        wr_ptr <= wr_ptr + 1; 
+                    end if; 
+                else
+                    -- If not sampling, freeze the RAM write
+                    ram_wr_en <= '0';
+                    wr_ptr    <= wr_ptr;
+                end if;
+
+                if sample_en = '1' or state = STOP or state = TRANSFER then
+                    case state is
+                        when STOP =>
+                            ram_wr_en <= '0';
+                            wr_ptr    <= wr_ptr; -- OVERRIDE: Freeze the pointer!
+                            if cfg_run = '1' then
+                                state       <= PREFILL;
+                                prefill_cnt <= 0;
+                                wr_ptr      <= 0;
+                            end if;
+
+                        when PREFILL =>
+                            -- Wait until we have enough pre-trigger data
+                            if prefill_cnt >= cfg_trig_pos then
+                                state <= ARMED;
+                            else
+                                prefill_cnt <= prefill_cnt + 1;
+                            end if;
+
+                        when ARMED =>
+
+                            -- Trigger detection
+                            if (cfg_trig_edge = RISING_EDGE_T  and (prev_data < trig_level_u) and (current_data >= trig_level_u)) or
+                            (cfg_trig_edge = FALLING_EDGE_T and (prev_data > trig_level_u) and (current_data <= trig_level_u)) then
+                            
+                                state         <= TRIGGED;
+                                postfill_cnt  <= 0;
+                            end if;
+                            
+                        when TRIGGED =>
+                            -- Stop capturing when post-trigger fills the rest of the buffer
+                            if postfill_cnt >= (BUFFER_SIZE - cfg_trig_pos - 1) then
+                                state <= TRANSFER;
+                                reg_stop_addr <= wr_ptr;  
+                            else
+                                postfill_cnt <= postfill_cnt + 1; 
+                            end if;
+                        
+                        when TRANSFER =>
+                            ram_wr_en <= '0';    -- OVERRIDE: Stop writing to memory!
+                            wr_ptr    <= wr_ptr; -- OVERRIDE: Freeze the pointer so stop_addr doesn't move!
+                            -- Wait here indefinitely until MCU pulls cfg_run to '0'.
+                            -- (The global override at the top of the process handles the transition back to STOP).
+
+                        when others =>
+                            state <= STOP;
+                    end case;
+                end if;
             end if;
         end if;
     end process;

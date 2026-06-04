@@ -18,6 +18,7 @@ entity SPI_Config is
         cfg_trig_level  : out std_logic_vector(ADC_BITS-1 downto 0);
         cfg_trig_edge   : out trig_edge_t;
         cfg_trig_pos    : out buffer_ptr_t;
+        cfg_decimation  : out std_logic_vector(23 downto 0); 
         cfg_run         : out std_logic
     );
 end SPI_Config;
@@ -38,6 +39,7 @@ architecture rtl of SPI_Config is
     signal reg_trig_edge  : trig_edge_t := RISING_EDGE_T;
     signal reg_trig_pos   : buffer_ptr_t := BUFFER_SIZE / 2;       -- Center trigger default\
     signal reg_trig_source : std_logic := '0';
+    signal reg_decimation : std_logic_vector(23 downto 0) := (others => '0');
 
 begin
 
@@ -83,6 +85,15 @@ begin
                             -- For now, just take it directly if buffer is 512 (needs mapping later)
                             reg_trig_pos <= to_integer(unsigned(shift_reg(7 downto 0))) * 2;
                             
+                        when x"03" => -- Decimation Low Byte
+                            reg_decimation(7 downto 0) <= shift_reg(7 downto 0);
+                            
+                        when x"04" => -- Decimation Mid Byte
+                            reg_decimation(15 downto 8) <= shift_reg(7 downto 0);
+                            
+                        when x"05" => -- Decimation High Byte
+                            reg_decimation(23 downto 16) <= shift_reg(7 downto 0);
+
                         when others =>
                             null;
                     end case;
@@ -97,5 +108,6 @@ begin
     cfg_trig_edge  <= reg_trig_edge;
     cfg_trig_pos   <= reg_trig_pos;
     cfg_trig_source <= reg_trig_source;
+    cfg_decimation <= reg_decimation;
 
 end rtl;

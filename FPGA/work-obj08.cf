@@ -1,21 +1,24 @@
 v 4
-file . "fpga_project\src\top.vhd" "22ac4486584f6ad68fe398b13cb7c2f898bd45f3" "20260523094244.283":
-  entity oscilloscope_top at 1( 0) + 0 on 541;
-  architecture structural of oscilloscope_top at 30( 892) + 0 on 542;
-file . "fpga_project\src\spi_slave.vhd" "314cfa5a1a358985ebab107a1f186e9e828e8376" "20260523094243.954":
-  entity spi_config at 1( 0) + 0 on 537;
-  architecture rtl of spi_config at 25( 754) + 0 on 538;
-file . "fpga_project\src\scope_capture.vhd" "ebbbad7ab1e0625753b5e192d763edf0b54167ff" "20260523094243.633":
-  entity daq_engine at 11( 561) + 0 on 533;
-  architecture behavioral of daq_engine at 44( 1875) + 0 on 534;
-file . "fpga_project\src\scope_pkg.vhd" "051bfdcbaf660ae49cf37a0d2e5531ab34501d05" "20260523094243.519":
-  package scope_pkg at 1( 0) + 0 on 532;
-file . "fpga_project\src\memory.vhd" "97c260d5a57f8f6e4a29c35460b32f6ae1138f5a" "20260523094243.818":
-  entity scope_bram at 1( 0) + 0 on 535;
-  architecture rtl of scope_bram at 22( 772) + 0 on 536;
-file . "fpga_project\src\mcu_read_iface.vhd" "0251d94e491f71489d73bce1debb2dd0bdc0eba1" "20260523094244.129":
-  entity parallel_read_iface at 1( 0) + 0 on 539;
-  architecture rtl of parallel_read_iface at 20( 590) + 0 on 540;
-file . "fpga_project\src\tb_top.vhd" "9eac263b5b3b4fcf4ec058bb71969253e0da47de" "20260523094244.485":
-  entity tb_oscilloscope_top at 1( 0) + 0 on 543;
-  architecture sim of tb_oscilloscope_top at 10( 186) + 0 on 544;
+file . "fpga_project\src\tb_decimation.vhd" "7bb627ae23d86987350ebc2f8144dc276082dcd2" "20260525064723.582":
+  entity tb_oscilloscope_dec at 1( 0) + 0 on 582;
+  architecture sim of tb_oscilloscope_dec at 10( 186) + 0 on 583;
+file . "fpga_project\src\tb_top.vhd" "9eac263b5b3b4fcf4ec058bb71969253e0da47de" "20260525063913.422":
+  entity tb_oscilloscope_top at 1( 0) + 0 on 569;
+  architecture sim of tb_oscilloscope_top at 10( 186) + 0 on 570;
+file . "fpga_project\src\mcu_read_iface.vhd" "0251d94e491f71489d73bce1debb2dd0bdc0eba1" "20260525064723.085":
+  entity parallel_read_iface at 1( 0) + 0 on 578;
+  architecture rtl of parallel_read_iface at 20( 590) + 0 on 579;
+file . "fpga_project\src\memory.vhd" "97c260d5a57f8f6e4a29c35460b32f6ae1138f5a" "20260525064722.747":
+  entity scope_bram at 1( 0) + 0 on 574;
+  architecture rtl of scope_bram at 22( 772) + 0 on 575;
+file . "fpga_project\src\scope_pkg.vhd" "051bfdcbaf660ae49cf37a0d2e5531ab34501d05" "20260525064722.367":
+  package scope_pkg at 1( 0) + 0 on 571;
+file . "fpga_project\src\scope_capture.vhd" "24548c021172a5a51b43a517ae34bcd30ec7329b" "20260525064722.487":
+  entity daq_engine at 1( 0) + 0 on 572;
+  architecture behavioral of daq_engine at 35( 1377) + 0 on 573;
+file . "fpga_project\src\spi_slave.vhd" "6ee5449531846502defc2d804698bafb40573f3b" "20260525064722.891":
+  entity spi_config at 1( 0) + 0 on 576;
+  architecture rtl of spi_config at 26( 817) + 0 on 577;
+file . "fpga_project\src\top.vhd" "e81034e3a1ae81bf06c6f0e331cbe5e578656c3f" "20260525064723.398":
+  entity oscilloscope_top at 1( 0) + 0 on 580;
+  architecture structural of oscilloscope_top at 30( 892) + 0 on 581;

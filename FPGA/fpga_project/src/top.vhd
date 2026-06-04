@@ -35,6 +35,7 @@ architecture Structural of Oscilloscope_Top is
     signal cfg_trig_edge    : trig_edge_t;
     signal cfg_trig_pos     : buffer_ptr_t;
     signal cfg_trig_source  : std_logic; -- 0 = Ch1, 1 = Ch2 (Need to add this to SPI config!)
+    signal cfg_decimation   : std_logic_vector(23 downto 0);
 
     -- DAQ Engine Signals
     signal trigger_data_mux : std_logic_vector(ADC_BITS-1 downto 0);
@@ -75,6 +76,7 @@ begin
         cfg_trig_level  => cfg_trig_level,
         cfg_trig_edge   => cfg_trig_edge,
         cfg_trig_pos    => cfg_trig_pos,
+        cfg_decimation  => cfg_decimation,
         cfg_run         => cfg_run,
         
         ram_wr_en       => daq_wr_en,
@@ -128,6 +130,7 @@ begin
         cfg_trig_level  => cfg_trig_level,
         cfg_trig_edge   => cfg_trig_edge,
         cfg_trig_pos    => cfg_trig_pos,
+        cfg_decimation  => cfg_decimation,
         cfg_run         => cfg_run
     );
 
@@ -138,7 +141,7 @@ begin
     port map (
         clk             => clk_100m,
         rst             => rst,
-        enable_read     => internal_ready,  -- <--- The Magic Bullet!
+        enable_read     => internal_ready,
         stop_addr       => daq_stop_addr,
         mcu_rd_clk      => mcu_rd_clk,
         bram_addr_B     => read_addr,
