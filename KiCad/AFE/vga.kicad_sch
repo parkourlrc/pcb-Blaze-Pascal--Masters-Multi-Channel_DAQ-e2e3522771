@@ -1466,7 +1466,7 @@
 	)
 	(text "AD8132:\n	- single-ended-to-differential conversion\n	- −3 dB bandwidth of 350 MHz, G = +1\n	- Slew rate 1200 V/μs\n	- supply range +3 V to ±5 V\n	- drop in replacement for AD8138\n	- cheaper than AD8138\n\nhttps://www.analog.com/media/en/technical-documentation/data-sheets/AD8132.pdf"
 		(exclude_from_sim no)
-		(at 185.166 118.618 0)
+		(at 304.292 20.574 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1477,7 +1477,7 @@
 	)
 	(text "Outputs swapped to be pin-pin with VGA"
 		(exclude_from_sim no)
-		(at 88.138 59.944 0)
+		(at 303.53 75.565 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1488,7 +1488,7 @@
 	)
 	(text "AD8330:\n	- Linear-in-dB and linear-in-magnitude gain modes\n	0 dB to 50 dB, for 0 V < V DBS < 1.5 V (30 mV/dB)\n	- Voltage controlled gain\n	- 150 MHz at all gains\n	- Peak Slew Rate 1500 V/μs\n	- 1000Ω input\n	- 150Ω differential output\nhttps://www.analog.com/media/en/technical-documentation/data-sheets/AD8330.pdf"
 		(exclude_from_sim no)
-		(at 184.912 144.272 0)
+		(at 304.038 46.228 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1496,17 +1496,6 @@
 			(justify left top)
 		)
 		(uuid "81c14579-db75-45ea-a4c6-2f850afb4860")
-	)
-	(text "Place only one cap: \non offset line"
-		(exclude_from_sim no)
-		(at 21.082 25.654 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left top)
-		)
-		(uuid "ad56e2b4-2924-46ae-af03-a152aa7ba8c6")
 	)
 	(junction
 		(at 69.85 85.09)
@@ -1575,12 +1564,6 @@
 		(uuid "8877cc44-8d0d-443c-870e-2a4be83fe2d3")
 	)
 	(junction
-		(at 41.91 49.53)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "c05cecef-5a49-4501-ad2f-b4f3951f1534")
-	)
-	(junction
 		(at 57.15 41.91)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1609,12 +1592,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "e26a92d6-194d-48b2-a256-e04492aad047")
-	)
-	(junction
-		(at 41.91 41.91)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "e347bc36-2398-410d-98ab-fab606a065da")
 	)
 	(junction
 		(at 57.15 49.53)
@@ -1844,7 +1821,7 @@
 	)
 	(wire
 		(pts
-			(xy 41.91 49.53) (xy 48.26 49.53)
+			(xy 38.1 49.53) (xy 48.26 49.53)
 		)
 		(stroke
 			(width 0)
@@ -2014,16 +1991,6 @@
 	)
 	(wire
 		(pts
-			(xy 38.1 49.53) (xy 41.91 49.53)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "79c04a40-90c8-43cd-89e9-afa5dbd75ca1")
-	)
-	(wire
-		(pts
 			(xy 219.71 43.18) (xy 219.71 52.07)
 		)
 		(stroke
@@ -2074,7 +2041,7 @@
 	)
 	(wire
 		(pts
-			(xy 41.91 41.91) (xy 48.26 41.91)
+			(xy 38.1 41.91) (xy 48.26 41.91)
 		)
 		(stroke
 			(width 0)
@@ -2101,16 +2068,6 @@
 			(type default)
 		)
 		(uuid "96a30c2f-c427-4295-964d-87fd47ebc659")
-	)
-	(wire
-		(pts
-			(xy 38.1 41.91) (xy 41.91 41.91)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9b3b4e81-3ffc-48fc-a9f8-369002cc4804")
 	)
 	(wire
 		(pts
@@ -2525,7 +2482,7 @@
 		(cells
 			(table_cell "Gain"
 				(exclude_from_sim no)
-				(at 87.63 62.23 0)
+				(at 303.022 77.851 0)
 				(size 7.62 2.54)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -2542,7 +2499,7 @@
 			)
 			(table_cell "R_{G}"
 				(exclude_from_sim no)
-				(at 95.25 62.23 0)
+				(at 310.642 77.851 0)
 				(size 11.43 2.54)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -2559,7 +2516,7 @@
 			)
 			(table_cell "R_{F}"
 				(exclude_from_sim no)
-				(at 106.68 62.23 0)
+				(at 322.072 77.851 0)
 				(size 12.7 2.54)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -2576,7 +2533,7 @@
 			)
 			(table_cell "-3dB BW"
 				(exclude_from_sim no)
-				(at 119.38 62.23 0)
+				(at 334.772 77.851 0)
 				(size 12.7 2.54)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -2593,7 +2550,7 @@
 			)
 			(table_cell "1"
 				(exclude_from_sim no)
-				(at 87.63 64.77 0)
+				(at 303.022 80.391 0)
 				(size 7.62 2.54)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -2610,7 +2567,7 @@
 			)
 			(table_cell "499"
 				(exclude_from_sim no)
-				(at 95.25 64.77 0)
+				(at 310.642 80.391 0)
 				(size 11.43 2.54)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -2627,7 +2584,7 @@
 			)
 			(table_cell "499"
 				(exclude_from_sim no)
-				(at 106.68 64.77 0)
+				(at 322.072 80.391 0)
 				(size 12.7 2.54)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -2644,7 +2601,7 @@
 			)
 			(table_cell "360 MHz"
 				(exclude_from_sim no)
-				(at 119.38 64.77 0)
+				(at 334.772 80.391 0)
 				(size 12.7 2.54)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -2661,7 +2618,7 @@
 			)
 			(table_cell "2"
 				(exclude_from_sim no)
-				(at 87.63 67.31 0)
+				(at 303.022 82.931 0)
 				(size 7.62 2.54)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -2678,7 +2635,7 @@
 			)
 			(table_cell "499"
 				(exclude_from_sim no)
-				(at 95.25 67.31 0)
+				(at 310.642 82.931 0)
 				(size 11.43 2.54)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -2695,7 +2652,7 @@
 			)
 			(table_cell "1k"
 				(exclude_from_sim no)
-				(at 106.68 67.31 0)
+				(at 322.072 82.931 0)
 				(size 12.7 2.54)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -2712,7 +2669,7 @@
 			)
 			(table_cell "160 MHz"
 				(exclude_from_sim no)
-				(at 119.38 67.31 0)
+				(at 334.772 82.931 0)
 				(size 12.7 2.54)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -2729,7 +2686,7 @@
 			)
 			(table_cell "5"
 				(exclude_from_sim no)
-				(at 87.63 69.85 0)
+				(at 303.022 85.471 0)
 				(size 7.62 2.54)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -2746,7 +2703,7 @@
 			)
 			(table_cell "499"
 				(exclude_from_sim no)
-				(at 95.25 69.85 0)
+				(at 310.642 85.471 0)
 				(size 11.43 2.54)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -2763,7 +2720,7 @@
 			)
 			(table_cell "2.49k"
 				(exclude_from_sim no)
-				(at 106.68 69.85 0)
+				(at 322.072 85.471 0)
 				(size 12.7 2.54)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -2780,7 +2737,7 @@
 			)
 			(table_cell "65 MHz"
 				(exclude_from_sim no)
-				(at 119.38 69.85 0)
+				(at 334.772 85.471 0)
 				(size 12.7 2.54)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -2797,7 +2754,7 @@
 			)
 			(table_cell "10"
 				(exclude_from_sim no)
-				(at 87.63 72.39 0)
+				(at 303.022 88.011 0)
 				(size 7.62 2.54)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -2814,7 +2771,7 @@
 			)
 			(table_cell "499"
 				(exclude_from_sim no)
-				(at 95.25 72.39 0)
+				(at 310.642 88.011 0)
 				(size 11.43 2.54)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -2831,7 +2788,7 @@
 			)
 			(table_cell "4.99k"
 				(exclude_from_sim no)
-				(at 106.68 72.39 0)
+				(at 322.072 88.011 0)
 				(size 12.7 2.54)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -2848,7 +2805,7 @@
 			)
 			(table_cell "20 MHz"
 				(exclude_from_sim no)
-				(at 119.38 72.39 0)
+				(at 334.772 88.011 0)
 				(size 12.7 2.54)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -3549,76 +3506,6 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 41.91 34.29 180)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "1ebcc6bd-87ef-4d13-81a5-1597dfdb3323")
-		(property "Reference" "#PWR0104"
-			(at 41.91 27.94 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 41.91 29.21 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 41.91 34.29 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 41.91 34.29 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 41.91 34.29 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "99c69894-214d-4086-93f1-d25af5322aba")
-		)
-		(instances
-			(project "AFE"
-				(path "/76fdaa1e-e8a7-4952-b5ca-a1b44f8fd64e/8cc19330-3cc2-42eb-8b6a-1ed4704f1bd9"
-					(reference "#PWR0104")
-					(unit 1)
-				)
-				(path "/76fdaa1e-e8a7-4952-b5ca-a1b44f8fd64e/c281d7ca-89ab-4406-bbdb-e3b8c84c8a11"
-					(reference "#PWR0204")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
 		(at 234.95 87.63 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -4024,16 +3911,16 @@
 				(hide yes)
 			)
 		)
-		(property "Dielectric" "X7R"
-			(at 196.85 39.37 0)
+		(property "Dielectric" ""
+			(at 202.946 45.212 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Voltage" "50V"
-			(at 196.85 39.37 0)
+		(property "Voltage" ""
+			(at 202.692 42.926 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4199,80 +4086,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
-		(at 41.91 53.34 0)
-		(mirror y)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "49a61823-9e86-4a2d-8044-939fe1cba503")
-		(property "Reference" "C104"
-			(at 38.1 52.0699 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "10u"
-			(at 38.1 54.6099 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "PCM_Capacitor_SMD_AKL:C_0603_1608Metric"
-			(at 40.9448 57.15 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 41.91 53.34 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 41.91 53.34 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "aabb5151-eccb-46bf-aadf-965ed4e25d74")
-		)
-		(pin "2"
-			(uuid "7f81de0f-bbd6-4b69-bb11-8603b6ee66f9")
-		)
-		(instances
-			(project "AFE"
-				(path "/76fdaa1e-e8a7-4952-b5ca-a1b44f8fd64e/8cc19330-3cc2-42eb-8b6a-1ed4704f1bd9"
-					(reference "C104")
-					(unit 1)
-				)
-				(path "/76fdaa1e-e8a7-4952-b5ca-a1b44f8fd64e/c281d7ca-89ab-4406-bbdb-e3b8c84c8a11"
-					(reference "C204")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:R")
 		(at 88.9 43.18 90)
 		(unit 1)
@@ -4400,16 +4213,16 @@
 				(hide yes)
 			)
 		)
-		(property "Dielectric" "X7R"
-			(at 191.77 39.37 0)
+		(property "Dielectric" ""
+			(at 185.674 45.466 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Voltage" "50V"
-			(at 191.77 39.37 0)
+		(property "Voltage" ""
+			(at 185.928 42.926 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4632,16 +4445,16 @@
 				(hide yes)
 			)
 		)
-		(property "Dielectric" "X7R"
-			(at 222.25 74.93 0)
+		(property "Dielectric" ""
+			(at 228.092 80.772 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Voltage" "50V"
-			(at 222.25 74.93 0)
+		(property "Voltage" ""
+			(at 228.092 78.486 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4662,76 +4475,6 @@
 				)
 				(path "/76fdaa1e-e8a7-4952-b5ca-a1b44f8fd64e/c281d7ca-89ab-4406-bbdb-e3b8c84c8a11"
 					(reference "C216")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 41.91 57.15 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "721c01d5-28e2-4cc0-879e-8c8cffbc473c")
-		(property "Reference" "#PWR0105"
-			(at 41.91 63.5 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 41.91 62.23 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 41.91 57.15 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 41.91 57.15 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 41.91 57.15 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "9c9fbae6-9850-4fbe-b861-dbc325d6cf18")
-		)
-		(instances
-			(project "AFE"
-				(path "/76fdaa1e-e8a7-4952-b5ca-a1b44f8fd64e/8cc19330-3cc2-42eb-8b6a-1ed4704f1bd9"
-					(reference "#PWR0105")
-					(unit 1)
-				)
-				(path "/76fdaa1e-e8a7-4952-b5ca-a1b44f8fd64e/c281d7ca-89ab-4406-bbdb-e3b8c84c8a11"
-					(reference "#PWR0205")
 					(unit 1)
 				)
 			)
@@ -4791,7 +4534,7 @@
 				(hide yes)
 			)
 		)
-		(property "Voltage" "25V"
+		(property "Voltage" ""
 			(at 75.438 93.218 0)
 			(effects
 				(font
@@ -4799,7 +4542,7 @@
 				)
 			)
 		)
-		(property "Dielectric" "X5R"
+		(property "Dielectric" ""
 			(at 75.692 95.504 0)
 			(effects
 				(font
@@ -5531,16 +5274,16 @@
 				(hide yes)
 			)
 		)
-		(property "Dielectric" "X7R"
-			(at 38.1 90.17 0)
+		(property "Dielectric" ""
+			(at 31.496 96.012 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Voltage" "50V"
-			(at 38.1 90.17 0)
+		(property "Voltage" ""
+			(at 32.004 93.726 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6021,16 +5764,16 @@
 				(hide yes)
 			)
 		)
-		(property "Dielectric" "X7R"
-			(at 38.1 80.01 0)
+		(property "Dielectric" ""
+			(at 31.75 85.852 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Voltage" "50V"
-			(at 38.1 80.01 0)
+		(property "Voltage" ""
+			(at 32.004 83.566 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6121,80 +5864,6 @@
 				)
 				(path "/76fdaa1e-e8a7-4952-b5ca-a1b44f8fd64e/c281d7ca-89ab-4406-bbdb-e3b8c84c8a11"
 					(reference "#PWR0227")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 41.91 38.1 0)
-		(mirror y)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "f5c7c67d-07a1-4ab5-a330-d205fa601f02")
-		(property "Reference" "C103"
-			(at 38.1 36.8299 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "10u"
-			(at 38.1 39.3699 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "PCM_Capacitor_SMD_AKL:C_0603_1608Metric"
-			(at 40.9448 41.91 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 41.91 38.1 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 41.91 38.1 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "20f18746-aee6-42e3-bb69-fd955c08fb07")
-		)
-		(pin "2"
-			(uuid "f98105b7-7071-4eac-a786-bd74d27361e7")
-		)
-		(instances
-			(project "AFE"
-				(path "/76fdaa1e-e8a7-4952-b5ca-a1b44f8fd64e/8cc19330-3cc2-42eb-8b6a-1ed4704f1bd9"
-					(reference "C103")
-					(unit 1)
-				)
-				(path "/76fdaa1e-e8a7-4952-b5ca-a1b44f8fd64e/c281d7ca-89ab-4406-bbdb-e3b8c84c8a11"
-					(reference "C203")
 					(unit 1)
 				)
 			)

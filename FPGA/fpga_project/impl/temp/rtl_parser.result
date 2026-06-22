@@ -1,26 +1,72 @@
 [
  {
-  "InstFile" : "C:/Users/blaze/Documents/GitHub/Magisteer/FPGA/fpga_project/src/trigger.vhd",
-  "InstLine" : 21,
-  "InstName" : "trigger",
-  "ModuleFile" : "C:/Users/blaze/Documents/GitHub/Magisteer/FPGA/fpga_project/src/trigger.vhd",
-  "ModuleLine" : 21,
-  "ModuleName" : "trigger"
- },
- {
-  "InstFile" : "C:/Users/blaze/Documents/GitHub/Magisteer/FPGA/fpga_project/src/memory.vhd",
-  "InstLine" : 5,
-  "InstName" : "Scope_Capture",
-  "ModuleFile" : "C:/Users/blaze/Documents/GitHub/Magisteer/FPGA/fpga_project/src/memory.vhd",
-  "ModuleLine" : 5,
-  "ModuleName" : "Scope_Capture"
- },
- {
-  "InstFile" : "C:/Users/blaze/Documents/GitHub/Magisteer/FPGA/fpga_project/src/scope_capture.vhd",
-  "InstLine" : 20,
-  "InstName" : "DAQ_Engine",
-  "ModuleFile" : "C:/Users/blaze/Documents/GitHub/Magisteer/FPGA/fpga_project/src/scope_capture.vhd",
-  "ModuleLine" : 20,
-  "ModuleName" : "DAQ_Engine"
+  "InstFile" : "C:/Users/blaze/Documents/GitHub/Magisteer/FPGA/fpga_project/src/top.vhd",
+  "InstLine" : 6,
+  "InstName" : "Oscilloscope_Top",
+  "ModuleFile" : "C:/Users/blaze/Documents/GitHub/Magisteer/FPGA/fpga_project/src/top.vhd",
+  "ModuleLine" : 6,
+  "ModuleName" : "Oscilloscope_Top",
+  "SubInsts" : [
+   {
+    "InstFile" : "C:/Users/blaze/Documents/GitHub/Magisteer/FPGA/fpga_project/src/top.vhd",
+    "InstLine" : 73,
+    "InstName" : "inst_DAQ",
+    "ModuleFile" : "C:/Users/blaze/Documents/GitHub/Magisteer/FPGA/fpga_project/src/scope_capture.vhd",
+    "ModuleLine" : 8,
+    "ModuleName" : "DAQ_Engine"
+   },
+   {
+    "InstFile" : "C:/Users/blaze/Documents/GitHub/Magisteer/FPGA/fpga_project/src/top.vhd",
+    "InstLine" : 96,
+    "InstName" : "inst_BRAM_CH1",
+    "ModuleFile" : "C:/Users/blaze/Documents/GitHub/Magisteer/FPGA/fpga_project/src/memory.vhd",
+    "ModuleLine" : 7,
+    "ModuleName" : "Scope_BRAM",
+    "SubInsts" : [
+     {
+      "InstFile" : "C:/Users/blaze/Documents/GitHub/Magisteer/FPGA/fpga_project/src/memory.vhd",
+      "InstLine" : 42,
+      "InstName" : "u_bram",
+      "ModuleFile" : "C:/Users/blaze/Documents/GitHub/Magisteer/FPGA/fpga_project/src/gowin_sdpb/gowin_sdpb.vhd",
+      "ModuleLine" : 13,
+      "ModuleName" : "Gowin_SDPB"
+     }
+    ]
+   },
+   {
+    "InstFile" : "C:/Users/blaze/Documents/GitHub/Magisteer/FPGA/fpga_project/src/top.vhd",
+    "InstLine" : 110,
+    "InstName" : "inst_BRAM_CH2",
+    "ModuleFile" : "C:/Users/blaze/Documents/GitHub/Magisteer/FPGA/fpga_project/src/memory.vhd",
+    "ModuleLine" : 7,
+    "ModuleName" : "Scope_BRAM",
+    "SubInsts" : [
+     {
+      "InstFile" : "C:/Users/blaze/Documents/GitHub/Magisteer/FPGA/fpga_project/src/memory.vhd",
+      "InstLine" : 42,
+      "InstName" : "u_bram",
+      "ModuleFile" : "C:/Users/blaze/Documents/GitHub/Magisteer/FPGA/fpga_project/src/gowin_sdpb/gowin_sdpb.vhd",
+      "ModuleLine" : 13,
+      "ModuleName" : "Gowin_SDPB"
+     }
+    ]
+   },
+   {
+    "InstFile" : "C:/Users/blaze/Documents/GitHub/Magisteer/FPGA/fpga_project/src/top.vhd",
+    "InstLine" : 124,
+    "InstName" : "inst_SPI",
+    "ModuleFile" : "C:/Users/blaze/Documents/GitHub/Magisteer/FPGA/fpga_project/src/spi_slave.vhd",
+    "ModuleLine" : 6,
+    "ModuleName" : "SPI_Config"
+   },
+   {
+    "InstFile" : "C:/Users/blaze/Documents/GitHub/Magisteer/FPGA/fpga_project/src/top.vhd",
+    "InstLine" : 143,
+    "InstName" : "inst_Read_IF",
+    "ModuleFile" : "C:/Users/blaze/Documents/GitHub/Magisteer/FPGA/fpga_project/src/mcu_read_iface.vhd",
+    "ModuleLine" : 6,
+    "ModuleName" : "Parallel_Read_Iface"
+   }
+  ]
  }
 ]

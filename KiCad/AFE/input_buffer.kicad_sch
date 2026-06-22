@@ -3376,8 +3376,8 @@
 		)
 	)
 	(rectangle
-		(start 199.39 102.87)
-		(end 260.35 135.89)
+		(start 191.77 102.87)
+		(end 252.73 135.89)
 		(stroke
 			(width 0)
 			(type dash)
@@ -3425,7 +3425,7 @@
 	)
 	(rectangle
 		(start 102.87 15.24)
-		(end 260.35 97.79)
+		(end 252.095 97.79)
 		(stroke
 			(width 0)
 			(type dash)
@@ -3437,7 +3437,7 @@
 	)
 	(rectangle
 		(start 15.24 106.68)
-		(end 152.4 193.04)
+		(end 148.59 190.5)
 		(stroke
 			(width 0)
 			(type dash)
@@ -3461,7 +3461,7 @@
 	)
 	(text "compensate for the buffer having 2x gain\n"
 		(exclude_from_sim no)
-		(at 162.306 17.78 0)
+		(at 161.798 -3.556 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3472,7 +3472,7 @@
 	)
 	(text "BAV199 Cp = 2pF\nADA4817 Cp = 1.3pf (typical)\nStray Cp = 4pF (approx)\nTarget f = 150MHz\n\nR_max = 1/(2*pi*f*C) = 147Ω\n   "
 		(exclude_from_sim no)
-		(at 20.066 160.528 0)
+		(at -33.782 120.904 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3504,7 +3504,7 @@
 	)
 	(text "Rf keep between 100-400Ω\nto minimise peaking and ringing.\n\nRg1/Rg2 = V_offset/V-"
 		(exclude_from_sim no)
-		(at 118.618 142.494 0)
+		(at -34.036 108.458 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3526,7 +3526,7 @@
 	)
 	(text "This has ~10-20om iput\nresistance so the inline resistors\nshould actually be smaller to compensate"
 		(exclude_from_sim no)
-		(at 51.054 18.288 0)
+		(at -44.196 20.066 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3570,7 +3570,7 @@
 	)
 	(text "C = 1/(2Hz*pi*1M*2) =~ 80n\nMake it bigger ex. 1206 or more\nfor higher power dissipation\n"
 		(exclude_from_sim no)
-		(at 47.244 71.12 0)
+		(at -44.196 42.672 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3581,7 +3581,7 @@
 	)
 	(text "ADA4817:\n	- −3 dB bandwidth (G = 1, RL = 100 Ω): 1050 MHz\n	- Slew rate: 870 V/μs\n	- Input bias current: 2 pA typical\n	- Common-mode capacitance: 1.3 pF typical\nhttps://www.analog.com/media/en/technical-documentation/data-sheets/ada4817-1_4817-2.pdf"
 		(exclude_from_sim no)
-		(at 178.562 150.368 0)
+		(at 11.43 213.614 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3603,7 +3603,7 @@
 	)
 	(text "Idrive = 0.6mA typ, 50mA abs max\n3.3V/2kΩ = 1.65mA"
 		(exclude_from_sim no)
-		(at 19.558 34.036 0)
+		(at -44.45 31.75 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3624,7 +3624,7 @@
 		(uuid "e9a0d09c-4a08-481e-ad44-1f16e319239c")
 	)
 	(junction
-		(at 134.62 172.72)
+		(at 123.19 170.18)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "0a72505a-f6d2-4301-895b-cdc5cf2338d8")
@@ -3696,19 +3696,19 @@
 		(uuid "a898183d-d970-4523-ac83-3a87f6862c80")
 	)
 	(junction
-		(at 232.41 111.76)
+		(at 224.79 111.76)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a9571f09-c715-4b6c-88b6-824d025caeea")
 	)
 	(junction
-		(at 237.49 114.3)
+		(at 229.87 114.3)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "bd1a3348-b22b-46f8-8593-14f071d78afa")
 	)
 	(junction
-		(at 234.95 124.46)
+		(at 227.33 124.46)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "c1131b10-b149-4ea6-88cc-6cdd7b9597e2")
@@ -3829,7 +3829,7 @@
 	)
 	(wire
 		(pts
-			(xy 134.62 182.88) (xy 134.62 181.61)
+			(xy 123.19 180.34) (xy 123.19 179.07)
 		)
 		(stroke
 			(width 0)
@@ -3909,7 +3909,7 @@
 	)
 	(wire
 		(pts
-			(xy 134.62 171.45) (xy 134.62 172.72)
+			(xy 123.19 168.91) (xy 123.19 170.18)
 		)
 		(stroke
 			(width 0)
@@ -4039,7 +4039,7 @@
 	)
 	(wire
 		(pts
-			(xy 234.95 127) (xy 234.95 124.46)
+			(xy 227.33 127) (xy 227.33 124.46)
 		)
 		(stroke
 			(width 0)
@@ -4049,7 +4049,7 @@
 	)
 	(wire
 		(pts
-			(xy 234.95 124.46) (xy 237.49 124.46)
+			(xy 227.33 124.46) (xy 229.87 124.46)
 		)
 		(stroke
 			(width 0)
@@ -4129,7 +4129,7 @@
 	)
 	(wire
 		(pts
-			(xy 143.51 172.72) (xy 134.62 172.72)
+			(xy 132.08 170.18) (xy 123.19 170.18)
 		)
 		(stroke
 			(width 0)
@@ -4159,7 +4159,7 @@
 	)
 	(wire
 		(pts
-			(xy 134.62 172.72) (xy 134.62 173.99)
+			(xy 123.19 170.18) (xy 123.19 171.45)
 		)
 		(stroke
 			(width 0)
@@ -4169,7 +4169,7 @@
 	)
 	(wire
 		(pts
-			(xy 232.41 124.46) (xy 234.95 124.46)
+			(xy 224.79 124.46) (xy 227.33 124.46)
 		)
 		(stroke
 			(width 0)
@@ -4219,7 +4219,7 @@
 	)
 	(wire
 		(pts
-			(xy 237.49 114.3) (xy 237.49 116.84)
+			(xy 229.87 114.3) (xy 229.87 116.84)
 		)
 		(stroke
 			(width 0)
@@ -4249,7 +4249,7 @@
 	)
 	(wire
 		(pts
-			(xy 232.41 111.76) (xy 232.41 116.84)
+			(xy 224.79 111.76) (xy 224.79 116.84)
 		)
 		(stroke
 			(width 0)
@@ -4279,7 +4279,7 @@
 	)
 	(wire
 		(pts
-			(xy 241.3 114.3) (xy 237.49 114.3)
+			(xy 233.68 114.3) (xy 229.87 114.3)
 		)
 		(stroke
 			(width 0)
@@ -4289,7 +4289,7 @@
 	)
 	(wire
 		(pts
-			(xy 232.41 111.76) (xy 217.17 111.76)
+			(xy 224.79 111.76) (xy 209.55 111.76)
 		)
 		(stroke
 			(width 0)
@@ -4299,7 +4299,7 @@
 	)
 	(wire
 		(pts
-			(xy 217.17 114.3) (xy 237.49 114.3)
+			(xy 209.55 114.3) (xy 229.87 114.3)
 		)
 		(stroke
 			(width 0)
@@ -4359,7 +4359,7 @@
 	)
 	(wire
 		(pts
-			(xy 241.3 111.76) (xy 232.41 111.76)
+			(xy 233.68 111.76) (xy 224.79 111.76)
 		)
 		(stroke
 			(width 0)
@@ -4499,7 +4499,7 @@
 	)
 	(wire
 		(pts
-			(xy 134.62 162.56) (xy 134.62 163.83)
+			(xy 123.19 160.02) (xy 123.19 161.29)
 		)
 		(stroke
 			(width 0)
@@ -4549,7 +4549,7 @@
 	)
 	(wire
 		(pts
-			(xy 220.98 116.84) (xy 217.17 116.84)
+			(xy 213.36 116.84) (xy 209.55 116.84)
 		)
 		(stroke
 			(width 0)
@@ -4649,7 +4649,7 @@
 	)
 	(wire
 		(pts
-			(xy 220.98 118.11) (xy 220.98 116.84)
+			(xy 213.36 118.11) (xy 213.36 116.84)
 		)
 		(stroke
 			(width 0)
@@ -4728,7 +4728,7 @@
 		(uuid "804f083f-f82f-49d5-816f-901c15cfa8a0")
 	)
 	(label "x1{slash}x10"
-		(at 241.3 114.3 0)
+		(at 233.68 114.3 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4748,7 +4748,7 @@
 		(uuid "948be27a-0461-4025-99b0-c153b8244e73")
 	)
 	(label "AC{slash}DC"
-		(at 241.3 111.76 0)
+		(at 233.68 111.76 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5727,7 +5727,7 @@
 				(hide yes)
 			)
 		)
-		(property "Dielectric" "X7R"
+		(property "Dielectric" ""
 			(at 56.388 177.038 0)
 			(effects
 				(font
@@ -5735,7 +5735,7 @@
 				)
 			)
 		)
-		(property "Voltage" "50V"
+		(property "Voltage" ""
 			(at 56.388 174.752 0)
 			(effects
 				(font
@@ -5959,16 +5959,16 @@
 				(hide yes)
 			)
 		)
-		(property "Dielectric" "NP0"
-			(at 205.74 52.07 0)
+		(property "Dielectric" ""
+			(at 210.566 57.912 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Voltage" "100V"
-			(at 205.74 52.07 0)
+		(property "Voltage" ""
+			(at 211.074 55.626 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5996,7 +5996,7 @@
 	)
 	(symbol
 		(lib_id "power:-5VA")
-		(at 134.62 182.88 180)
+		(at 123.19 180.34 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -6005,7 +6005,7 @@
 		(fields_autoplaced yes)
 		(uuid "5419834b-cf30-4a1d-b4b0-520b2d4df2f3")
 		(property "Reference" "#PWR0121"
-			(at 134.62 179.07 0)
+			(at 123.19 176.53 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6014,7 +6014,7 @@
 			)
 		)
 		(property "Value" "-5VA"
-			(at 134.62 187.96 0)
+			(at 123.19 185.42 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6022,7 +6022,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 134.62 182.88 0)
+			(at 123.19 180.34 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6031,7 +6031,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 134.62 182.88 0)
+			(at 123.19 180.34 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6040,7 +6040,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"-5VA\""
-			(at 134.62 182.88 0)
+			(at 123.19 180.34 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6192,7 +6192,7 @@
 				(hide yes)
 			)
 		)
-		(property "Dielectric" "X7R"
+		(property "Dielectric" ""
 			(at 56.134 166.878 0)
 			(effects
 				(font
@@ -6200,7 +6200,7 @@
 				)
 			)
 		)
-		(property "Voltage" "50V"
+		(property "Voltage" ""
 			(at 56.388 164.592 0)
 			(effects
 				(font
@@ -6512,7 +6512,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 237.49 120.65 0)
+		(at 229.87 120.65 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -6520,7 +6520,7 @@
 		(dnp no)
 		(uuid "75b22240-3f58-4ba7-9aff-779a1ffc6fb7")
 		(property "Reference" "R126"
-			(at 240.03 119.3799 0)
+			(at 232.41 119.3799 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6529,7 +6529,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 240.03 121.9199 0)
+			(at 232.41 121.9199 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6538,7 +6538,7 @@
 			)
 		)
 		(property "Footprint" "PCM_Resistor_SMD_AKL:R_0603_1608Metric"
-			(at 235.712 120.65 90)
+			(at 228.092 120.65 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6547,7 +6547,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 237.49 120.65 0)
+			(at 229.87 120.65 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6556,7 +6556,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 237.49 120.65 0)
+			(at 229.87 120.65 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6585,7 +6585,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 134.62 177.8 0)
+		(at 123.19 175.26 0)
 		(mirror y)
 		(unit 1)
 		(exclude_from_sim no)
@@ -6594,7 +6594,7 @@
 		(dnp no)
 		(uuid "79056d1f-0b1f-43ef-822e-4db81fa16c78")
 		(property "Reference" "C108"
-			(at 130.81 176.5299 0)
+			(at 119.38 173.9899 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6603,7 +6603,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 130.81 179.0699 0)
+			(at 119.38 176.5299 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6612,7 +6612,7 @@
 			)
 		)
 		(property "Footprint" "PCM_Capacitor_SMD_AKL:C_0603_1608Metric"
-			(at 133.6548 181.61 0)
+			(at 122.2248 179.07 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6621,7 +6621,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 134.62 177.8 0)
+			(at 123.19 175.26 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6630,7 +6630,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 134.62 177.8 0)
+			(at 123.19 175.26 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6638,16 +6638,16 @@
 				(hide yes)
 			)
 		)
-		(property "Dielectric" "X7R"
-			(at 128.778 183.388 0)
+		(property "Dielectric" ""
+			(at 117.348 180.848 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Voltage" "50V"
-			(at 128.778 181.102 0)
+		(property "Voltage" ""
+			(at 117.348 178.562 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6959,7 +6959,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 234.95 127 0)
+		(at 227.33 127 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -6968,7 +6968,7 @@
 		(fields_autoplaced yes)
 		(uuid "8862da50-d64a-4a32-a372-2951d37fd2f1")
 		(property "Reference" "#PWR0139"
-			(at 234.95 133.35 0)
+			(at 227.33 133.35 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6977,7 +6977,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 234.95 132.08 0)
+			(at 227.33 132.08 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6985,7 +6985,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 234.95 127 0)
+			(at 227.33 127 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6994,7 +6994,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 234.95 127 0)
+			(at 227.33 127 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7003,7 +7003,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 234.95 127 0)
+			(at 227.33 127 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7029,7 +7029,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 143.51 172.72 0)
+		(at 132.08 170.18 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -7038,7 +7038,7 @@
 		(fields_autoplaced yes)
 		(uuid "8b817c34-7188-47db-b552-3babf18ee1b0")
 		(property "Reference" "#PWR0123"
-			(at 143.51 179.07 0)
+			(at 132.08 176.53 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7047,7 +7047,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 143.51 177.8 0)
+			(at 132.08 175.26 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7055,7 +7055,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 143.51 172.72 0)
+			(at 132.08 170.18 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7064,7 +7064,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 143.51 172.72 0)
+			(at 132.08 170.18 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7073,7 +7073,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 143.51 172.72 0)
+			(at 132.08 170.18 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7365,16 +7365,16 @@
 				(hide yes)
 			)
 		)
-		(property "Dielectric" "NP0"
-			(at 205.74 82.55 0)
+		(property "Dielectric" ""
+			(at 210.566 88.392 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Voltage" "100V"
-			(at 205.74 82.55 0)
+		(property "Voltage" ""
+			(at 210.82 86.106 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7637,7 +7637,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 232.41 120.65 0)
+		(at 224.79 120.65 0)
 		(mirror y)
 		(unit 1)
 		(exclude_from_sim no)
@@ -7646,7 +7646,7 @@
 		(dnp no)
 		(uuid "b44c369e-b397-4140-9ed3-f3557f09abf2")
 		(property "Reference" "R123"
-			(at 229.87 119.3799 0)
+			(at 222.25 119.3799 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7655,7 +7655,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 229.87 121.9199 0)
+			(at 222.25 121.9199 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7664,7 +7664,7 @@
 			)
 		)
 		(property "Footprint" "PCM_Resistor_SMD_AKL:R_0603_1608Metric"
-			(at 234.188 120.65 90)
+			(at 226.568 120.65 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7673,7 +7673,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 232.41 120.65 0)
+			(at 224.79 120.65 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7682,7 +7682,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 232.41 120.65 0)
+			(at 224.79 120.65 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7711,7 +7711,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 134.62 167.64 0)
+		(at 123.19 165.1 0)
 		(mirror y)
 		(unit 1)
 		(exclude_from_sim no)
@@ -7720,7 +7720,7 @@
 		(dnp no)
 		(uuid "b4699aeb-425a-4c79-8e99-7609d3945853")
 		(property "Reference" "C107"
-			(at 130.81 166.3699 0)
+			(at 119.38 163.8299 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7729,7 +7729,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 130.81 168.9099 0)
+			(at 119.38 166.3699 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7738,7 +7738,7 @@
 			)
 		)
 		(property "Footprint" "PCM_Capacitor_SMD_AKL:C_0603_1608Metric"
-			(at 133.6548 171.45 0)
+			(at 122.2248 168.91 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7747,7 +7747,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 134.62 167.64 0)
+			(at 123.19 165.1 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7756,7 +7756,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 134.62 167.64 0)
+			(at 123.19 165.1 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7764,16 +7764,16 @@
 				(hide yes)
 			)
 		)
-		(property "Dielectric" "X7R"
-			(at 128.524 173.228 0)
+		(property "Dielectric" ""
+			(at 117.094 170.688 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Voltage" "50V"
-			(at 128.778 170.942 0)
+		(property "Voltage" ""
+			(at 117.348 168.402 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8107,7 +8107,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x03_Pin")
-		(at 212.09 114.3 0)
+		(at 204.47 114.3 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -8116,7 +8116,7 @@
 		(fields_autoplaced yes)
 		(uuid "c2075f99-4d7d-49ce-afc5-cd38c9b4e6c3")
 		(property "Reference" "J102"
-			(at 212.725 106.68 0)
+			(at 205.105 106.68 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8124,7 +8124,7 @@
 			)
 		)
 		(property "Value" "MCU_Conn"
-			(at 212.725 109.22 0)
+			(at 205.105 109.22 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8132,7 +8132,7 @@
 			)
 		)
 		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical"
-			(at 212.09 114.3 0)
+			(at 204.47 114.3 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8141,7 +8141,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 212.09 114.3 0)
+			(at 204.47 114.3 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8150,7 +8150,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x03, script generated"
-			(at 212.09 114.3 0)
+			(at 204.47 114.3 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8335,7 +8335,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 220.98 118.11 0)
+		(at 213.36 118.11 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -8344,7 +8344,7 @@
 		(fields_autoplaced yes)
 		(uuid "d1918db6-6da8-445e-b020-8319661dee0b")
 		(property "Reference" "#PWR0136"
-			(at 220.98 124.46 0)
+			(at 213.36 124.46 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8353,7 +8353,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 220.98 123.19 0)
+			(at 213.36 123.19 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8361,7 +8361,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 220.98 118.11 0)
+			(at 213.36 118.11 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8370,7 +8370,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 220.98 118.11 0)
+			(at 213.36 118.11 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8379,7 +8379,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 220.98 118.11 0)
+			(at 213.36 118.11 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8626,7 +8626,7 @@
 	)
 	(symbol
 		(lib_id "power:+5VA")
-		(at 134.62 162.56 0)
+		(at 123.19 160.02 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -8635,7 +8635,7 @@
 		(fields_autoplaced yes)
 		(uuid "f73203d6-3550-4770-98aa-a79371017c2f")
 		(property "Reference" "#PWR0120"
-			(at 134.62 166.37 0)
+			(at 123.19 163.83 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8644,7 +8644,7 @@
 			)
 		)
 		(property "Value" "+5VA"
-			(at 134.62 157.48 0)
+			(at 123.19 154.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8652,7 +8652,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 134.62 162.56 0)
+			(at 123.19 160.02 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8661,7 +8661,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 134.62 162.56 0)
+			(at 123.19 160.02 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8670,7 +8670,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+5VA\""
-			(at 134.62 162.56 0)
+			(at 123.19 160.02 0)
 			(effects
 				(font
 					(size 1.27 1.27)

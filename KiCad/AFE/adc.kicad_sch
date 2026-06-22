@@ -2289,7 +2289,7 @@
 	)
 	(text "AD9288:\n	- Dual 8-bit 40/80/100 MSPs ADC\n	- Built-in V_ref and S&H\n	- 1Vp-p analog input range\n	- Single 3V supply\n	- Single or dual channel operation\n	- Pin-compatible 10-bit upgrade\n\nhttps://www.analog.com/media/en/technical-documentation/data-sheets/ad9288.pdf\n	"
 		(exclude_from_sim no)
-		(at 86.106 152.4 0)
+		(at 303.276 67.945 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2300,7 +2300,7 @@
 	)
 	(text "Pick {0, 22, 33, 47} to compare"
 		(exclude_from_sim no)
-		(at 206.248 129.794 0)
+		(at 318.516 60.96 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2310,7 +2310,7 @@
 	)
 	(text "AD9288 chosen for a good combination of cheap price, convenient package\nand fine parameters. Left software control over single/dual/aligned channel\noperation. Connected to board-to-board connectors for intefacing with an\nFPGA. "
 		(exclude_from_sim no)
-		(at 86.36 177.8 0)
+		(at 303.53 93.345 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3217,7 +3217,7 @@
 	)
 	(polyline
 		(pts
-			(xy 85.09 172.72) (xy 172.72 172.72)
+			(xy 302.26 88.265) (xy 389.89 88.265)
 		)
 		(stroke
 			(width 0)
@@ -3527,7 +3527,7 @@
 	)
 	(polyline
 		(pts
-			(xy 85.09 151.13) (xy 85.09 190.5)
+			(xy 302.26 66.675) (xy 302.26 106.045)
 		)
 		(stroke
 			(width 0)
@@ -5083,7 +5083,7 @@
 				(hide yes)
 			)
 		)
-		(property "Dielectric" "X7R"
+		(property "Dielectric" ""
 			(at 83.82 40.64 0)
 			(effects
 				(font
@@ -5091,7 +5091,7 @@
 				)
 			)
 		)
-		(property "Voltage" "50V"
+		(property "Voltage" ""
 			(at 83.82 40.64 0)
 			(effects
 				(font
@@ -5737,7 +5737,7 @@
 				(hide yes)
 			)
 		)
-		(property "Dielectric" "X7R"
+		(property "Dielectric" ""
 			(at 83.82 64.77 0)
 			(effects
 				(font
@@ -5745,7 +5745,7 @@
 				)
 			)
 		)
-		(property "Voltage" "50V"
+		(property "Voltage" ""
 			(at 83.82 64.77 0)
 			(effects
 				(font
@@ -5822,7 +5822,7 @@
 				(hide yes)
 			)
 		)
-		(property "Dielectric" "X7R"
+		(property "Dielectric" ""
 			(at 171.45 46.99 0)
 			(effects
 				(font
@@ -5830,7 +5830,7 @@
 				)
 			)
 		)
-		(property "Voltage" "50V"
+		(property "Voltage" ""
 			(at 171.45 46.99 0)
 			(effects
 				(font
@@ -6113,7 +6113,7 @@
 				(hide yes)
 			)
 		)
-		(property "Dielectric" "X7R"
+		(property "Dielectric" ""
 			(at 78.74 64.77 0)
 			(effects
 				(font
@@ -6121,7 +6121,7 @@
 				)
 			)
 		)
-		(property "Voltage" "50V"
+		(property "Voltage" ""
 			(at 78.74 64.77 0)
 			(effects
 				(font
@@ -6265,7 +6265,7 @@
 				(hide yes)
 			)
 		)
-		(property "Dielectric" "X7R"
+		(property "Dielectric" ""
 			(at 93.98 64.77 0)
 			(effects
 				(font
@@ -6273,7 +6273,7 @@
 				)
 			)
 		)
-		(property "Voltage" "50V"
+		(property "Voltage" ""
 			(at 93.98 64.77 0)
 			(effects
 				(font
@@ -6421,7 +6421,7 @@
 				(hide yes)
 			)
 		)
-		(property "Dielectric" "X7R"
+		(property "Dielectric" ""
 			(at 78.74 40.64 0)
 			(effects
 				(font
@@ -6429,7 +6429,7 @@
 				)
 			)
 		)
-		(property "Voltage" "50V"
+		(property "Voltage" ""
 			(at 78.74 40.64 0)
 			(effects
 				(font
@@ -6999,7 +6999,7 @@
 				(hide yes)
 			)
 		)
-		(property "Dielectric" "X7R"
+		(property "Dielectric" ""
 			(at 88.9 64.77 0)
 			(effects
 				(font
@@ -7007,7 +7007,7 @@
 				)
 			)
 		)
-		(property "Voltage" "50V"
+		(property "Voltage" ""
 			(at 88.9 64.77 0)
 			(effects
 				(font
@@ -7085,7 +7085,7 @@
 				(hide yes)
 			)
 		)
-		(property "Dielectric" "X7R"
+		(property "Dielectric" ""
 			(at 93.98 40.64 0)
 			(effects
 				(font
@@ -7093,7 +7093,7 @@
 				)
 			)
 		)
-		(property "Voltage" "50V"
+		(property "Voltage" ""
 			(at 93.98 40.64 0)
 			(effects
 				(font
@@ -7369,7 +7369,7 @@
 				(hide yes)
 			)
 		)
-		(property "Dielectric" "X7R"
+		(property "Dielectric" ""
 			(at 88.9 40.64 0)
 			(effects
 				(font
@@ -7377,7 +7377,7 @@
 				)
 			)
 		)
-		(property "Voltage" "50V"
+		(property "Voltage" ""
 			(at 88.9 40.64 0)
 			(effects
 				(font

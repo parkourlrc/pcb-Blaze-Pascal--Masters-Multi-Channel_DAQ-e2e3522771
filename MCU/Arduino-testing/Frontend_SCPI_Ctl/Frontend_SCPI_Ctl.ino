@@ -26,11 +26,20 @@ const uint8_t DIGIPOT2_ADDR = 0x2F; // Channel 2 Digipot
 const float DAC_VREF = 2.048; 
 const float DAC_MAX_VAL = 4095.0;
 
+// Software calibration offsets to null out op-amp errors
+float ch1_cal_offset = 0.0;
+float ch2_cal_offset = 0.0;
+
 // UART Buffer
 String inputString = "";
 bool stringComplete = false;
 
 void setup() {
+
+  // Force Raspberry Pi Pico SMPS into Power-PWM mode (forces 1.5MHz fixed switching)
+  pinMode(23, OUTPUT);
+  digitalWrite(23, HIGH);
+
   Serial.begin(115200);
   Wire.begin();
 
@@ -47,7 +56,7 @@ void setup() {
   digitalWrite(CH1_ATTEN_PIN, LOW); // Assume LOW = 1:1
   digitalWrite(CH2_AC_DC_PIN, LOW);
   digitalWrite(CH2_ATTEN_PIN, LOW);
-  setAdcMode(0, 0); // Normal Operation default
+  setAdcMode(0, 0); // Both channels off default
 
   // Initialize MCP4728
   if (!mcp4728.begin()) {
@@ -154,7 +163,7 @@ void setOffset(int channel, float targetVoltage) {
   if (channel == 1) {
     mcp4728.setChannelValue(MCP4728_CHANNEL_A, dacCode);
   } else {
-    mcp4728.setChannelValue(MCP4728_CHANNEL_B, dacCode);
+    mcp4728.setChannelValue(MCP4728_CHANNEL_C, dacCode);
   }
   Serial.println("OK");
 }
@@ -171,7 +180,7 @@ void setGain(int channel, float target_dB) {
   uint16_t dacCode = (uint16_t)((dacVoltage / DAC_VREF) * DAC_MAX_VAL);
 
   if (channel == 1) {
-    mcp4728.setChannelValue(MCP4728_CHANNEL_C, dacCode);
+    mcp4728.setChannelValue(MCP4728_CHANNEL_B, dacCode);
   } else {
     mcp4728.setChannelValue(MCP4728_CHANNEL_D, dacCode);
   }

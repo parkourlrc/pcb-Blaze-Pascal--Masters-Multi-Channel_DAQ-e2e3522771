@@ -3,6 +3,11 @@
  "Files" : [
   {
    "Library" : "work",
+   "Path" : "C:/Users/blaze/Documents/GitHub/Magisteer/FPGA/fpga_project/src/gowin_sdpb/gowin_sdpb.vhd",
+   "Type" : "vhdl"
+  },
+  {
+   "Library" : "work",
    "Path" : "C:/Users/blaze/Documents/GitHub/Magisteer/FPGA/fpga_project/src/mcu_read_iface.vhd",
    "Type" : "vhdl"
   },
@@ -29,11 +34,6 @@
   {
    "Library" : "work",
    "Path" : "C:/Users/blaze/Documents/GitHub/Magisteer/FPGA/fpga_project/src/top.vhd",
-   "Type" : "vhdl"
-  },
-  {
-   "Library" : "work",
-   "Path" : "C:/Users/blaze/Documents/GitHub/Magisteer/FPGA/fpga_project/src/tb_top.vhd",
    "Type" : "vhdl"
   }
  ],

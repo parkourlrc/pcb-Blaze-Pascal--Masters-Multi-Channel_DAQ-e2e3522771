@@ -29,6 +29,7 @@ end Oscilloscope_Top;
 
 architecture Structural of Oscilloscope_Top is
 
+    signal rst_active       : std_logic;
     -- Config Signals (From SPI)
     signal cfg_run          : std_logic;
     signal cfg_trig_level   : std_logic_vector(ADC_BITS-1 downto 0);
@@ -53,6 +54,8 @@ architecture Structural of Oscilloscope_Top is
 
 begin
 
+    rst_active <= not rst;
+
     -- =========================================================================
     -- 1. TRIGGER SOURCE MULTIPLEXER
     -- =========================================================================
@@ -70,7 +73,7 @@ begin
     inst_DAQ: entity work.DAQ_Engine
     port map (
         clk             => clk_100m,
-        rst             => rst,
+        rst             => rst_active,
         adc_data_A      => trigger_data_mux, -- Engine monitors this for edges
         
         cfg_trig_level  => cfg_trig_level,
@@ -121,7 +124,7 @@ begin
     inst_SPI: entity work.SPI_Config
     port map (
         clk             => clk_100m,
-        rst             => rst,
+        rst             => rst_active,
         spi_cs          => spi_cs,
         spi_sck         => spi_sck,
         spi_mosi        => spi_mosi,
@@ -140,7 +143,7 @@ begin
     inst_Read_IF: entity work.Parallel_Read_Iface
     port map (
         clk             => clk_100m,
-        rst             => rst,
+        rst             => rst_active,
         enable_read     => internal_ready,
         stop_addr       => daq_stop_addr,
         mcu_rd_clk      => mcu_rd_clk,

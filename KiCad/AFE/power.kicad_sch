@@ -1563,7 +1563,7 @@
 	)
 	(text "Split analog and digital power to isolate noise.\nAdding on board voltage regulators should help \nfilter noise and reduce the risk of supplying \ntoo high voltage to the input.\nRequires clean external supply."
 		(exclude_from_sim no)
-		(at 231.14 102.87 0)
+		(at 304.8 104.775 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1574,7 +1574,7 @@
 	)
 	(text "LM1117-3.3:\n	-V_Input: 5-15V\n	-I_Output: 800mA max each\n\nhttps://www.ti.com/lit/ds/symlink/lm1117.pdf"
 		(exclude_from_sim no)
-		(at 230.886 85.852 0)
+		(at 304.546 87.757 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1707,7 +1707,7 @@
 	)
 	(polyline
 		(pts
-			(xy 229.616 99.314) (xy 279.146 99.314)
+			(xy 303.276 101.219) (xy 352.806 101.219)
 		)
 		(stroke
 			(width 0)
@@ -1947,7 +1947,7 @@
 	)
 	(polyline
 		(pts
-			(xy 229.616 81.534) (xy 229.616 117.094)
+			(xy 303.276 83.439) (xy 303.276 118.999)
 		)
 		(stroke
 			(width 0)
@@ -2513,7 +2513,7 @@
 				(hide yes)
 			)
 		)
-		(property "Voltage" "25V"
+		(property "Voltage" ""
 			(at 192.278 114.554 0)
 			(effects
 				(font
@@ -2795,7 +2795,7 @@
 				(hide yes)
 			)
 		)
-		(property "Voltage" "25V"
+		(property "Voltage" ""
 			(at 114.808 94.234 0)
 			(effects
 				(font
@@ -3149,7 +3149,7 @@
 				(hide yes)
 			)
 		)
-		(property "Voltage" "25V"
+		(property "Voltage" ""
 			(at 135.128 100.584 0)
 			(effects
 				(font
@@ -3643,7 +3643,7 @@
 				(hide yes)
 			)
 		)
-		(property "Voltage" "25V"
+		(property "Voltage" ""
 			(at 135.128 90.424 0)
 			(effects
 				(font
@@ -4255,7 +4255,7 @@
 				(hide yes)
 			)
 		)
-		(property "Voltage" "25V"
+		(property "Voltage" ""
 			(at 192.278 90.424 0)
 			(effects
 				(font

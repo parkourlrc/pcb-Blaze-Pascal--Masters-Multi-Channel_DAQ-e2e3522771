@@ -1086,7 +1086,7 @@
 	)
 	(text "Generic 40MHz crystal\n\nCDCV304:\n	- General-Purpose 1:4 Clock Buffer\n	- Operating Frequency to 200 MHz \n	- Operates from Single 3.3-V or 2.5-V Supply\n\nhttps://www.ti.com/lit/ds/symlink/cdcv304.pdf"
 		(exclude_from_sim no)
-		(at 144.526 18.542 0)
+		(at 302.006 18.542 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1097,7 +1097,7 @@
 	)
 	(text "A good clock is needed since ADC S&H acts as a mixer \nand adds noise/distortion/jitter to output. This is why \nan on board clock was chosen instead of using FPGA for \nclock generation. Since ADC has no Output Ready indicator\nthe clock is also fed to the FPGA for synchronization."
 		(exclude_from_sim no)
-		(at 144.78 39.37 0)
+		(at 302.26 39.37 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1171,7 +1171,7 @@
 	)
 	(polyline
 		(pts
-			(xy 143.002 20.574) (xy 203.962 20.574)
+			(xy 300.482 20.574) (xy 361.442 20.574)
 		)
 		(stroke
 			(width 0)
@@ -1281,7 +1281,7 @@
 	)
 	(polyline
 		(pts
-			(xy 143.002 37.084) (xy 203.962 37.084)
+			(xy 300.482 37.084) (xy 361.442 37.084)
 		)
 		(stroke
 			(width 0)
@@ -1401,7 +1401,7 @@
 	)
 	(polyline
 		(pts
-			(xy 143.002 16.764) (xy 143.002 56.134)
+			(xy 300.482 16.764) (xy 300.482 56.134)
 		)
 		(stroke
 			(width 0)
@@ -1877,7 +1877,7 @@
 				(hide yes)
 			)
 		)
-		(property "Dielectric" "X7R"
+		(property "Dielectric" ""
 			(at 107.95 35.56 0)
 			(effects
 				(font
@@ -1885,7 +1885,7 @@
 				)
 			)
 		)
-		(property "Voltage" "50V"
+		(property "Voltage" ""
 			(at 107.95 35.56 0)
 			(effects
 				(font
@@ -2029,7 +2029,7 @@
 				(hide yes)
 			)
 		)
-		(property "Dielectric" "X7R"
+		(property "Dielectric" ""
 			(at 40.64 33.02 0)
 			(effects
 				(font
@@ -2037,7 +2037,7 @@
 				)
 			)
 		)
-		(property "Voltage" "50V"
+		(property "Voltage" ""
 			(at 40.64 33.02 0)
 			(effects
 				(font

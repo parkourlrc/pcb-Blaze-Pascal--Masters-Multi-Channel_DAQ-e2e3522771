@@ -20,32 +20,38 @@ entity Scope_BRAM is
 end Scope_BRAM;
 
 architecture rtl of Scope_BRAM is
-    -- Our memory array from the package
-    signal ram : ram_type := (others => (others => '0'));
     
-    -- Register for the read output (required for BRAM inference)
-    signal read_data_reg : std_logic_vector(ADC_BITS-1 downto 0);
+    component Gowin_SDPB
+        port (        
+        
+        clka:   in std_logic;
+        cea:    in std_logic;
+        reseta: in std_logic;
+        clkb:   in std_logic;
+        ceb:    in std_logic;
+        resetb: in std_logic;
+        oce:    in std_logic;
+        ada:    in std_logic_vector(8 downto 0);
+        din:    in std_logic_vector(7 downto 0);
+        adb:    in std_logic_vector(8 downto 0);
+        dout:   out std_logic_vector(7 downto 0)
+        );
+    end component;
 begin
 
-    -- PORT A: Synchronous Write
-    process(clk_A)
-    begin
-        if rising_edge(clk_A) then
-            if we_A = '1' then
-                ram(addr_A) <= data_in_A;
-            end if;
-        end if;
-    end process;
-
-    -- PORT B: Synchronous Read
-    -- Important: BRAM requires the read address to be clocked!
-    process(clk_B)
-    begin
-        if rising_edge(clk_B) then
-            read_data_reg <= ram(addr_B);
-        end if;
-    end process;
-    
-    data_out_B <= read_data_reg;
+    u_bram: Gowin_SDPB
+        port map (
+            clka    => clk_A,
+            cea     => we_A,
+            reseta  => '0',
+            clkb    => clk_B,
+            ceb     => '1',
+            resetb  => '0',
+            oce     => '1',
+            ada     => std_logic_vector(to_unsigned(addr_A, 9)),
+            din     => data_in_A,
+            adb     => std_logic_vector(to_unsigned(addr_B, 9)),
+            dout    => data_out_B
+        );
 
 end rtl;

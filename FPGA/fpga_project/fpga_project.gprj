@@ -5,12 +5,15 @@
     <Version>5</Version>
     <Device name="GW1NR-9C" pn="GW1NR-LV9QN88PC6/I5">gw1nr9c-004</Device>
     <FileList>
+        <File path="src/gowin_sdpb/gowin_sdpb.vhd" type="file.vhdl" enable="1"/>
         <File path="src/mcu_read_iface.vhd" type="file.vhdl" enable="1"/>
         <File path="src/memory.vhd" type="file.vhdl" enable="1"/>
         <File path="src/scope_capture.vhd" type="file.vhdl" enable="1"/>
         <File path="src/scope_pkg.vhd" type="file.vhdl" enable="1"/>
         <File path="src/spi_slave.vhd" type="file.vhdl" enable="1"/>
-        <File path="src/tb_top.vhd" type="file.vhdl" enable="1"/>
+        <File path="src/tb_top.vhd" type="file.vhdl" enable="0"/>
         <File path="src/top.vhd" type="file.vhdl" enable="1"/>
+        <File path="src/fpga_project.cst" type="file.cst" enable="1"/>
+        <File path="src/fpga_project.rao" type="file.gao" enable="1"/>
     </FileList>
 </Project>
