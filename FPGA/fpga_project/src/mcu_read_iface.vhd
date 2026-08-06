@@ -60,7 +60,7 @@ begin
 
     -- The magic math (Synthesis tool will optimize this to just wire routing)
     -- -2 is needed to compenaste for the latency of DAQ engine
-    bram_addr_B <= (stop_addr - 2 + (read_cnt mod BUFFER_SIZE)) mod BUFFER_SIZE;
+    bram_addr_B <= (stop_addr - 3 + (read_cnt mod BUFFER_SIZE)) mod BUFFER_SIZE;
     --bram_addr_B <= read_cnt mod BUFFER_SIZE;
 
     -- Channel select goes high automatically when we pass 512

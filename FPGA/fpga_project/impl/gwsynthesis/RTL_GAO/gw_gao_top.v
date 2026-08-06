@@ -29,6 +29,24 @@ module gw_gao(
     \inst_DAQ/ram_wr_addr[1] ,
     \inst_DAQ/ram_wr_addr[0] ,
     mcu_ready,
+    mcu_rd_clk,
+    \read_addr[8] ,
+    \read_addr[7] ,
+    \read_addr[6] ,
+    \read_addr[5] ,
+    \read_addr[4] ,
+    \read_addr[3] ,
+    \read_addr[2] ,
+    \read_addr[1] ,
+    \read_addr[0] ,
+    \mcu_data_out[7] ,
+    \mcu_data_out[6] ,
+    \mcu_data_out[5] ,
+    \mcu_data_out[4] ,
+    \mcu_data_out[3] ,
+    \mcu_data_out[2] ,
+    \mcu_data_out[1] ,
+    \mcu_data_out[0] ,
     \cfg_trig_level[7] ,
     \cfg_trig_level[6] ,
     \cfg_trig_level[5] ,
@@ -75,6 +93,24 @@ input \inst_DAQ/ram_wr_addr[2] ;
 input \inst_DAQ/ram_wr_addr[1] ;
 input \inst_DAQ/ram_wr_addr[0] ;
 input mcu_ready;
+input mcu_rd_clk;
+input \read_addr[8] ;
+input \read_addr[7] ;
+input \read_addr[6] ;
+input \read_addr[5] ;
+input \read_addr[4] ;
+input \read_addr[3] ;
+input \read_addr[2] ;
+input \read_addr[1] ;
+input \read_addr[0] ;
+input \mcu_data_out[7] ;
+input \mcu_data_out[6] ;
+input \mcu_data_out[5] ;
+input \mcu_data_out[4] ;
+input \mcu_data_out[3] ;
+input \mcu_data_out[2] ;
+input \mcu_data_out[1] ;
+input \mcu_data_out[0] ;
 input \cfg_trig_level[7] ;
 input \cfg_trig_level[6] ;
 input \cfg_trig_level[5] ;
@@ -120,6 +156,24 @@ wire \inst_DAQ/ram_wr_addr[2] ;
 wire \inst_DAQ/ram_wr_addr[1] ;
 wire \inst_DAQ/ram_wr_addr[0] ;
 wire mcu_ready;
+wire mcu_rd_clk;
+wire \read_addr[8] ;
+wire \read_addr[7] ;
+wire \read_addr[6] ;
+wire \read_addr[5] ;
+wire \read_addr[4] ;
+wire \read_addr[3] ;
+wire \read_addr[2] ;
+wire \read_addr[1] ;
+wire \read_addr[0] ;
+wire \mcu_data_out[7] ;
+wire \mcu_data_out[6] ;
+wire \mcu_data_out[5] ;
+wire \mcu_data_out[4] ;
+wire \mcu_data_out[3] ;
+wire \mcu_data_out[2] ;
+wire \mcu_data_out[1] ;
+wire \mcu_data_out[0] ;
 wire \cfg_trig_level[7] ;
 wire \cfg_trig_level[6] ;
 wire \cfg_trig_level[5] ;
@@ -203,8 +257,8 @@ gw_con_top  u_icon_top(
 
 ao_top_0  u_la0_top(
     .control(control0[9:0]),
-    .trig0_i({mcu_ready,spi_cs}),
-    .data_i({clk_100m,\adc_ch1_data[7] ,\adc_ch1_data[6] ,\adc_ch1_data[5] ,\adc_ch1_data[4] ,\adc_ch1_data[3] ,\adc_ch1_data[2] ,\adc_ch1_data[1] ,\adc_ch1_data[0] ,\adc_ch2_data[7] ,\adc_ch2_data[6] ,\adc_ch2_data[5] ,\adc_ch2_data[4] ,\adc_ch2_data[3] ,\adc_ch2_data[2] ,\adc_ch2_data[1] ,\adc_ch2_data[0] ,\daq_state[2] ,\daq_state[1] ,\daq_state[0] ,\inst_DAQ/ram_wr_addr[8] ,\inst_DAQ/ram_wr_addr[7] ,\inst_DAQ/ram_wr_addr[6] ,\inst_DAQ/ram_wr_addr[5] ,\inst_DAQ/ram_wr_addr[4] ,\inst_DAQ/ram_wr_addr[3] ,\inst_DAQ/ram_wr_addr[2] ,\inst_DAQ/ram_wr_addr[1] ,\inst_DAQ/ram_wr_addr[0] ,mcu_ready,\cfg_trig_level[7] ,\cfg_trig_level[6] ,\cfg_trig_level[5] ,\cfg_trig_level[4] ,\cfg_trig_level[3] ,\cfg_trig_level[2] ,\cfg_trig_level[1] ,\cfg_trig_level[0] ,cfg_run,spi_cs}),
+    .trig0_i(mcu_ready),
+    .data_i({clk_100m,\adc_ch1_data[7] ,\adc_ch1_data[6] ,\adc_ch1_data[5] ,\adc_ch1_data[4] ,\adc_ch1_data[3] ,\adc_ch1_data[2] ,\adc_ch1_data[1] ,\adc_ch1_data[0] ,\adc_ch2_data[7] ,\adc_ch2_data[6] ,\adc_ch2_data[5] ,\adc_ch2_data[4] ,\adc_ch2_data[3] ,\adc_ch2_data[2] ,\adc_ch2_data[1] ,\adc_ch2_data[0] ,\daq_state[2] ,\daq_state[1] ,\daq_state[0] ,\inst_DAQ/ram_wr_addr[8] ,\inst_DAQ/ram_wr_addr[7] ,\inst_DAQ/ram_wr_addr[6] ,\inst_DAQ/ram_wr_addr[5] ,\inst_DAQ/ram_wr_addr[4] ,\inst_DAQ/ram_wr_addr[3] ,\inst_DAQ/ram_wr_addr[2] ,\inst_DAQ/ram_wr_addr[1] ,\inst_DAQ/ram_wr_addr[0] ,mcu_ready,mcu_rd_clk,\read_addr[8] ,\read_addr[7] ,\read_addr[6] ,\read_addr[5] ,\read_addr[4] ,\read_addr[3] ,\read_addr[2] ,\read_addr[1] ,\read_addr[0] ,\mcu_data_out[7] ,\mcu_data_out[6] ,\mcu_data_out[5] ,\mcu_data_out[4] ,\mcu_data_out[3] ,\mcu_data_out[2] ,\mcu_data_out[1] ,\mcu_data_out[0] ,\cfg_trig_level[7] ,\cfg_trig_level[6] ,\cfg_trig_level[5] ,\cfg_trig_level[4] ,\cfg_trig_level[3] ,\cfg_trig_level[2] ,\cfg_trig_level[1] ,\cfg_trig_level[0] ,cfg_run,spi_cs}),
     .clk_i(clk_100m)
 );
 

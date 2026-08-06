@@ -18,7 +18,7 @@
   <text x="65" y="199" font-family="monospace" font-size="12" fill="#333333">cfg_trig_edge</text>
   <line x1="20" y1="225" x2="60" y2="225" stroke="#333333" stroke-width="2"/>
   <line x1="36" y1="230" x2="44" y2="220" stroke="#333333" stroke-width="1.5"/>
-  <text x="40" y="217" font-family="sans-serif" font-size="10" text-anchor="middle" fill="#333333">8</text>
+  <text x="40" y="217" font-family="sans-serif" font-size="10" text-anchor="middle" fill="#333333">9</text>
   <text x="65" y="229" font-family="monospace" font-size="12" fill="#333333">cfg_trig_pos</text>
   <line x1="20" y1="255" x2="60" y2="255" stroke="#333333" stroke-width="2"/>
   <line x1="36" y1="260" x2="44" y2="250" stroke="#333333" stroke-width="1.5"/>
@@ -30,7 +30,7 @@
   <text x="235" y="79" font-family="monospace" font-size="12" text-anchor="end" fill="#333333">ram_wr_en</text>
   <line x1="240" y1="105" x2="280" y2="105" stroke="#333333" stroke-width="2"/>
   <line x1="256" y1="110" x2="264" y2="100" stroke="#333333" stroke-width="1.5"/>
-  <text x="260" y="97" font-family="sans-serif" font-size="10" text-anchor="middle" fill="#333333">8</text>
+  <text x="260" y="97" font-family="sans-serif" font-size="10" text-anchor="middle" fill="#333333">9</text>
   <text x="235" y="109" font-family="monospace" font-size="12" text-anchor="end" fill="#333333">ram_wr_addr</text>
   <line x1="240" y1="135" x2="280" y2="135" stroke="#333333" stroke-width="2"/>
   <line x1="256" y1="140" x2="264" y2="130" stroke="#333333" stroke-width="1.5"/>
@@ -40,6 +40,6 @@
   <text x="235" y="169" font-family="monospace" font-size="12" text-anchor="end" fill="#333333">state</text>
   <line x1="240" y1="195" x2="280" y2="195" stroke="#333333" stroke-width="2"/>
   <line x1="256" y1="200" x2="264" y2="190" stroke="#333333" stroke-width="1.5"/>
-  <text x="260" y="187" font-family="sans-serif" font-size="10" text-anchor="middle" fill="#333333">8</text>
+  <text x="260" y="187" font-family="sans-serif" font-size="10" text-anchor="middle" fill="#333333">9</text>
   <text x="235" y="199" font-family="monospace" font-size="12" text-anchor="end" fill="#333333">stop_addr</text>
 </svg>

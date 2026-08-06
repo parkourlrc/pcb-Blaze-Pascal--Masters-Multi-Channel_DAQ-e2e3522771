@@ -48,6 +48,8 @@ architecture Behavioral of DAQ_Engine is
     signal decim_cnt    : unsigned(23 downto 0) := (others => '0');
     signal sample_en    : std_logic := '0';
 
+    signal trigger_match: std_logic := '0';
+
 begin
 
     process(clk)
@@ -100,6 +102,14 @@ begin
                     else 
                         wr_ptr <= wr_ptr + 1; 
                     end if; 
+
+                    -- PIPELINE THE TRIGGER MATH HERE:
+                    if (cfg_trig_edge = RISING_EDGE_T  and (prev_data < trig_level_u) and (current_data >= trig_level_u)) or
+                       (cfg_trig_edge = FALLING_EDGE_T and (prev_data > trig_level_u) and (current_data <= trig_level_u)) then
+                        trigger_match <= '1';
+                    else
+                        trigger_match <= '0';
+                    end if;
                 else
                     -- If not sampling, freeze the RAM write
                     ram_wr_en <= '0';
@@ -128,9 +138,8 @@ begin
                         when ARMED =>
 
                             -- Trigger detection
-                            if (cfg_trig_edge = RISING_EDGE_T  and (prev_data < trig_level_u) and (current_data >= trig_level_u)) or
-                            (cfg_trig_edge = FALLING_EDGE_T and (prev_data > trig_level_u) and (current_data <= trig_level_u)) then
-                            
+                            -- State Machine now only checks a single Flip-Flop!
+                            if trigger_match = '1' then
                                 state         <= TRIGGED;
                                 postfill_cnt  <= 0;
                             end if;

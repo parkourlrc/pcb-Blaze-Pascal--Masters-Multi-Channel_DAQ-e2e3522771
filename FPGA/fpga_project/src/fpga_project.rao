@@ -42,6 +42,28 @@
                 <Signal>inst_DAQ/ram_wr_addr[0]</Signal>
             </Bus>
             <Signal capture_enable="true">mcu_ready</Signal>
+            <Signal capture_enable="true">mcu_rd_clk</Signal>
+            <Bus capture_enable="true" name="read_addr[8:0]">
+                <Signal>read_addr[8]</Signal>
+                <Signal>read_addr[7]</Signal>
+                <Signal>read_addr[6]</Signal>
+                <Signal>read_addr[5]</Signal>
+                <Signal>read_addr[4]</Signal>
+                <Signal>read_addr[3]</Signal>
+                <Signal>read_addr[2]</Signal>
+                <Signal>read_addr[1]</Signal>
+                <Signal>read_addr[0]</Signal>
+            </Bus>
+            <Bus capture_enable="true" name="mcu_data_out[7:0]">
+                <Signal>mcu_data_out[7]</Signal>
+                <Signal>mcu_data_out[6]</Signal>
+                <Signal>mcu_data_out[5]</Signal>
+                <Signal>mcu_data_out[4]</Signal>
+                <Signal>mcu_data_out[3]</Signal>
+                <Signal>mcu_data_out[2]</Signal>
+                <Signal>mcu_data_out[1]</Signal>
+                <Signal>mcu_data_out[0]</Signal>
+            </Bus>
             <Bus capture_enable="true" name="cfg_trig_level[7:0]">
                 <Signal>cfg_trig_level[7]</Signal>
                 <Signal>cfg_trig_level[6]</Signal>
@@ -59,7 +81,6 @@
             <Trigger index="0">
                 <SignalList>
                     <Signal>mcu_ready</Signal>
-                    <Signal>spi_cs</Signal>
                 </SignalList>
             </Trigger>
             <Trigger index="1"/>
@@ -79,8 +100,8 @@
             <Trigger index="15"/>
         </Triggers>
         <MatchUnits>
-            <MatchUnit index="0" enabled="1" match_type="1" counter_enable="0" counter_width="2" counter="2" countinuous="0" func="0" value0="RF" value1="00" trigger="0"/>
-            <MatchUnit index="1" enabled="0" match_type="0" counter_enable="0" counter_width="2" counter="2" countinuous="0" func="0" value0="" value1=""/>
+            <MatchUnit index="0" enabled="1" match_type="1" counter_enable="0" counter_width="2" counter="2" countinuous="0" func="0" value0="F" value1="0" trigger="0"/>
+            <MatchUnit index="1" enabled="0" match_type="2" counter_enable="0" counter_width="2" counter="2" countinuous="0" func="4" value0="10000000" value1="00000000" trigger="1"/>
             <MatchUnit index="2" enabled="0" match_type="0" counter_enable="0" counter_width="2" counter="2" countinuous="0" func="0" value0="" value1=""/>
             <MatchUnit index="3" enabled="0" match_type="0" counter_enable="0" counter_width="2" counter="2" countinuous="0" func="0" value0="" value1=""/>
             <MatchUnit index="4" enabled="0" match_type="0" counter_enable="0" counter_width="2" counter="2" countinuous="0" func="0" value0="" value1=""/>
@@ -100,5 +121,5 @@
             <Expression>M0</Expression>
         </Expressions>
     </AoCore>
-    <GAO_ID>1101110010110010</GAO_ID>
+    <GAO_ID>0011000100111010</GAO_ID>
 </GAO_CONFIG>

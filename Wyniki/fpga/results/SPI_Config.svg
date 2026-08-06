@@ -22,7 +22,7 @@
   <text x="235" y="139" font-family="monospace" font-size="12" text-anchor="end" fill="#333333">cfg_trig_edge</text>
   <line x1="240" y1="165" x2="280" y2="165" stroke="#333333" stroke-width="2"/>
   <line x1="256" y1="170" x2="264" y2="160" stroke="#333333" stroke-width="1.5"/>
-  <text x="260" y="157" font-family="sans-serif" font-size="10" text-anchor="middle" fill="#333333">8</text>
+  <text x="260" y="157" font-family="sans-serif" font-size="10" text-anchor="middle" fill="#333333">9</text>
   <text x="235" y="169" font-family="monospace" font-size="12" text-anchor="end" fill="#333333">cfg_trig_pos</text>
   <line x1="240" y1="195" x2="280" y2="195" stroke="#333333" stroke-width="2"/>
   <line x1="256" y1="200" x2="264" y2="190" stroke="#333333" stroke-width="1.5"/>

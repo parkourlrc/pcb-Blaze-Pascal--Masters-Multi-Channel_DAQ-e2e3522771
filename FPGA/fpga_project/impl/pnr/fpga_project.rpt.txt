@@ -7,32 +7,32 @@
   <Report Title>: PnR Report
   <Design File>: C:\Users\blaze\Documents\GitHub\Magisteer\FPGA\fpga_project\impl\gwsynthesis\fpga_project.vg
   <Physical Constraints File>: C:\Users\blaze\Documents\GitHub\Magisteer\FPGA\fpga_project\src\fpga_project.cst
-  <Timing Constraints File>: ---
+  <Timing Constraints File>: C:\Users\blaze\Documents\GitHub\Magisteer\FPGA\fpga_project\src\fpga_project.sdc
   <Tool Version>: V1.9.11.03 Education
   <Part Number>: GW1NR-LV9QN88PC6/I5
   <Device>: GW1NR-9
   <Device Version>: C
-  <Created Time>:Wed Jun 17 15:12:23 2026
+  <Created Time>:Thu Jun 25 02:11:17 2026
 
 
 2. PnR Details
 
   Running placement:
-    Placement Phase 0: CPU time = 0h 0m 0.225s, Elapsed time = 0h 0m 0.226s
-    Placement Phase 1: CPU time = 0h 0m 0.2s, Elapsed time = 0h 0m 0.2s
-    Placement Phase 2: CPU time = 0h 0m 0.32s, Elapsed time = 0h 0m 0.32s
-    Placement Phase 3: CPU time = 0h 0m 2s, Elapsed time = 0h 0m 2s
-    Total Placement: CPU time = 0h 0m 3s, Elapsed time = 0h 0m 3s
+    Placement Phase 0: CPU time = 0h 0m 0.059s, Elapsed time = 0h 0m 0.059s
+    Placement Phase 1: CPU time = 0h 0m 0.179s, Elapsed time = 0h 0m 0.178s
+    Placement Phase 2: CPU time = 0h 0m 0.047s, Elapsed time = 0h 0m 0.047s
+    Placement Phase 3: CPU time = 0h 0m 1s, Elapsed time = 0h 0m 1s
+    Total Placement: CPU time = 0h 0m 2s, Elapsed time = 0h 0m 2s
  Running routing:
-    Routing Phase 0: CPU time = 0h 0m 0.002s, Elapsed time = 0h 0m 0.002s
-    Routing Phase 1: CPU time = 0h 0m 0.417s, Elapsed time = 0h 0m 0.417s
-    Routing Phase 2: CPU time = 0h 0m 1s, Elapsed time = 0h 0m 1s
+    Routing Phase 0: CPU time = 0h 0m 0s, Elapsed time = 0h 0m 0.001s
+    Routing Phase 1: CPU time = 0h 0m 0.254s, Elapsed time = 0h 0m 0.254s
+    Routing Phase 2: CPU time = 0h 0m 0.468s, Elapsed time = 0h 0m 0.468s
     Routing Phase 3: CPU time = 0h 0m 0s, Elapsed time = 0h 0m 0s
-    Total Routing: CPU time = 0h 0m 2s, Elapsed time = 0h 0m 2s
+    Total Routing: CPU time = 0h 0m 0.722s, Elapsed time = 0h 0m 0.723s
  Generate output files:
     CPU time = 0h 0m 3s, Elapsed time = 0h 0m 3s
 
- Total Time and Memory Usage: CPU time = 0h 0m 7s, Elapsed time = 0h 0m 7s, Peak memory usage = 296MB
+ Total Time and Memory Usage: CPU time = 0h 0m 5s, Elapsed time = 0h 0m 5s, Peak memory usage = 282MB
 
 
 3. Resource Usage Summary
@@ -40,22 +40,22 @@
   --------------------------------------------------------------------------------
   Resources                   | Usage                               | Utilization
   --------------------------------------------------------------------------------
-  Logic                       | 692/8640                            |  8%
-    --LUT,ALU,ROM16           | 692(568 LUT, 124 ALU, 0 ROM16)      | -
+  Logic                       | 252/8640                            |  3%
+    --LUT,ALU,ROM16           | 252(136 LUT, 116 ALU, 0 ROM16)      | -
     --SSRAM(RAM16)            | 0                                   | -
-  Register                    | 581/6693                            |  9%
+  Register                    | 179/6693                            |  3%
     --Logic Register as Latch | 0/6480                              |  0%
-    --Logic Register as FF    | 561/6480                            |  9%
+    --Logic Register as FF    | 175/6480                            |  3%
     --I/O Register as Latch   | 0/213                               |  0%
-    --I/O Register as FF      | 20/213                              |  10%
-  CLS                         | 568/4320                            |  14%
-  I/O Port                    | 35/71                               |  50%
-  I/O Buf                     | 35                                  | -
-    --Input Buf               | 25                                  | -
-    --Output Buf              | 10                                  | -
+    --I/O Register as FF      | 4/213                               |  2%
+  CLS                         | 198/4320                            |  5%
+  I/O Port                    | 31/71                               |  44%
+  I/O Buf                     | 31                                  | -
+    --Input Buf               | 22                                  | -
+    --Output Buf              | 9                                   | -
     --Inout Buf               | 0                                   | -
-  BSRAM                       | 5/26                                | 20%
-    --SDPB                    | 5
+  BSRAM                       | 2/26                                | 8%
+    --SDPB                    | 2
   ================================================================================
 
 
@@ -67,7 +67,7 @@
   --------------------------------------
   bank 1   | 19/25       | 76%         
   bank 2   | 11/23       | 48%         
-  bank 3   | 5/23        | 22%         
+  bank 3   | 1/23        | 5%          
   ======================================
 
 
@@ -76,8 +76,8 @@
   ------------------------------------------
   Clock Resource| Usage         | Utilization 
   ------------------------------------------
-  PRIMARY       | 2/8           | 25%
-  LW            | 2/8           | 25%
+  PRIMARY       | 1/8           | 13%
+  LW            | 1/8           | 13%
   GCLK_PIN      | 0/3           | 0%
   ==========================================
 
@@ -87,10 +87,8 @@
   -------------------------------------------
   Signal         | Global Clock   | Location
   -------------------------------------------
-  clk_100m_d     | PRIMARY        |  TR TL BR BL
-  gw_gao_inst_0/control0[0]| PRIMARY        |  TR TL BL
+  clk_100m_d     | PRIMARY        |  TR BR BL
   rst_d          | LW             |  -
-  gw_gao_inst_0/gao_jtag_reset| LW             |  -
   ===========================================
 
 
@@ -121,9 +119,6 @@ spi_cs           | -         | 31/2          | Y          | in    | IOB15[A] | -
 spi_sck          | -         | 48/1          | Y          | in    | IOR24[B] | -               | LVCMOS33   | NA    | UP        | ON        | NONE       | NA         | NA         | OFF             | NA            | 3.3       
 spi_mosi         | -         | 49/1          | Y          | in    | IOR24[A] | -               | LVCMOS33   | NA    | UP        | ON        | NONE       | NA         | NA         | OFF             | NA            | 3.3       
 mcu_rd_clk       | -         | 63/1          | Y          | in    | IOR5[A]  | RPLL_T_in       | LVCMOS33   | NA    | UP        | ON        | NONE       | NA         | NA         | OFF             | NA            | 3.3       
-tms_pad_i        | -         | 5/3           | N          | in    | IOL11[A] | TMS             | LVCMOS18   | NA    | UP        | ON        | NONE       | NA         | NA         | OFF             | NA            | 1.8       
-tck_pad_i        | -         | 6/3           | N          | in    | IOL11[B] | TCK             | LVCMOS18   | NA    | UP        | ON        | NONE       | NA         | NA         | OFF             | NA            | 1.8       
-tdi_pad_i        | -         | 7/3           | N          | in    | IOL12[B] | TDI             | LVCMOS18   | NA    | UP        | ON        | NONE       | NA         | NA         | OFF             | NA            | 1.8       
 mcu_ready        | -         | 32/2          | Y          | out   | IOB15[B] | -               | LVCMOS33   | 8     | UP        | NA        | NA         | OFF        | NA         | NA              | NA            | 3.3       
 mcu_data_out[0]  | -         | 77/1          | Y          | out   | IOT37[A] | -               | LVCMOS33   | 8     | UP        | NA        | NA         | OFF        | NA         | OFF             | NA            | 3.3       
 mcu_data_out[1]  | -         | 76/1          | Y          | out   | IOT37[B] | -               | LVCMOS33   | 8     | UP        | NA        | NA         | OFF        | NA         | OFF             | NA            | 3.3       
@@ -133,7 +128,6 @@ mcu_data_out[4]  | -         | 73/1          | Y          | out   | IOT39[A] | -
 mcu_data_out[5]  | -         | 72/1          | Y          | out   | IOT39[B] | -               | LVCMOS33   | 8     | UP        | NA        | NA         | OFF        | NA         | OFF             | NA            | 3.3       
 mcu_data_out[6]  | -         | 71/1          | Y          | out   | IOT41[A] | -               | LVCMOS33   | 8     | UP        | NA        | NA         | OFF        | NA         | OFF             | NA            | 3.3       
 mcu_data_out[7]  | -         | 70/1          | Y          | out   | IOT41[B] | -               | LVCMOS33   | 8     | UP        | NA        | NA         | OFF        | NA         | OFF             | NA            | 3.3       
-tdo_pad_o        | -         | 8/3           | N          | out   | IOL13[A] | TDO             | LVCMOS18   | 8     | UP        | NA        | NA         | OFF        | NA         | OFF             | NA            | 1.8       
 ========================================================================================================================================================================================================================
 
 
@@ -200,10 +194,10 @@ p1-9/3   | -                | in    | IOL6[B]  | LPLL_C_fb       | LVCMOS18 | - 
 p1-8/3   | -                | in    | IOL7[A]  | -               | LVCMOS18 | -     | UP        | -         | -          | -          | -          | -               | -             | -    
 p1-7/3   | -                | in    | IOL8[A]  | -               | LVCMOS18 | -     | UP        | -         | -          | -          | -          | -               | -             | -    
 p1-6/3   | -                | in    | IOL9[A]  | GCLKT_7         | LVCMOS18 | -     | UP        | -         | -          | -          | -          | -               | -             | -    
-5/3      | tms_pad_i        | in    | IOL11[A] | TMS             | LVCMOS18 | NA    | UP        | ON        | NONE       | NA         | NA         | OFF             | NA            | 1.8  
-6/3      | tck_pad_i        | in    | IOL11[B] | TCK             | LVCMOS18 | NA    | UP        | ON        | NONE       | NA         | NA         | OFF             | NA            | 1.8  
-7/3      | tdi_pad_i        | in    | IOL12[B] | TDI             | LVCMOS18 | NA    | UP        | ON        | NONE       | NA         | NA         | OFF             | NA            | 1.8  
-8/3      | tdo_pad_o        | out   | IOL13[A] | TDO             | LVCMOS18 | 8     | UP        | NA        | NA         | OFF        | NA         | OFF             | NA            | 1.8  
+5/3      | -                | in    | IOL11[A] | TMS             | LVCMOS18 | NA    | UP        | ON        | NONE       | NA         | NA         | NA              | NA            | 1.8  
+6/3      | -                | in    | IOL11[B] | TCK             | LVCMOS18 | NA    | UP        | ON        | NONE       | NA         | NA         | NA              | NA            | 1.8  
+7/3      | -                | in    | IOL12[B] | TDI             | LVCMOS18 | NA    | UP        | ON        | NONE       | NA         | NA         | NA              | NA            | 1.8  
+8/3      | -                | out   | IOL13[A] | TDO             | LVCMOS18 | 8     | UP        | NA        | NA         | OFF        | NA         | NA              | NA            | 1.8  
 9/3      | -                | in    | IOL13[B] | RECONFIG_N      | LVCMOS18 | NA    | UP        | ON        | NONE       | NA         | NA         | NA              | NA            | 1.8  
 p1-5/3   | -                | in    | IOL14[A] | DONE            | LVCMOS18 | -     | UP        | -         | -          | -          | -          | -               | -             | -    
 10/3     | -                | in    | IOL15[A] | GCLKT_6         | LVCMOS18 | NA    | UP        | ON        | NONE       | NA         | NA         | NA              | NA            | 1.8  

@@ -3,7 +3,7 @@
 -pn GW1NR-LV9QN88PC6/I5
 -cst C:\Users\blaze\Documents\GitHub\Magisteer\FPGA\fpga_project\src\fpga_project.cst
 -cfg C:\Users\blaze\Documents\GitHub\Magisteer\FPGA\fpga_project\impl\pnr\device.cfg
--gao_crc 1101110010110010
+-sdc C:\Users\blaze\Documents\GitHub\Magisteer\FPGA\fpga_project\src\fpga_project.sdc
 -bit
 -tr
 -ph
@@ -16,4 +16,3 @@
 -correct_hold 1
 -route_maxfan 23
 -global_freq 50.000
--rtl_gao
