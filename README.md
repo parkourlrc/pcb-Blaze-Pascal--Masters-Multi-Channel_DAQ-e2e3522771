@@ -1,6 +1,6 @@
 # 2-Channel Digital Oscilloscope
 
-<img width="49%" alt="Hardware Setup" src="https://github.com/user-attachments/assets/f641d00b-ba1d-48ef-a0ae-b466438f16f2" />
+<img width="75%" alt="Hardware Setup" src="https://github.com/user-attachments/assets/f641d00b-ba1d-48ef-a0ae-b466438f16f2" />
 
 ## Project Overview
 
@@ -10,13 +10,13 @@
 - **Custom PCB & Analog Front-End (AFE):** Designed and routed in KiCad.
 - **FPGA Data Acquisition Engine (DAQ):** Written in VHDL, deployed on a Tang Nano 9K (Gowin GW1NR-9).
 - **MCU Control & Data Handling:** Written in C (Arduino core) on a Raspberry Pi Pico, featuring a pseudo-SCPI command parser.
-- **PC Software:** A basic Python/PyQt5 GUI for data visualization.
+- **PC Software:** A basic Python GUI for data visualization.
 
 ---
 
 ## System Architecture
 
-<img width="49%" alt="System Architecture Diagram" src="https://github.com/user-attachments/assets/e262bb1a-e6f8-4a45-8119-dc8a90d6c589" />
+<img width="75%" alt="System Architecture Diagram" src="https://github.com/user-attachments/assets/e262bb1a-e6f8-4a45-8119-dc8a90d6c589" />
 
 The system is divided into four main functional blocks:
 
@@ -66,11 +66,11 @@ The core of the DAQ engine is a state machine responsible for the pre-fill, trig
 
 Testing was conducted in progressive stages to isolate the scope of potential problems:
 
-<img width="49%" alt="Simulated Trigger Data" src="https://github.com/user-attachments/assets/70c832a6-afc2-429c-ac29-122d2d7a882f" />
+<img width="75%" alt="Simulated Trigger Data" src="https://github.com/user-attachments/assets/70c832a6-afc2-429c-ac29-122d2d7a882f" />
 
 1. **Digital Simulation:** The first round of testing was performed by feeding simulated digital data from a Raspberry Pi Pico into the FPGA. The logic was verified using the GoWin Analyzer Oscilloscope app.
 
-<img width="49%" alt="1MHz ADC Sample" src="https://github.com/user-attachments/assets/96b72f5e-1539-4123-9195-a2a8f39e2b19" />
+<img width="75%" alt="1MHz ADC Sample" src="https://github.com/user-attachments/assets/96b72f5e-1539-4123-9195-a2a8f39e2b19" />
 
 2. **ADC Verification:** A real 1 MHz sinusoidal signal was then sampled by the ADC to confirm analog-to-digital conversion integrity.
 
